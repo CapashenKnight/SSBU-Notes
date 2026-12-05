@@ -6,39 +6,43 @@
    "pages": [
     {
      "title": "Game plan",
-     "body": "LINK - GAME PLAN\n+ fast, strong, lives long\n+ EdgeGrd & LdgeTrap = best\n+ fastfall +90% (lands well)\n- weak to fast close pressure\n- easy to Combo, few ledge opts\nNB=Bow SdB=Boomerang\nUpB=Spin DB=Bomb\n\nneutral : Nair + SdB pressure\n          force shield/jump\n          anti-air the jump\nAdvtg   : launch -> EdgeGrd\n          Bomb at ledge\nDisAdvtg: DBJump/fastfall/\n          airdodge to land\n          Bomb recovery"
+     "body": "+ Fast, strong, lives long\n+ Edgeguard and ledge trap are his best tools\n+ Fastfall at {p:90%+} lands well\n- Weak to fast close-up pressure\n- Easy to combo, few ledge options\n\n### Specials\n| | | | |\n|---|---|---|---|\n| NB | Bow | SideB | Boomerang |\n| UpB | Spin | DB | Bomb |\n\n### By game phase\n| | |\n|---|---|\n| {ty:Neutral} | Nair + SideB pressure, force a shield or jump, anti-air the jump |\n| {tg:Advantage} | Launch -> edgeguard, Bomb at ledge |\n| {tr:Disadvantage} | Double jump / fastfall / airdodge to land, Bomb recovery |"
     },
     {
      "title": "Move cheat sheet",
-     "body": "Move   | Use              | Shield\nNair   | pressure, EdgeGrd| safe spaced\nFair   | wall, vs jumps   | Fair2 low+spaced\nBair   | fastest, OoShld  | Bair1 spaced\nUpair  | juggle, vs DBJump| -\nDair   | landing, spike   | unsafe\nUptilt | behind, anti-air | unsafe\nDtilt  | poke, -> Upair   | safe max range\nFtilt  | ledge, mixup     | safe max range\nDashatt| punish drift     | unsafe\nUpsmash| catch landing    | -\nDsmash | vs ledge stall   | -\nFsmash | punish, reads    | tip fairly safe\njab    | vs shield release| unsafe\nNB     | harass, EdgeGrd  | -\nSdB    | core pressure    | safe close\nUpB    | OoShld, burst    | risky\ngrab   | very fast        | low lag"
+     "body": "| Move | Use | On shield |\n|---|---|---|\n| Nair | pressure, edgeguard | {g:safe spaced} |\n| Fair | wall, vs jumps | {g:Fair2 low + spaced} |\n| Bair | fastest aerial, out of shield | {g:Bair1 spaced} |\n| Upair | juggle, vs double jump | \u2013 |\n| Dair | landing, spike | {r:unsafe} |\n| Uptilt | hits behind, anti-air | {r:unsafe} |\n| Dtilt | poke -> Upair | {g:safe at max range} |\n| Ftilt | ledge, mixup | {g:safe at max range} |\n| Dash attack | punish drift | {r:unsafe} |\n| Upsmash | catch landing | \u2013 |\n| Dsmash | vs ledge stall | \u2013 |\n| Fsmash | punish, {k:reads} | {g:tip fairly safe} |\n| jab | vs shield release | {r:unsafe} |\n| NB | harass, edgeguard | \u2013 |\n| SideB | core pressure | {g:safe close} |\n| UpB | out of shield, burst | {r:risky} |\n| grab | very fast | {g:low lag} |"
     },
     {
      "title": "Dthrow combos",
-     "body": "%     | noDI   | DI in        | DI away\n0-20  | Uptilt | Uptilt/Bair  | Nair\n20-50 | -      | FHop Bair    | FHop Nair\n      |        | SHop Upair   | UpB risky\n50+   | Fthrow/Bthrow -> EdgeGrd\nHigh  | Upthrow kills"
+     "body": "| % | No DI | DI in | DI away |\n|---|---|---|---|\n| {p:0\u201320%} | Uptilt | Uptilt / Bair | Nair |\n| {p:20\u201350%} | \u2013 | Full hop Bair, short hop Upair | Full hop Nair, UpB {r:risky} |\n\n### Later\n| | |\n|---|---|\n| {p:50%+} | Fthrow / Bthrow -> edgeguard |\n| {p:High %} | Upthrow {k:kills} |"
     },
     {
      "title": "Nair pressure",
-     "body": "Hit   | Spacing  | Follow-up\nsour  | unspaced | spotdodge only\nsour  | spaced   | anything\nsour  | cross-up | shield/Uptilt/Bair\nsweet | unspaced | SHop Nair/UpB/FHop\nsweet | spaced   | Uptilt, SHop Nair\nFHop Nair + fastfall: beats jumps\n  and pressures shield. Loses to parry\nMix: fastfall grab / DBJump Nair or SdB\n\nNair  | %     | Follow-up\nsour  | 0     | grab/Uptilt/UpB/jab\nsour  | 30-60 | dash grab/Dtilt\nsour  | 60+   | tech chase\nsweet | 0     | grab/jab/UpB/Dtilt/Bair\nsweet | low   | dash grab\nsweet | 30+   | tech chase"
+     "body": "### On shield\n| Hit | Spacing | Follow-up |\n|---|---|---|\n| Sour | unspaced | spotdodge only |\n| Sour | {g:spaced} | anything |\n| Sour | cross-up | shield / Uptilt / Bair |\n| Sweet | unspaced | short hop Nair / UpB / full hop |\n| Sweet | {g:spaced} | Uptilt, short hop Nair |\n\n> **Full hop Nair + fastfall** {g:beats jumps} and pressures shield. {r:Loses to parry.}\n> Mix up with: fastfall grab, double jump Nair, or SideB.\n\n### On hit\n| Hit | % | Follow-up |\n|---|---|---|\n| Sour | {p:0%} | grab / Uptilt / UpB / jab |\n| Sour | {p:30\u201360%} | dash grab / Dtilt |\n| Sour | {p:60%+} | tech chase |\n| Sweet | {p:0%} | grab / jab / UpB / Dtilt / Bair |\n| Sweet | {p:low %} | dash grab |\n| Sweet | {p:30%+} | tech chase |"
     },
     {
      "title": "Bomb basics",
-     "body": "Spawn 17frm | Detonate 12frm\nLasts 30s   | Tanks 60% dmg\nFire sets it off\n\nThrow dist | How\nfar        | jump + smash throw\nmid        | FHop Dthrow Nair\nshort      | FHop Z-drop ff Nair\nshortest   | Z-drop + NB\n\nHit on bounce up = goes far\nHit falling = barely moves\n\nShield trap: Bomb near shield\n -> their OoShld aerial grabs it\n -> punish\nAfter stock: Z-drop near them\nBomb hit -> explosion from 60%\nBomb hit -> grab from 90%\nBomb hit -> UpB from 120%"
+     "body": "| | |\n|---|---|\n| Pull out | 17 frames |\n| Detonate | 12 frames |\n| Lasts | 30 seconds |\n| Absorbs | {p:60%} damage |\n\n+ Fire sets it off\n\n### Throw distance\n| Distance | How |\n|---|---|\n| Far | jump + smash throw |\n| Mid | full hop, Dthrow, Nair |\n| Short | full hop, Z-drop, fastfall Nair |\n| Shortest | Z-drop + NB |\n\n* Hit it while it bounces up -> goes far\n* Hit it while falling -> barely moves\n\n### Tricks\n> **Shield trap:** Bomb near their shield -> their out of shield aerial hits it -> punish\n> **After a stock:** Z-drop it near them\n\n### Bomb hit leads to\n| From | Follow-up |\n|---|---|\n| {p:60%} | explosion |\n| {p:90%} | grab |\n| {p:120%} | UpB |"
     },
     {
-     "title": "LdgeTrap",
-     "body": "Plant: SHop Z-drop + DBJump back\n   or: Dthrow + dash away\n\nThey do       | You do\nroll          | ff Bair1/Nair\n              |  -> UpB/Fsmash\ngetup         | UpB/Ftilt/Upsmash\ngetup attack  | shield -> UpB\nledge jump    | detonate\nDBJump in     | detonate\nstall         | detonate\ngrab Bomb     | detonate early\n\nNo Bomb:\nstall         | Dsmash\nledge jump    | Fair/Ftilt/Dashatt\nroll          | Ftilt/Upsmash"
+     "title": "Ledge trap",
+     "body": "> **Plant the Bomb:** short hop Z-drop + double jump back, or Dthrow + dash away\n\n### With Bomb out\n| They do | You do |\n|---|---|\n| Roll | fastfall Bair1 / Nair -> UpB / Fsmash |\n| Getup | UpB / Ftilt / Upsmash |\n| Getup attack | shield -> UpB |\n| Ledge jump | {k:detonate} |\n| Double jump in | {k:detonate} |\n| Stall | {k:detonate} |\n| Grab the Bomb | {k:detonate early} |\n\n### No Bomb\n| They do | You do |\n|---|---|\n| Stall | Dsmash |\n| Ledge jump | Fair / Ftilt / Dash attack |\n| Roll | Ftilt / Upsmash |"
     },
     {
-     "title": "EdgeGrd",
-     "body": "EDGEGRD\nStart: Fthrow/Bthrow/Nair/SdB\nBest: above them, Z-drop Bomb\n  where they recover -> NB\nLow rec : Dair/Nair/ Dthrow Bomb\nHigh rec: Upthrow Bomb, FHop\n  charge NB, shoot Bomb\nFull NB: airdodge -> Dair/Nair\nSdB keeps them offstage\nDon't force Bomb every time"
+     "title": "Edgeguard",
+     "body": "> **Start with:** Fthrow / Bthrow / Nair / SideB\n\n> **Best:** get above them, Z-drop the Bomb where they recover -> NB\n\n| Recovery | Do |\n|---|---|\n| Low | Dair / Nair / Dthrow Bomb |\n| High | Upthrow Bomb, full hop charge NB, shoot the Bomb |\n| Fully charged NB | they airdodge -> Dair / Nair |\n\n* SideB keeps them offstage\n* {r:Don't force the Bomb every time}"
     },
     {
      "title": "Recovery",
-     "body": "BOMB RECOVERY (DB)\n1 drift to stage (face stage)\n2 DB pull Bomb\n3 wait for pull anim to end\n4 Z-drop\n5 DB detonate\n! no drift during pull\n! Bomb drops where it's drawn\n! Z-drop too early = harder\nHit from behind, facing blast\n  zone: don't drift at all\nHold down: short, up: far\n\nVariation  | Note\nSdB        | auto-turn, easy, slow\nNB B-rev   | harder, faster\nNB 2x B-rev| vs offstage EdgeGrd\nfastfall   | low rec / under stage\nswitch side| under stage, avoid trap\n\nLEDGE\nLet go, C-stick Bomb at wall,\n  detonate + tech\nTech: Jump+Shield = wall jump\nLow + no DBJump = hard"
+     "body": "### Bomb recovery (DB)\n1. Drift toward stage (face the stage)\n2. DB to pull a Bomb\n3. Wait for the pull animation to end\n4. Z-drop\n5. DB to detonate\n\n- No drift during the pull\n- Bomb drops where it's drawn\n- Z-drop too early = harder\n* Hit from behind, facing the blast zone: don't drift at all\n* Hold down: short boost. Hold up: far boost\n\n### Variations\n| Variation | Note |\n|---|---|\n| SideB | auto-turn, {g:easy}, {r:slow} |\n| NB B-reverse | harder, {g:faster} |\n| NB double B-reverse | vs offstage edgeguards |\n| Fastfall | low recovery / under stage |\n| Switch sides | under stage, avoids traps |\n\n### At the ledge\n* Let go, C-stick Bomb at the wall, detonate + tech\n* Tech: Jump + Shield = wall jump\n- {r:Low with no double jump = hard}"
     },
     {
-     "title": "KillConfrm and loops",
-     "body": "%      | Route\n0      | SdB -> SHop Z-drop Nair\n       |  -> SHop Z-drop Dair\n40-70  | FHop Z-drop Nair ff, dash\n       |  SHop Z-drop, footstool\n       |  -> detonate\n60-70+ | Bomb loop: SHop Z-drop\n       |  Fair/Bair ff, dash, repeat\n       |  end UpB or Z-drop Dair\n90     | SHop Z-drop, Bair, catch\n       |  throw Bomb -> grab/jab\nany    | Bair -> UpB (simple)"
+     "title": "Kill confirms and loops",
+     "body": "| % | Route |\n|---|---|\n| {p:0%} | SideB -> short hop Z-drop Nair -> short hop Z-drop Dair |\n| {p:40\u201370%} | full hop Z-drop Nair fastfall, dash, short hop Z-drop, footstool -> {k:detonate} |\n| {p:60\u201370%+} | **Bomb loop:** short hop Z-drop, Fair / Bair fastfall, dash, repeat. End with {k:UpB} or {k:Z-drop Dair} |\n| {p:90%} | short hop Z-drop, Bair, catch, throw Bomb -> grab / jab |\n| Any | Bair -> {k:UpB} (simple) |"
+    },
+    {
+     "title": "Sources",
+     "body": "1. [Smash Ultimate: Art of Link](https://www.youtube.com/watch?v=VlKkv5HSYVA)\n2. [How to use the Remote Bomb #1](https://www.youtube.com/watch?v=lzjtMODOd2g)\n3. [How to use the Remote Bomb #2](https://www.youtube.com/watch?v=YA9SwIKnyl0)\n4. [How to use the Remote Bomb #3](https://www.youtube.com/watch?v=nmpLGNRTYm0)\n5. [How to Bomb recover (Link Guide #1)](https://www.youtube.com/watch?v=htrWn8QT6TA)\n\n### Color key\n{tg:safe / good} {tr:unsafe / risky} {tk:kill} {tp:percent}"
     }
    ]
   }
@@ -93,15 +97,11 @@
    "down smash"
   ],
   [
-   "Dashatt",
-   "dash attack"
-  ],
-  [
    "NB",
    "neutral special"
   ],
   [
-   "SdB",
+   "SideB",
    "side special"
   ],
   [
@@ -133,64 +133,24 @@
    "down throw"
   ],
   [
-   "SHop",
-   "short hop"
-  ],
-  [
-   "FHop",
-   "full hop"
-  ],
-  [
-   "DBJump",
-   "double jump"
-  ],
-  [
-   "OoShld",
-   "out of shield"
-  ],
-  [
-   "KillConfrm",
-   "kill confirm"
-  ],
-  [
    "%",
    "percent"
   ],
   [
-   "LdgeTrap",
-   "ledge trap"
-  ],
-  [
-   "EdgeGrd",
-   "edgeguard"
-  ],
-  [
-   "Combo",
-   "combo"
+   "Bair1 / Fair2",
+   "first / second hit of a multi-hit move"
   ],
   [
    "->",
    "leads into"
   ],
   [
-   "LndgLag",
-   "landing lag"
+   "DI",
+   "directional influence"
   ],
   [
-   "frm",
-   "frame(s)"
-  ],
-  [
-   "Advtg",
-   "advantage"
-  ],
-  [
-   "DisAdvtg",
-   "disadvantage"
-  ],
-  [
-   "Bair1",
-   "first hit of a multi-hit move"
+   "Z-drop",
+   "drop an item in the air (Z / grab)"
   ]
  ]
 }

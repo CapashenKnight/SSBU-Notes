@@ -1,13 +1,13 @@
 """Turn notes/*.md into notes.json and bump the offline cache version.
-Note format: '# Name', then per page a line 'P<n> <title>' followed by a ``` block."""
+Note format: '# Name', then each page starts with '## Title' followed by its markdown (see README)."""
 import json, pathlib, re, hashlib
 root = pathlib.Path(__file__).parent
 chars = []
 for f in sorted((root / "notes").glob("*.md")):
     text = f.read_text()
     name = re.search(r"^# (.+)$", text, re.M).group(1).strip()
-    pages = [{"title": t.strip(), "body": b.rstrip("\n")}
-             for t, b in re.findall(r"^P\d+ ([^\n]+)\n```\n(.*?)```", text, re.M | re.S)]
+    parts = re.split(r"^## (.+)$", text, flags=re.M)[1:]
+    pages = [{"title": t.strip(), "body": b.strip("\n")} for t, b in zip(parts[::2], parts[1::2])]
     chars.append({"id": f.stem, "name": name, "pages": pages})
 gloss = [l.split(" = ", 1) for l in (root / "notes" / "glossary.txt").read_text().splitlines() if " = " in l]
 out = json.dumps({"characters": chars, "glossary": gloss}, indent=1)

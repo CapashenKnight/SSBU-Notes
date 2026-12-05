@@ -26,12 +26,54 @@ function showGlossary() {
   $("view").innerHTML = `<div class="page"><table class="gloss">${rows}</table></div>`;
 }
 
-// Shrink the font so the widest line of a page fits the phone width (down to a floor).
-function fitFont(pre) {
-  const longest = Math.max(...pre.textContent.split("\n").map((l) => l.length));
-  const avail = pre.clientWidth - 26;
-  const size = Math.max(10, Math.min(15, avail / (longest * 0.61)));
-  pre.style.fontSize = size.toFixed(1) + "px";
+// Moves get bolded automatically wherever they appear.
+const MOVES = ["Nair","Fair2","Fair","Bair1","Bair","Upair","Dair","Uptilt","Dtilt","Ftilt","Dash attack","Upsmash","Dsmash","Fsmash",
+  "jab","NB","SideB","UpB","DB","grab","Fthrow","Bthrow","Upthrow","Dthrow"];
+const MOVE_RE = new RegExp(`\\b(${MOVES.join("|")})\\b`, "g");
+const COLORS = { g: "g", r: "r", k: "k", p: "pct", tg: "tag tg", tr: "tag tr", ty: "tag ty", tk: "tag tk", tp: "tag tp" };
+
+// Inline markup: **bold**, [text](url), {g:green} {r:red} {k:kill} {p:percent} {tg:/tr:/ty: tags}, -> arrow.
+function inline(s) {
+  const links = [];
+  s = s.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, (_, t, u) => { links.push([t, u]); return `\u0000${links.length - 1}\u0000`; });
+  s = esc(s)
+    .replace(/-&gt;/g, '<span class="ar">→</span>')
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(MOVE_RE, '<b class="mv">$1</b>')
+    .replace(/\{(\w+):([^}]*)\}/g, (m, c, t) => COLORS[c] ? `<span class="${COLORS[c]}">${t}</span>` : m);
+  return s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<a href="${links[i][1]}" target="_blank" rel="noopener">${esc(links[i][0])}</a>`);
+}
+
+// Block markup: ### header, | tables |, + pro / - con / * bullet lists, 1. steps, > card.
+function render(md) {
+  const out = [];
+  const lines = md.split("\n");
+  for (let i = 0; i < lines.length; ) {
+    const l = lines[i];
+    const take = (re) => { const b = []; while (i < lines.length && re.test(lines[i])) b.push(lines[i++]); return b; };
+    if (!l.trim()) { i++; continue; }
+    if (l.startsWith("### ")) { out.push(`<h3>${inline(l.slice(4))}</h3>`); i++; continue; }
+    if (l.startsWith("|")) {
+      const rows = take(/^\|/).map((r) => r.replace(/^\||\|$/g, "").split("|").map((c) => c.trim()));
+      let head = "";
+      if (rows[1] && rows[1].every((c) => /^-+$/.test(c))) {
+        const h = rows.shift(); rows.shift();
+        if (h.some((c) => c)) head = `<thead><tr>${h.map((c) => `<th>${inline(c)}</th>`).join("")}</tr></thead>`;
+      }
+      out.push(`<div class="tbl"><table>${head}<tbody>${rows.map((r) =>
+        `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`);
+      continue;
+    }
+    if (/^[+\-*] /.test(l)) {
+      const kind = { "+": "p", "-": "m", "*": "d" };
+      out.push(`<ul class="card">${take(/^[+\-*] /).map((x) => `<li class="${kind[x[0]]}">${inline(x.slice(2))}</li>`).join("")}</ul>`);
+      continue;
+    }
+    if (/^\d+\. /.test(l)) { out.push(`<ol class="card">${take(/^\d+\. /).map((x) => `<li>${inline(x.replace(/^\d+\. /, ""))}</li>`).join("")}</ol>`); continue; }
+    if (l.startsWith("> ")) { out.push(`<div class="card">${take(/^> /).map((x) => `<p>${inline(x.slice(2))}</p>`).join("")}</div>`); continue; }
+    out.push(`<p>${inline(l)}</p>`); i++;
+  }
+  return out.join("");
 }
 
 function showCharacter(c, startPage) {
@@ -40,9 +82,8 @@ function showCharacter(c, startPage) {
   idx.hidden = false;
   idx.innerHTML = c.pages.map((p, i) => `<button data-page="${i}">${esc(p.title)}</button>`).join("");
   $("view").innerHTML = `<div class="pages">${c.pages.map((p) =>
-    `<section class="page"><h2>${esc(p.title)}</h2><pre>${esc(p.body)}</pre></section>`).join("")}</div>`;
+    `<section class="page"><h2>${esc(p.title)}</h2>${render(p.body)}</section>`).join("")}</div>`;
   const pages = $("view").firstChild;
-  pages.querySelectorAll("pre").forEach(fitFont);
 
   let current = -1;
   const mark = (i) => {
@@ -78,7 +119,6 @@ $("view").addEventListener("click", (e) => {
 });
 $("back").onclick = () => { location.hash = ""; };
 window.addEventListener("hashchange", route);
-window.addEventListener("resize", () => document.querySelectorAll(".page pre").forEach(fitFont));
 
 fetch("notes.json").then((r) => r.json()).then((d) => { data = d; route(); });
 
