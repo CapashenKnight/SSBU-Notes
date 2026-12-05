@@ -1,0 +1,196 @@
+{
+ "characters": [
+  {
+   "id": "link",
+   "name": "Link",
+   "pages": [
+    {
+     "title": "Game plan",
+     "body": "LINK - GAME PLAN\n+ fast, strong, lives long\n+ EdgeGrd & LdgeTrap = best\n+ fastfall +90% (lands well)\n- weak to fast close pressure\n- easy to Combo, few ledge opts\nNB=Bow SdB=Boomerang\nUpB=Spin DB=Bomb\n\nneutral : Nair + SdB pressure\n          force shield/jump\n          anti-air the jump\nAdvtg   : launch -> EdgeGrd\n          Bomb at ledge\nDisAdvtg: DBJump/fastfall/\n          airdodge to land\n          Bomb recovery"
+    },
+    {
+     "title": "Move cheat sheet",
+     "body": "Move   | Use              | Shield\nNair   | pressure, EdgeGrd| safe spaced\nFair   | wall, vs jumps   | Fair2 low+spaced\nBair   | fastest, OoShld  | Bair1 spaced\nUpair  | juggle, vs DBJump| -\nDair   | landing, spike   | unsafe\nUptilt | behind, anti-air | unsafe\nDtilt  | poke, -> Upair   | safe max range\nFtilt  | ledge, mixup     | safe max range\nDashatt| punish drift     | unsafe\nUpsmash| catch landing    | -\nDsmash | vs ledge stall   | -\nFsmash | punish, reads    | tip fairly safe\njab    | vs shield release| unsafe\nNB     | harass, EdgeGrd  | -\nSdB    | core pressure    | safe close\nUpB    | OoShld, burst    | risky\ngrab   | very fast        | low lag"
+    },
+    {
+     "title": "Dthrow combos",
+     "body": "%     | noDI   | DI in        | DI away\n0-20  | Uptilt | Uptilt/Bair  | Nair\n20-50 | -      | FHop Bair    | FHop Nair\n      |        | SHop Upair   | UpB risky\n50+   | Fthrow/Bthrow -> EdgeGrd\nHigh  | Upthrow kills"
+    },
+    {
+     "title": "Nair pressure",
+     "body": "Hit   | Spacing  | Follow-up\nsour  | unspaced | spotdodge only\nsour  | spaced   | anything\nsour  | cross-up | shield/Uptilt/Bair\nsweet | unspaced | SHop Nair/UpB/FHop\nsweet | spaced   | Uptilt, SHop Nair\nFHop Nair + fastfall: beats jumps\n  and pressures shield. Loses to parry\nMix: fastfall grab / DBJump Nair or SdB\n\nNair  | %     | Follow-up\nsour  | 0     | grab/Uptilt/UpB/jab\nsour  | 30-60 | dash grab/Dtilt\nsour  | 60+   | tech chase\nsweet | 0     | grab/jab/UpB/Dtilt/Bair\nsweet | low   | dash grab\nsweet | 30+   | tech chase"
+    },
+    {
+     "title": "Bomb basics",
+     "body": "Spawn 17frm | Detonate 12frm\nLasts 30s   | Tanks 60% dmg\nFire sets it off\n\nThrow dist | How\nfar        | jump + smash throw\nmid        | FHop Dthrow Nair\nshort      | FHop Z-drop ff Nair\nshortest   | Z-drop + NB\n\nHit on bounce up = goes far\nHit falling = barely moves\n\nShield trap: Bomb near shield\n -> their OoShld aerial grabs it\n -> punish\nAfter stock: Z-drop near them\nBomb hit -> explosion from 60%\nBomb hit -> grab from 90%\nBomb hit -> UpB from 120%"
+    },
+    {
+     "title": "LdgeTrap",
+     "body": "Plant: SHop Z-drop + DBJump back\n   or: Dthrow + dash away\n\nThey do       | You do\nroll          | ff Bair1/Nair\n              |  -> UpB/Fsmash\ngetup         | UpB/Ftilt/Upsmash\ngetup attack  | shield -> UpB\nledge jump    | detonate\nDBJump in     | detonate\nstall         | detonate\ngrab Bomb     | detonate early\n\nNo Bomb:\nstall         | Dsmash\nledge jump    | Fair/Ftilt/Dashatt\nroll          | Ftilt/Upsmash"
+    },
+    {
+     "title": "EdgeGrd",
+     "body": "EDGEGRD\nStart: Fthrow/Bthrow/Nair/SdB\nBest: above them, Z-drop Bomb\n  where they recover -> NB\nLow rec : Dair/Nair/ Dthrow Bomb\nHigh rec: Upthrow Bomb, FHop\n  charge NB, shoot Bomb\nFull NB: airdodge -> Dair/Nair\nSdB keeps them offstage\nDon't force Bomb every time"
+    },
+    {
+     "title": "Recovery",
+     "body": "BOMB RECOVERY (DB)\n1 drift to stage (face stage)\n2 DB pull Bomb\n3 wait for pull anim to end\n4 Z-drop\n5 DB detonate\n! no drift during pull\n! Bomb drops where it's drawn\n! Z-drop too early = harder\nHit from behind, facing blast\n  zone: don't drift at all\nHold down: short, up: far\n\nVariation  | Note\nSdB        | auto-turn, easy, slow\nNB B-rev   | harder, faster\nNB 2x B-rev| vs offstage EdgeGrd\nfastfall   | low rec / under stage\nswitch side| under stage, avoid trap\n\nLEDGE\nLet go, C-stick Bomb at wall,\n  detonate + tech\nTech: Jump+Shield = wall jump\nLow + no DBJump = hard"
+    },
+    {
+     "title": "KillConfrm and loops",
+     "body": "%      | Route\n0      | SdB -> SHop Z-drop Nair\n       |  -> SHop Z-drop Dair\n40-70  | FHop Z-drop Nair ff, dash\n       |  SHop Z-drop, footstool\n       |  -> detonate\n60-70+ | Bomb loop: SHop Z-drop\n       |  Fair/Bair ff, dash, repeat\n       |  end UpB or Z-drop Dair\n90     | SHop Z-drop, Bair, catch\n       |  throw Bomb -> grab/jab\nany    | Bair -> UpB (simple)"
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "Fair",
+   "forward air"
+  ],
+  [
+   "Bair",
+   "back air"
+  ],
+  [
+   "Upair",
+   "up air"
+  ],
+  [
+   "Dair",
+   "down air"
+  ],
+  [
+   "Nair",
+   "neutral air"
+  ],
+  [
+   "Ftilt",
+   "forward tilt"
+  ],
+  [
+   "Uptilt",
+   "up tilt"
+  ],
+  [
+   "Dtilt",
+   "down tilt"
+  ],
+  [
+   "jab",
+   "jab"
+  ],
+  [
+   "Fsmash",
+   "forward smash"
+  ],
+  [
+   "Upsmash",
+   "up smash"
+  ],
+  [
+   "Dsmash",
+   "down smash"
+  ],
+  [
+   "Dashatt",
+   "dash attack"
+  ],
+  [
+   "NB",
+   "neutral special"
+  ],
+  [
+   "SdB",
+   "side special"
+  ],
+  [
+   "UpB",
+   "up special"
+  ],
+  [
+   "DB",
+   "down special"
+  ],
+  [
+   "grab",
+   "grab"
+  ],
+  [
+   "Fthrow",
+   "forward throw"
+  ],
+  [
+   "Bthrow",
+   "back throw"
+  ],
+  [
+   "Upthrow",
+   "up throw"
+  ],
+  [
+   "Dthrow",
+   "down throw"
+  ],
+  [
+   "SHop",
+   "short hop"
+  ],
+  [
+   "FHop",
+   "full hop"
+  ],
+  [
+   "DBJump",
+   "double jump"
+  ],
+  [
+   "OoShld",
+   "out of shield"
+  ],
+  [
+   "KillConfrm",
+   "kill confirm"
+  ],
+  [
+   "%",
+   "percent"
+  ],
+  [
+   "LdgeTrap",
+   "ledge trap"
+  ],
+  [
+   "EdgeGrd",
+   "edgeguard"
+  ],
+  [
+   "Combo",
+   "combo"
+  ],
+  [
+   "->",
+   "leads into"
+  ],
+  [
+   "LndgLag",
+   "landing lag"
+  ],
+  [
+   "frm",
+   "frame(s)"
+  ],
+  [
+   "Advtg",
+   "advantage"
+  ],
+  [
+   "DisAdvtg",
+   "disadvantage"
+  ],
+  [
+   "Bair1",
+   "first hit of a multi-hit move"
+  ]
+ ]
+}
