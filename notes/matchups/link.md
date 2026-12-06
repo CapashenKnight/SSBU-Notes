@@ -516,7 +516,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 > {ty:Even} Link wins **49%** (23–24 in 47 sets)
 
 ### Do
-+ Use Nair to pop Mii Gunner's Bombs
++ Use Nair to pop Mii Gunner's bombs
 + Punish Mii Gunner's recovery when it's open
 + Mix up your high recovery to deny easy coverage
 
