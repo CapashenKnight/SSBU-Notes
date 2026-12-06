@@ -182,7 +182,7 @@
 
 ## Matchup tierlist
 > Link's win rate vs each character (start.gg tournament sets, last 12 months, updated Dec 3, 2026). Overall: **47%**.
-> Tap a portrait for that matchup's tips and VODs.
+> Tap a portrait for that matchup's tips.
 
 ### {tg:Good} 55%+ (11)
 @ Sheik | {g:61%} | https://smashmatchup.com/fighters/sheik-180.webp | #link/vs/sheik
