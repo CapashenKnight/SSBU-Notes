@@ -7,6 +7,14 @@
 - Weak to fast close-up pressure
 - Easy to combo, few ledge options
 
+### Quick stats
+| | |
+|---|---|
+| Weight | 104 (heavy, lives long) |
+| Jump squat | 3 frames |
+| Short hop | 33 frames in the air (22 with fastfall) |
+| Full hop | 45 frames in the air (30 with fastfall) |
+
 ### Specials
 | | | | |
 |---|---|---|---|
@@ -21,25 +29,50 @@
 | {tr:Disadvantage} | Double jump / fastfall / airdodge to land, Bomb recovery |
 
 ## Move cheat sheet
-| Move | Use | On shield |
-|---|---|---|
-| Nair | pressure, edgeguard | {g:safe spaced} |
-| Fair | wall, vs jumps | {g:Fair2 low + spaced} |
-| Bair | fastest aerial, out of shield | {g:Bair1 spaced} |
-| Upair | juggle, vs double jump | – |
-| Dair | landing, spike | {r:unsafe} |
-| Uptilt | hits behind, anti-air | {r:unsafe} |
-| Dtilt | poke -> Upair | {g:safe at max range} |
-| Ftilt | ledge, mixup | {g:safe at max range} |
-| Dash attack | punish drift | {r:unsafe} |
-| Upsmash | catch landing | – |
-| Dsmash | vs ledge stall | – |
-| Fsmash | punish, {k:reads} | {g:tip fairly safe} |
-| jab | vs shield release | {r:unsafe} |
-| NB | harass, edgeguard | – |
-| SideB | core pressure | {g:safe close} |
-| UpB | out of shield, burst | {r:risky} |
-| grab | very fast | {g:low lag} |
+> **Startup** = frames until the move hits. **On shield** = frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish.
+
+| Move | Use | Startup | On shield |
+|---|---|---|---|
+| Nair | pressure, edgeguard | 7 | {g:-1 spaced} |
+| Fair | wall, vs jumps | 16 / 24 | -7, {g:Fair2 low + spaced} |
+| Bair | fastest aerial, out of shield | 6 | {g:-3 Bair1 spaced} |
+| Upair | juggle, vs double jump | 11 | -8 |
+| Dair | landing, spike | 14 | {r:-13} |
+| Uptilt | hits behind, anti-air | 8 | {r:-16} |
+| Dtilt | poke -> Upair | 10 | -11, {g:safe at max range} |
+| Ftilt | ledge, mixup | 15 | -12, {g:safe at max range} |
+| Dash attack | punish drift | 20 | {r:-19} |
+| Upsmash | catch landing | 10 | {r:-28} |
+| Dsmash | vs ledge stall | 12 | {r:-31} |
+| Fsmash | punish, {k:reads} | 17 | {r:-23 tip, -27 close} |
+| jab | vs shield release | 7 | {r:-12} |
+| NB | harass, edgeguard | 16 (full charge 52) | {r:-15 up close} |
+| SideB | core pressure | 27 | -7, {g:safe close} |
+| UpB | out of shield, burst | 7 | {r:-56} |
+| grab | very fast | 6 | – |
+
+### Out of shield
+Fastest moves after blocking an attack.
+| Option | Frames |
+|---|---|
+| UpB | 7 (front hit only), {r:-56 if blocked} |
+| Bair | 9 |
+| Nair | 10 |
+| Upsmash | 10 |
+| grab | 10 |
+| Drop shield | 11 |
+
+### Landing lag
+Frames stuck on the ground if you land during the move.
+| Move | Landing lag |
+|---|---|
+| Nair | {g:6} |
+| Bair | {g:6} |
+| Fair | 11 |
+| Upair | 14 |
+| Dair | {r:19} |
+| Air dodge | 10 |
+| UpB in the air | {r:30} |
 
 ## Dthrow combos
 | % | No DI | DI in | DI away |
@@ -65,6 +98,14 @@
 
 > **Full hop Nair + fastfall** {g:beats jumps} and pressures shield. {r:Loses to parry.}
 > Mix up with: fastfall grab, double jump Nair, or SideB.
+
+### Landing with no lag
+| Move | No landing lag when |
+|---|---|
+| Nair | {g:full hop Nair, no fastfall} (autocancels from frame 36) |
+| Nair | short hop Nair: only 6 frames of landing lag |
+| Bair | {g:short hop Bair right away, no fastfall} (autocancels from frame 29) |
+| Upair | {g:full hop Upair right away, no fastfall} (autocancels from frame 43) |
 
 ### On hit
 | Hit | % | Follow-up |
@@ -282,6 +323,7 @@
 4. [How to use the Remote Bomb #3](https://www.youtube.com/watch?v=nmpLGNRTYm0)
 5. [How to Bomb recover (Link Guide #1)](https://www.youtube.com/watch?v=htrWn8QT6TA)
 6. [Link matchup chart and tips (smashmatchup.com)](https://smashmatchup.com/m/link)
+7. [Link frame data (ultimateframedata.com)](https://ultimateframedata.com/link)
 
 ### Color key
 {tg:safe / good} {tr:unsafe / risky} {tk:kill} {tp:percent}
