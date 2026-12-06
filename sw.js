@@ -1,5 +1,5 @@
 // Offline cache. build.py updates VERSION whenever the notes or app change.
-const VERSION = "4143c1d7";
+const VERSION = "18ac6508";
 const FILES = ["./", "index.html", "app.js", "style.css", "notes.json", "manifest.json", "icon-180.png", "icon-512.png"];
 
 self.addEventListener("install", (e) => {

@@ -5,7 +5,9 @@ function esc(s) {
   return s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
 }
 
-function setBar(title, showBack) {
+let backTo = "";
+function setBar(title, showBack, back = "") {
+  backTo = back;
   $("title").textContent = title;
   $("back").hidden = !showBack;
   $("count").textContent = "";
@@ -71,10 +73,11 @@ function render(md) {
     }
     if (/^\d+\. /.test(l)) { out.push(`<ol class="card">${take(/^\d+\. /).map((x) => `<li>${inline(x.replace(/^\d+\. /, ""))}</li>`).join("")}</ol>`); continue; }
     if (l.startsWith("@ ")) {
-      // Portrait grid: "@ Name | {g:61%} | image url | link url". Tapping a tile opens the link.
+      // Portrait grid: "@ Name | {g:61%} | image url | link". Tapping a tile opens the link ("#link/vs/sheik" = in-app matchup page).
       out.push(`<div class="grid">${take(/^@ /).map((x) => {
         const [name, pct, img, url] = x.slice(2).split("|").map((c) => c.trim());
-        return `<a class="tile" href="${esc(url)}" target="_blank" rel="noopener">` +
+        const ext = url.startsWith("#") ? "" : ` target="_blank" rel="noopener"`;
+        return `<a class="tile" href="${esc(url)}"${ext}>` +
           `<span class="pic"><img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()"><i>${esc(name.slice(0, 2))}</i></span>` +
           `<span class="nm">${esc(name)}</span><span class="wr">${inline(pct)}</span></a>`;
       }).join("")}</div>`);
@@ -115,10 +118,20 @@ function showCharacter(c, startPage) {
   mark(start);
 }
 
+// One matchup page (from notes/matchups/<character>.md), opened from a portrait tile. Back returns to the tile's page.
+function showMatchup(c, slug) {
+  const m = (c.matchups || {})[slug];
+  if (!m) return showCharacter(c, 0);
+  const from = c.pages.findIndex((p) => p.body.includes(`#${c.id}/vs/`));
+  setBar(`vs ${m.name}`, true, `${c.id}/${from + 1}`);
+  $("view").innerHTML = `<section class="page solo">${render(m.body)}</section>`;
+}
+
 function route() {
-  const [id, page] = location.hash.slice(1).split("/");
+  const [id, page, slug] = location.hash.slice(1).split("/");
   const c = data.characters.find((x) => x.id === id);
-  if (c) showCharacter(c, (parseInt(page) || 1) - 1);
+  if (c && page === "vs") showMatchup(c, slug);
+  else if (c) showCharacter(c, (parseInt(page) || 1) - 1);
   else if (id === "glossary") showGlossary();
   else showHome();
 }
@@ -127,7 +140,7 @@ $("view").addEventListener("click", (e) => {
   const b = e.target.closest("[data-go]");
   if (b) location.hash = b.dataset.go;
 });
-$("back").onclick = () => { location.hash = ""; };
+$("back").onclick = () => { location.hash = backTo; };
 window.addEventListener("hashchange", route);
 
 fetch("notes.json").then((r) => r.json()).then((d) => { data = d; route(); });

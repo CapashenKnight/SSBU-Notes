@@ -84,3 +84,5 @@ strong .mv, th .mv { font-size: inherit; }
 .tile .nm { color: var(--text); font-size: 11px; line-height: 1.2; min-height: 2.4em; display: flex; align-items: center; }
 .tile .wr { color: var(--muted); font-size: 13px; font-weight: 700; }
 .tile, .tile:visited { color: var(--text); text-decoration: none; }
+.page.solo { height: 100%; }
+#index[hidden] { display: none; }
