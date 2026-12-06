@@ -14,9 +14,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - UpB's aerial version in neutral gets punished, so avoid it
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/sheik). Tips rewritten in short form.
-
 ## mega-man: Mega Man
 > {tg:Good} Link wins **60%** (84–57 in 141 sets)
 > Best stage: Pokémon Stadium 2 at {p:75%} (9–3 in games)
@@ -31,9 +28,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 - Don't crowd Mega Man, or you'll lose the lead and get grabbed
 - Respect Mega Man's Bomb and don't walk into it
 - Lagging UpB gets punished hard, so recover carefully
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/mega-man). Tips rewritten in short form.
-
 ## pit: Pit
 > {tg:Good} Link wins **60%** (53–36 in 89 sets)
 
@@ -47,9 +41,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 - Avoid getting clipped while cornered; escape before it starts
 - Don't sit in shield waiting; it leaves you open to punishment
 - Stay patient and smart when Pit's projectiles start pressuring you
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/pit). Tips rewritten in short form.
-
 ## chrom: Chrom
 > {tg:Good} Link wins **58%** (42–30 in 72 sets)
 
@@ -62,9 +53,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Link's vertical recovery is weak, and predictable UpB paths can be intercepted
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/chrom). Tips rewritten in short form.
-
 ## toon-link: Toon Link
 > {tg:Good} Link wins **57%** (91–70 in 161 sets)
 > Best stage: Pokémon Stadium 2, {p:40%} (4–6 in 10 games)
@@ -74,17 +62,11 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 + Use sour-spot Nair to punish Toon Link's recovery or approaches
 + Dtilt punishes Toon Link's spot dodging, which otherwise avoids Tomahawk or shields
 + Bthrow from mid-stage gives stronger knockback than Fthrow, often a kill
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/toon-link). Tips rewritten in short form.
-
 ## marth: Marth
 > {tg:Good} Link wins **57%** (48–36 in 84 sets)
 
 ### Do
 + Don't throw SideB where Marth can shield it and punish
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/marth). Tips rewritten in short form.
-
 ## lucario: Lucario
 > {tg:Good} Link wins **57%** (47–35 in 82 sets)
 > Best stage: Pokémon Stadium 2, {p:56%} (5–4 in 9 games)
@@ -99,9 +81,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - That same UpB out of shield is very risky if Lucario shields it
 - UpB recovery is predictable, and Lucario's Down B can counter it
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/lucario). Tips rewritten in short form.
-
 ## ryu: Ryu
 > {tg:Good} Link wins **56%** (63–49 in 112 sets)
 > Best stage: Small Battlefield ({p:75%})
@@ -115,9 +94,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Ryu's Focus Attack has armor from frame 1; use multi-hit or strong disjointed kills
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/ryu). Tips rewritten in short form.
-
 ## dark-pit: Dark Pit
 > {tg:Good} Link wins **56%** (48–37 in 85 sets)
 > Best stage: Pokémon Stadium 2, {p:63%} (5–3 in 8 games)
@@ -129,9 +105,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Commit to stronger killing options to avoid resetting against Dark Pit
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/dark-pit). Tips rewritten in short form.
-
 ## joker: Joker
 > {tg:Good} Link wins **56%** (256–198 in 454 sets)
 > Best stage: Final Destination ({p:82%})
@@ -143,9 +116,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Plain front approaches get reset by Joker's out of shield options
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/joker). Tips rewritten in short form.
-
 ## king-k-rool: King K. Rool
 > {tg:Good} Link wins **55%** (157–131 in 288 sets)
 > Best stage: Battlefield {p:80%}
@@ -159,9 +129,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Gut Check counters and reflects NB and SideB
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/king-k-rool). Tips rewritten in short form.
-
 ## little-mac: Little Mac
 > {ty:Even} Link wins **54%** (163–139 in 302 sets)
 > Best stage: Small Battlefield ({p:59%})
@@ -172,9 +139,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Hollow Bastion is Link's worst stage at {p:44%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/little-mac). Tips rewritten in short form.
-
 ## pikachu: Pikachu
 > {ty:Even} Link wins **54%** (111–96 in 207 sets)
 > Best stage: Final Destination ({p:75%})
@@ -191,9 +155,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Link's weight of 104 makes him easy to combo and juggle
 - Small Battlefield is Link's toughest stage at {p:40%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/pikachu). Tips rewritten in short form.
-
 ## diddy-kong: Diddy Kong
 > {ty:Even} Link wins **53%** (132–119 in 251 sets)
 > Best stage: Pokémon Stadium 2 ({p:72%})
@@ -208,9 +169,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - UpB is {r:-56 on shield}; a whiff leaves Link open to Diddy
 - Final Destination is the worst stage for Link at {p:7%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/diddy-kong). Tips rewritten in short form.
-
 ## rosalina: Rosalina & Luma
 > {ty:Even} Link wins **53%** (34–30 in 64 sets)
 
@@ -224,9 +182,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Gravitational Pull can cancel your Bomb and SideB zoning
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/rosalina). Tips rewritten in short form.
-
 ## greninja: Greninja
 > {ty:Even} Link wins **52%** (129–118 in 247 sets)
 > Best stage: Small Battlefield, {p:65%}
@@ -242,9 +197,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Greninja's close-range pressure and combo extensions need careful handling
 - Pokémon Stadium 2 is Link's weakest stage at {p:56%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/greninja). Tips rewritten in short form.
-
 ## mii-brawler: Mii Brawler
 > {ty:Even} Link wins **52%** (112–103 in 215 sets)
 > Best stage: Hollow Bastion, {p:75%}
@@ -258,9 +210,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Slow Fair gap can get punished by Mii Brawler's Dtilt
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/mii-brawler). Tips rewritten in short form.
-
 ## pac-man: Pac-Man
 > {ty:Even} Link wins **52%** (86–80 in 166 sets)
 > Best stage: Small Battlefield, {p:81%}
@@ -275,9 +224,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 - Bonus Fruit zoning pressures Link from range
 - Fire Hydrant can trap Link's approaches
 - Final Destination is Link's toughest stage, at {p:22%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/pac-man). Tips rewritten in short form.
-
 ## young-link: Young Link
 > {ty:Even} Link wins **52%** (84–78 in 162 sets)
 > Best stage: Pokémon Stadium 2, {p:69%} (small sample)
@@ -291,9 +237,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Watch his edgeguarding while Link recovers from the ledge
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/young-link). Tips rewritten in short form.
-
 ## isabelle: Isabelle
 > {ty:Even} Link wins **52%** (71–65 in 136 sets)
 > Best stage: Small Battlefield, {p:45%} (10–12 in 22 games)
@@ -306,18 +249,12 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Don't stay on the ledge
 - Don't let her outspace you with Fair
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/isabelle). Tips rewritten in short form.
-
 ## incineroar: Incineroar
 > {ty:Even} Link wins **51%** (174–166 in 340 sets)
 > Best stage: Battlefield, {p:78%} (7–2 in 9 games)
 
 ### Do
 + Watch his shield first, then go for grabs
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/incineroar). Tips rewritten in short form.
-
 ## bowser: Bowser
 > {ty:Even} Link wins **51%** (134–127 in 261 sets)
 > Best stage: Pokémon Stadium 2 ({p:54%})
@@ -330,9 +267,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Bowser at high % becomes hard to kill
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/bowser). Tips rewritten in short form.
-
 ## zero-suit-samus: Zero Suit Samus
 > {ty:Even} Link wins **51%** (94–90 in 184 sets)
 > Best stage: Pokémon Stadium 2, {p:63%} (small sample)
@@ -346,9 +280,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Predictable UpB path exposes Link's head to her downward aerials
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/zero-suit-samus). Tips rewritten in short form.
-
 ## sephiroth: Sephiroth
 > {ty:Even} Link wins **51%** (91–87 in 178 sets)
 > Best stage: Pokémon Stadium 2 ({p:67%})
@@ -361,9 +292,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Raw get-up attacks can be punished by Upsmash
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/sephiroth). Tips rewritten in short form.
-
 ## ike: Ike
 > {ty:Even} Link wins **51%** (86–82 in 168 sets)
 > Best stage: Pokémon Stadium 2 ({p:40%})
@@ -374,9 +302,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Predictable ledge habits invite an early Ftilt
 - Ike's Dair punishes sloppy, low recovery attempts
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/ike). Tips rewritten in short form.
-
 ## pyra-mythra: Pyra / Mythra
 > {ty:Even} Link wins **50%** (191–190 in 381 sets)
 > Best stage: Town and City, {p:65%}
@@ -392,9 +317,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - UpB path is predictable and leaves the head open to spikes
 - Small Battlefield is Link's toughest stage at {p:38%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/pyra-mythra). Tips rewritten in short form.
-
 ## roy: Roy
 > {ty:Even} Link wins **50%** (161–163 in 324 sets)
 > Best stage: Pokémon Stadium 2 ({p:57%}, 13–10 in 23 games)
@@ -406,9 +328,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Staying too close lets Roy land sour Upair on shield
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/roy). Tips rewritten in short form.
-
 ## wolf: Wolf
 > {ty:Even} Link wins **50%** (158–159 in 317 sets)
 > Best stage: Battlefield, {p:92%} (11–1 in 12 games)
@@ -423,9 +342,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Predictable projectiles get reflected by Wolf's Reflector from frame 6
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/wolf). Tips rewritten in short form.
-
 ## king-dedede: King Dedede
 > {ty:Even} Link wins **50%** (124–125 in 249 sets)
 > Best stage: Smashville ({p:70%})
@@ -439,9 +355,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Close-range projectiles get swallowed by Inhale from frame 14
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/king-dedede). Tips rewritten in short form.
-
 ## inkling: Inkling
 > {ty:Even} Link wins **50%** (112–111 in 223 sets)
 > Best stage: Pokémon Stadium 2 ({p:44%})
@@ -449,9 +362,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Do
 + Hold SideB in neutral to outrange Inkling's approach
 + Use stages without platforms to keep spacing on Inkling
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/inkling). Tips rewritten in short form.
-
 ## zelda: Zelda
 > {ty:Even} Link wins **50%** (105–103 in 208 sets)
 > Best stage: Pokémon Stadium 2 ({p:50%})
@@ -466,9 +376,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 - SideB is slow and gets reflected easily; don't throw it carelessly
 - Her Lightning Kick sweetspots deal {p:20%}; respect her aerial space
 - Whiffed UpB out of shield is {r:-56 on shield}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/zelda). Tips rewritten in short form.
-
 ## bowser-jr: Bowser Jr.
 > {ty:Even} Link wins **50%** (94–95 in 189 sets)
 > Best stage: Pokémon Stadium 2 ({p:64%})
@@ -484,9 +391,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Bowser Jr.'s juggle combos can string Link along
 - Town and City is Link's weakest stage at {p:44%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/bowser-jr). Tips rewritten in short form.
-
 ## corrin: Corrin
 > {ty:Even} Link wins **50%** (83–83 in 166 sets)
 > Best stage: Kalos Pokémon League, {p:63%} (small sample)
@@ -500,9 +404,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Corrin's armored forms are a hazard; shield them or hit early
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/corrin). Tips rewritten in short form.
-
 ## jigglypuff: Jigglypuff
 > {ty:Even} Link wins **50%** (82–81 in 163 sets)
 > Best stage: Pokémon Stadium 2 ({p:67%}, small sample)
@@ -514,9 +415,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Jigglypuff gets early kills, and Link falls fast
 - Double jumping early when recovering invites an early stock loss
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/jigglypuff). Tips rewritten in short form.
-
 ## lucina: Lucina
 > {ty:Even} Link wins **50%** (79–80 in 159 sets)
 > Best stage: Smashville, {p:63%} (5–3 in 8 games)
@@ -530,9 +428,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Her Counter (DB) can intercept your UpB recovery
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/lucina). Tips rewritten in short form.
-
 ## piranha-plant: Piranha Plant
 > {ty:Even} Link wins **50%** (73–74 in 147 sets)
 > Best stage: Pokémon Stadium 2 ({p:64%})
@@ -542,9 +437,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Vary your patterns; good players read Link's habits
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/piranha-plant). Tips rewritten in short form.
-
 ## ness: Ness
 > {ty:Even} Link wins **49%** (160–167 in 327 sets)
 > Best stage: Small Battlefield ({p:52%})
@@ -557,9 +449,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Don't give Ness too much space
 - Lying on the ground in tumble lets Ness jab lock you
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/ness). Tips rewritten in short form.
-
 ## sora: Sora
 > {ty:Even} Link wins **49%** (104–109 in 213 sets)
 > Best stage: Town and City ({p:63%})
@@ -574,9 +463,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Sora's DB counter can reflect your Bomb or NB
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/sora). Tips rewritten in short form.
-
 ## kirby: Kirby
 > {ty:Even} Link wins **49%** (98–102 in 200 sets)
 > Best stage: Pokémon Stadium 2 ({p:47%})
@@ -587,9 +473,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 + From {p:80%}, confirm into kills on his jumps near ledge
 + Stand still and punish whiffs with Ftilt, or full hop over him
 + Keep Kirby at range with projectiles; his air speed is slow
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/kirby). Tips rewritten in short form.
-
 ## mii-gunner: Mii Gunner
 > {ty:Even} Link wins **49%** (23–24 in 47 sets)
 
@@ -601,9 +484,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Don't walk up to a charging Mii Gunner
 - Dash attack into shield gets punished by smash attacks
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/mii-gunner). Tips rewritten in short form.
-
 ## cloud: Cloud
 > {ty:Even} Link wins **48%** (235–250 in 485 sets)
 > Best stage: Pokémon Stadium 2 ({p:67%})
@@ -618,9 +498,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Hollow Bastion is Link's toughest stage at {p:38%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/cloud). Tips rewritten in short form.
-
 ## captain-falcon: Captain Falcon
 > {ty:Even} Link wins **48%** (156–170 in 326 sets)
 > Best stage: Town and City ({p:67%})
@@ -633,9 +510,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - UpB near the ledge is unsafe
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/captain-falcon). Tips rewritten in short form.
-
 ## mario: Mario
 > {ty:Even} Link wins **48%** (151–164 in 315 sets)
 > Best stage: Smashville ({p:63%})
@@ -646,9 +520,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Mario's cape can turn your projectiles around
 - Don't drop shield carelessly under his Ftilt pressure
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/mario). Tips rewritten in short form.
-
 ## falco: Falco
 > {ty:Even} Link wins **48%** (133–143 in 276 sets)
 > Best stage: Pokémon Stadium 2, {p:38%} (6–10 in 16 games)
@@ -662,9 +533,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Watch his Blaster and his Fire Bird / Phantasm recovery paths
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/falco). Tips rewritten in short form.
-
 ## byleth: Byleth
 > {ty:Even} Link wins **48%** (91–98 in 189 sets)
 > Best stage: Pokémon Stadium 2 ({p:50%})
@@ -673,9 +541,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 + Bait shields with SideB to set up free grabs
 + Use SideB to cover Byleth's recovery
 + Drop Bombs under Byleth, then finish with NB
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/byleth). Tips rewritten in short form.
-
 ## wii-fit-trainer: Wii Fit Trainer
 > {ty:Even} Link wins **48%** (80–87 in 167 sets)
 > Best stage: Pokémon Stadium 2 ({p:70%})
@@ -685,9 +550,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Smashville is Link's toughest stage at {p:22%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/wii-fit-trainer). Tips rewritten in short form.
-
 ## robin: Robin
 > {ty:Even} Link wins **48%** (55–60 in 115 sets)
 
@@ -696,9 +558,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 + Use Bombs to clank Robin's projectiles away and keep moving
 + Read his Arcfire and anti-air his laggy approaches
 + Jump in after baiting out Arcfire for a free hit
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/robin). Tips rewritten in short form.
-
 ## shulk: Shulk
 > {ty:Even} Link wins **48%** (50–54 in 104 sets)
 
@@ -710,9 +569,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Speed Art outruns Link, whose dash is among the slowest
 - Shulk's ledge traps punish risky recoveries; use Bomb to escape
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/shulk). Tips rewritten in short form.
-
 ## pichu: Pichu
 > {ty:Even} Link wins **48%** (49–54 in 103 sets)
 
@@ -725,9 +581,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Dash attack is slow (frame 20, {r:-19 on shield}); Pichu punishes it
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/pichu). Tips rewritten in short form.
-
 ## yoshi: Yoshi
 > {ty:Even} Link wins **47%** (188–210 in 398 sets)
 > Best stage: Pokémon Stadium 2, {p:50%} (22–22 in 44 games)
@@ -743,9 +596,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Yoshi's air mobility is hard to manage
 - His double jump can escape normal combo strings
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/yoshi). Tips rewritten in short form.
-
 ## banjo: Banjo & Kazooie
 > {ty:Even} Link wins **47%** (83–95 in 178 sets)
 > Best stage: Small Battlefield, {p:50%}
@@ -759,9 +609,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Banjo's aggressive aerial approaches can pressure Link
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/banjo). Tips rewritten in short form.
-
 ## ken: Ken
 > {ty:Even} Link wins **47%** (84–94 in 178 sets)
 > Best stage: Small Battlefield, {p:64%} (16–9 in 25 games)
@@ -772,9 +619,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 + A held Bomb can break combos
 + At high %, SideB -> Upsmash kills, also out of shield
 + Hylian Shield blocks Hadoken while standing or crouching
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/ken). Tips rewritten in short form.
-
 ## lucas: Lucas
 > {ty:Even} Link wins **47%** (80–89 in 169 sets)
 > Best stage: Final Destination, {p:30%} (small sample)
@@ -782,9 +626,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Do
 + Fire projectiles to cut off Lucas's jump options
 + Stay close during his animations to deny his punishes
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/lucas). Tips rewritten in short form.
-
 ## mr-game-and-watch: Mr. Game & Watch
 > {ty:Even} Link wins **46%** (137–158 in 295 sets)
 > Best stage: Pokémon Stadium 2 ({p:53%})
@@ -798,9 +639,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Heavy shielding invites his frame 3 UpB
 - His Dair spikes can stop your momentum
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/mr-game-and-watch). Tips rewritten in short form.
-
 ## duck-hunt: Duck Hunt
 > {ty:Even} Link wins **46%** (40–47 in 87 sets)
 > Best stage: Pokémon Stadium 2, {p:63%}
@@ -815,9 +653,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 - UpB is {r:-56 on shield} and leaves Link's head open when recovering
 - Duck Hunt's gunmen can stop Link's SideB
 - Small Battlefield is Link's toughest stage at {p:22%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/duck-hunt). Tips rewritten in short form.
-
 ## villager: Villager
 > {ty:Even} Link wins **46%** (30–35 in 65 sets)
 
@@ -826,9 +661,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Watch for Timber's axe when Villager is offstage
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/villager). Tips rewritten in short form.
-
 ## terry: Terry
 > {tr:Hard} Link wins **45%** (203–249 in 452 sets)
 > Best stage: Small Battlefield ({p:63%})
@@ -836,9 +668,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Do
 + Shield and wait to punish his desperate kill attempts
 + Drift to bait his aerials, then punish whiffs
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/terry). Tips rewritten in short form.
-
 ## luigi: Luigi
 > {tr:Hard} Link wins **45%** (166–206 in 372 sets)
 > Best stage: Town and City, {p:75%} (only 8 games)
@@ -852,9 +681,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - His combos can end in a guaranteed UpB kill
 - Pokémon Stadium 2 is Link's toughest stage at {p:40%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/luigi). Tips rewritten in short form.
-
 ## sonic: Sonic
 > {tr:Hard} Link wins **45%** (122–150 in 272 sets)
 > Best stage: Small Battlefield, {p:46%}
@@ -864,9 +690,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Final Destination is toughest, Link wins only {p:24%} there
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/sonic). Tips rewritten in short form.
-
 ## fox: Fox
 > {tr:Hard} Link wins **45%** (106–129 in 235 sets)
 > Best stage: Small Battlefield ({p:57%}, small sample)
@@ -881,9 +704,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - UpB out of shield is {r:-56 on shield}: risky
 - Fair has 11 frames of landing lag
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/fox). Tips rewritten in short form.
-
 ## wario: Wario
 > {tr:Hard} Link wins **45%** (80–98 in 178 sets)
 > Best stage: Pokémon Stadium 2 ({p:56%})
@@ -891,9 +711,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Do
 + At high %, play around his obvious kill attempts to force worse choices
 + Stay offstage for long stretches to make him impatient
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/wario). Tips rewritten in short form.
-
 ## peach: Peach
 > {tr:Hard} Link wins **45%** (65–78 in 143 sets)
 > Best stage: Small Battlefield ({p:60%})
@@ -904,9 +721,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 + Cover her recovery with a Bomb
 + Use Upair to juggle and extend combos
 + Be patient when Peach tries to land from float
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/peach). Tips rewritten in short form.
-
 ## mewtwo: Mewtwo
 > {tr:Hard} Link wins **45%** (54–65 in 119 sets)
 > Best stage: Pokémon Stadium 2 ({p:50%})
@@ -915,9 +729,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 + Don't rush shield pressure; Mewtwo has strong out of shield options
 + Mix patience and aggression; at some point you must commit
 + Back off when a hit won't lead into a real follow-up
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/mewtwo). Tips rewritten in short form.
-
 ## samus: Samus
 > {tr:Hard} Link wins **44%** (154–195 in 349 sets)
 > Best stage: Pokémon Stadium 2 ({p:61%})
@@ -927,9 +738,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Small Battlefield is Link's toughest stage, only {p:40%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/samus). Tips rewritten in short form.
-
 ## hero: Hero
 > {tr:Hard} Link wins **44%** (112–143 in 255 sets)
 > Best stage: Town and City, {p:55%}
@@ -943,17 +751,11 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Jumping around at high % leaves you open
 - Lying still after a Bomb hit gets you jab locked
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/hero). Tips rewritten in short form.
-
 ## dark-samus: Dark Samus
 > {tr:Hard} Link wins **44%** (44–55 in 99 sets)
 
 ### Do
 + Use your projectiles to answer her projectiles
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/dark-samus). Tips rewritten in short form.
-
 ## donkey-kong: Donkey Kong
 > {tr:Hard} Link wins **43%** (119–161 in 280 sets)
 > Best stage: Pokémon Stadium 2 ({p:42%})
@@ -968,9 +770,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Don't trade projectiles with his Hand Slap
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/donkey-kong). Tips rewritten in short form.
-
 ## ice-climbers: Ice Climbers
 > {tr:Hard} Link wins **43%** (43–58 in 101 sets)
 > Best stage: Pokémon Stadium 2, {p:40%} (6–9 in 15 games)
@@ -979,9 +778,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 + Keep your distance from Popo and Nana
 + Bair1 for spacing and kills
 + Turn Bair forward with a turnaround or the right stick
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/ice-climbers). Tips rewritten in short form.
-
 ## pokemon-trainer: Pokémon Trainer
 > {tr:Hard} Link wins **43%** (99–129 in 228 sets)
 > Best stage: Small Battlefield ({p:64%})
@@ -991,9 +787,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Smashville is Link's toughest stage, only {p:25%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/pokemon-trainer). Tips rewritten in short form.
-
 ## mii-swordfighter: Mii Swordfighter
 > {tr:Hard} Link wins **42%** (45–61 in 106 sets)
 > Best stage: Pokémon Stadium 2, {p:63%} (10–6 in 16 games)
@@ -1007,9 +800,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - UpB is predictable and leaves Link's head open to spikes
 - UpB out of shield is very punishable ({r:-56 on shield})
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/mii-swordfighter). Tips rewritten in short form.
-
 ## palutena: Palutena
 > {tr:Hard} Link wins **42%** (150–210 in 360 sets)
 > Best stage: Small Battlefield, {p:74%} (14–5 in 19 games)
@@ -1025,9 +815,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Her Bair has arm invincibility and can beat your sword
 - Link's predictable recovery path is open to spikes
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/palutena). Tips rewritten in short form.
-
 ## rob: R.O.B.
 > {tr:Hard} Link wins **41%** (175–248 in 423 sets)
 > Best stage: Town and City ({p:55%})
@@ -1043,9 +830,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - He jumps offstage to hit Link's recovery with Fair
 - Arm Rotor reflects projectiles from frame 13
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/rob). Tips rewritten in short form.
-
 ## dr-mario: Dr. Mario
 > {tr:Hard} Link wins **41%** (60–86 in 146 sets)
 > Best stage: Pokémon Stadium 2, {p:43%}
@@ -1058,9 +842,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - His frame 3 out of shield option punishes close sword swings
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/dr-mario). Tips rewritten in short form.
-
 ## olimar: Olimar
 > {tr:Hard} Link wins **41%** (21–30 in 51 sets)
 
@@ -1073,9 +854,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - UpB recovery is predictable and leaves Link's head open
 - Red Pikmin fire can set off your Bomb early
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/olimar). Tips rewritten in short form.
-
 ## simon: Simon
 > {tr:Hard} Link wins **41%** (9–13 in 22 sets)
 
@@ -1089,9 +867,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - His whip range forces Link to work past it
 - His Cross and Axe are a constant threat
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/simon). Tips rewritten in short form.
-
 ## snake: Snake
 > {tr:Hard} Link wins **40%** (127–192 in 319 sets)
 > Best stage: Small Battlefield, {p:38%} (6–10 in 16 games)
@@ -1105,9 +880,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Careless projectiles can set off his grenades in Link's face
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/snake). Tips rewritten in short form.
-
 ## bayonetta: Bayonetta
 > {tr:Hard} Link wins **40%** (94–143 in 237 sets)
 > Best stage: Small Battlefield ({p:48%})
@@ -1122,9 +894,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Predictable UpB recovery is open to spikes and her offstage game
 - Her Witch Twist is a frame 6 out of shield option; pressure carefully
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/bayonetta). Tips rewritten in short form.
-
 ## ganondorf: Ganondorf
 > {tr:Hard} Link wins **40%** (77–114 in 191 sets)
 > Best stage: Small Battlefield, {p:57%}
@@ -1136,9 +905,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Pokémon Stadium 2 is Link's toughest stage at {p:27%}
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/ganondorf). Tips rewritten in short form.
-
 ## ridley: Ridley
 > {tr:Hard} Link wins **40%** (53–79 in 132 sets)
 > Best stage: Small Battlefield, {p:76%} (13–4 in 17 games)
@@ -1151,9 +917,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - His SideB command grab can drag Link across the stage
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/ridley). Tips rewritten in short form.
-
 ## richter: Richter
 > {tr:Hard} Link wins **39%** (23–36 in 59 sets)
 
@@ -1167,9 +930,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - His UpB is fast out of shield and punishes laggy pressure
 - His Cross and Axe build constant pressure
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/richter). Tips rewritten in short form.
-
 ## steve: Steve
 > {tr:Hard} Link wins **39%** (163–255 in 418 sets)
 > Best stage: Town and City ({p:61%})
@@ -1185,9 +945,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Standing under Steve invites a big Anvil hit
 - Approaching him head on usually costs a lot of damage
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/steve). Tips rewritten in short form.
-
 ## min-min: Min Min
 > {tr:Hard} Link wins **38%** (109–176 in 285 sets)
 > Best stage: Final Destination ({p:60%})
@@ -1199,9 +956,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Camping lets Min Min hit you from across the stage
 - Her grabs are strong against your shield pressure
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/min-min). Tips rewritten in short form.
-
 ## daisy: Daisy
 > {tr:Hard} Link wins **34%** (13–25 in 38 sets)
 
@@ -1215,9 +969,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - If you're swinging the sword in neutral, she already got past your zoning
 - Her NB (Toad) counters your recovery; mix in Bomb recovery
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/daisy). Tips rewritten in short form.
-
 ## kazuya: Kazuya
 > {tr:Hard} Link wins **34%** (164–317 in 481 sets)
 > Best stage: Battlefield, {p:58%} (7–5 in 12 games)
@@ -1227,9 +978,6 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Don't over-rely on out of shield options; they're only a get-off-me tool
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/kazuya). Tips rewritten in short form.
-
 ## meta-knight: Meta Knight
 > {tr:Hard} Link wins **36%** (47–82 in 129 sets)
 > Best stage: Pokémon Stadium 2, {p:40%} (small sample)
@@ -1243,6 +991,3 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Watch out
 - Link is heavy and falls fast, so he gets juggled easily
 - UpB recovery is easy to read and leaves Link's head open
-
-> Source: [open on smashmatchup.com](https://smashmatchup.com/m/link/meta-knight). Tips rewritten in short form.
-
