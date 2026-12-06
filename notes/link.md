@@ -25,6 +25,7 @@
 | | |
 |---|---|
 | {ty:Neutral} | Nair + SideB pressure, force a shield or jump, anti-air the jump |
+| | Mid-range SideB on their shield -> Nair to {g:shield poke}. If they jump instead -> full hop anti-air |
 | {tg:Advantage} | Launch -> edgeguard, Bomb at ledge |
 | {tr:Disadvantage} | Double jump / fastfall / airdodge to land, Bomb recovery |
 

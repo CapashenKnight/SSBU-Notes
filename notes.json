@@ -6,7 +6,7 @@
    "pages": [
     {
      "title": "Game plan",
-     "body": "+ Fast, strong, lives long\n+ Edgeguard and ledge trap are his best tools\n+ Fastfall at {p:90%+} lands well\n- Weak to fast close-up pressure\n- Easy to combo, few ledge options\n\n### Quick stats\n| | |\n|---|---|\n| Weight | 104 (heavy, lives long) |\n| Jump squat | 3 frames |\n| Short hop | 33 frames in the air (22 with fastfall) |\n| Full hop | 45 frames in the air (30 with fastfall) |\n\n### Specials\n| | | | |\n|---|---|---|---|\n| NB | Bow | SideB | Boomerang |\n| UpB | Spin | DB | Bomb |\n\n### By game phase\n| | |\n|---|---|\n| {ty:Neutral} | Nair + SideB pressure, force a shield or jump, anti-air the jump |\n| {tg:Advantage} | Launch -> edgeguard, Bomb at ledge |\n| {tr:Disadvantage} | Double jump / fastfall / airdodge to land, Bomb recovery |"
+     "body": "+ Fast, strong, lives long\n+ Edgeguard and ledge trap are his best tools\n+ Fastfall at {p:90%+} lands well\n- Weak to fast close-up pressure\n- Easy to combo, few ledge options\n\n### Quick stats\n| | |\n|---|---|\n| Weight | 104 (heavy, lives long) |\n| Jump squat | 3 frames |\n| Short hop | 33 frames in the air (22 with fastfall) |\n| Full hop | 45 frames in the air (30 with fastfall) |\n\n### Specials\n| | | | |\n|---|---|---|---|\n| NB | Bow | SideB | Boomerang |\n| UpB | Spin | DB | Bomb |\n\n### By game phase\n| | |\n|---|---|\n| {ty:Neutral} | Nair + SideB pressure, force a shield or jump, anti-air the jump |\n| | Mid-range SideB on their shield -> Nair to {g:shield poke}. If they jump instead -> full hop anti-air |\n| {tg:Advantage} | Launch -> edgeguard, Bomb at ledge |\n| {tr:Disadvantage} | Double jump / fastfall / airdodge to land, Bomb recovery |"
     },
     {
      "title": "Move cheat sheet",
