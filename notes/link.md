@@ -430,95 +430,95 @@ Inputs are only shown on screen in the video. Tap a name to jump to it.
 > Tap a portrait for that matchup's tips.
 
 ### {tg:Good} 55%+ (11)
-@ Sheik | {g:61%} | https://smashmatchup.com/fighters/sheik-180.webp | #link/vs/sheik
-@ Mega Man | {g:60%} | https://smashmatchup.com/fighters/mega_man-180.webp | #link/vs/mega-man
-@ Pit | {g:60%} | https://smashmatchup.com/fighters/pit-180.webp | #link/vs/pit
-@ Chrom | {g:58%} | https://smashmatchup.com/fighters/chrom-180.webp | #link/vs/chrom
-@ Toon Link | {g:57%} | https://smashmatchup.com/fighters/toon_link-180.webp | #link/vs/toon-link
-@ Marth | {g:57%} | https://smashmatchup.com/fighters/marth-180.webp | #link/vs/marth
-@ Lucario | {g:57%} | https://smashmatchup.com/fighters/lucario-180.webp | #link/vs/lucario
-@ Joker | {g:56%} | https://smashmatchup.com/fighters/joker-180.webp | #link/vs/joker
-@ Ryu | {g:56%} | https://smashmatchup.com/fighters/ryu-180.webp | #link/vs/ryu
-@ Dark Pit | {g:56%} | https://smashmatchup.com/fighters/dark_pit-180.webp | #link/vs/dark-pit
-@ King K. Rool | {g:55%} | https://smashmatchup.com/fighters/king_k_rool-180.webp | #link/vs/king-k-rool
+@ Sheik | {g:61%} | img/fighters/sheik.webp | #link/vs/sheik
+@ Mega Man | {g:60%} | img/fighters/mega-man.webp | #link/vs/mega-man
+@ Pit | {g:60%} | img/fighters/pit.webp | #link/vs/pit
+@ Chrom | {g:58%} | img/fighters/chrom.webp | #link/vs/chrom
+@ Toon Link | {g:57%} | img/fighters/toon-link.webp | #link/vs/toon-link
+@ Marth | {g:57%} | img/fighters/marth.webp | #link/vs/marth
+@ Lucario | {g:57%} | img/fighters/lucario.webp | #link/vs/lucario
+@ Joker | {g:56%} | img/fighters/joker.webp | #link/vs/joker
+@ Ryu | {g:56%} | img/fighters/ryu.webp | #link/vs/ryu
+@ Dark Pit | {g:56%} | img/fighters/dark-pit.webp | #link/vs/dark-pit
+@ King K. Rool | {g:55%} | img/fighters/king-k-rool.webp | #link/vs/king-k-rool
 
 ### {ty:Even} 46–54% (45)
-@ Little Mac | 54% | https://smashmatchup.com/fighters/little_mac-180.webp | #link/vs/little-mac
-@ Pikachu | 54% | https://smashmatchup.com/fighters/pikachu-180.webp | #link/vs/pikachu
-@ Diddy Kong | 53% | https://smashmatchup.com/fighters/diddy_kong-180.webp | #link/vs/diddy-kong
-@ Rosalina & Luma | 53% | https://smashmatchup.com/fighters/rosalina_and_luma-180.webp | #link/vs/rosalina
-@ Greninja | 52% | https://smashmatchup.com/fighters/greninja-180.webp | #link/vs/greninja
-@ Mii Brawler | 52% | https://smashmatchup.com/fighters/mii_fighter-180.webp | #link/vs/mii-brawler
-@ Pac-Man | 52% | https://smashmatchup.com/fighters/pac_man-180.webp | #link/vs/pac-man
-@ Young Link | 52% | https://smashmatchup.com/fighters/young_link-180.webp | #link/vs/young-link
-@ Isabelle | 52% | https://smashmatchup.com/fighters/isabelle-180.webp | #link/vs/isabelle
-@ Incineroar | 51% | https://smashmatchup.com/fighters/incineroar-180.webp | #link/vs/incineroar
-@ Bowser | 51% | https://smashmatchup.com/fighters/bowser-180.webp | #link/vs/bowser
-@ Zero Suit Samus | 51% | https://smashmatchup.com/fighters/zero_suit_samus-180.webp | #link/vs/zero-suit-samus
-@ Sephiroth | 51% | https://smashmatchup.com/fighters/sephiroth-180.webp | #link/vs/sephiroth
-@ Ike | 51% | https://smashmatchup.com/fighters/ike-180.webp | #link/vs/ike
-@ Pyra / Mythra | 50% | https://smashmatchup.com/fighters/homura-180.webp | #link/vs/pyra-mythra
-@ Roy | 50% | https://smashmatchup.com/fighters/roy-180.webp | #link/vs/roy
-@ Wolf | 50% | https://smashmatchup.com/fighters/wolf-180.webp | #link/vs/wolf
-@ King Dedede | 50% | https://smashmatchup.com/fighters/king_dedede-180.webp | #link/vs/king-dedede
-@ Inkling | 50% | https://smashmatchup.com/fighters/inkling-180.webp | #link/vs/inkling
-@ Zelda | 50% | https://smashmatchup.com/fighters/zelda-180.webp | #link/vs/zelda
-@ Bowser Jr. | 50% | https://smashmatchup.com/fighters/bowser_jr-180.webp | #link/vs/bowser-jr
-@ Corrin | 50% | https://smashmatchup.com/fighters/corrin-180.webp | #link/vs/corrin
-@ Jigglypuff | 50% | https://smashmatchup.com/fighters/jigglypuff-180.webp | #link/vs/jigglypuff
-@ Lucina | 50% | https://smashmatchup.com/fighters/lucina-180.webp | #link/vs/lucina
-@ Piranha Plant | 50% | https://smashmatchup.com/fighters/packun_flower-180.webp | #link/vs/piranha-plant
-@ Ness | 49% | https://smashmatchup.com/fighters/ness-180.webp | #link/vs/ness
-@ Sora | 49% | https://smashmatchup.com/fighters/sora-180.webp | #link/vs/sora
-@ Kirby | 49% | https://smashmatchup.com/fighters/kirby-180.webp | #link/vs/kirby
-@ Mii Gunner | 49% | https://smashmatchup.com/fighters/mii_fighter-180.webp | #link/vs/mii-gunner
-@ Cloud | 48% | https://smashmatchup.com/fighters/cloud-180.webp | #link/vs/cloud
-@ Captain Falcon | 48% | https://smashmatchup.com/fighters/captain_falcon-180.webp | #link/vs/captain-falcon
-@ Mario | 48% | https://smashmatchup.com/fighters/mario-180.webp | #link/vs/mario
-@ Falco | 48% | https://smashmatchup.com/fighters/falco-180.webp | #link/vs/falco
-@ Byleth | 48% | https://smashmatchup.com/fighters/byleth-180.webp | #link/vs/byleth
-@ Wii Fit Trainer | 48% | https://smashmatchup.com/fighters/wii_fit_trainer-180.webp | #link/vs/wii-fit-trainer
-@ Robin | 48% | https://smashmatchup.com/fighters/robin-180.webp | #link/vs/robin
-@ Shulk | 48% | https://smashmatchup.com/fighters/shulk-180.webp | #link/vs/shulk
-@ Pichu | 48% | https://smashmatchup.com/fighters/pichu-180.webp | #link/vs/pichu
-@ Yoshi | 47% | https://smashmatchup.com/fighters/yoshi-180.webp | #link/vs/yoshi
-@ Banjo & Kazooie | 47% | https://smashmatchup.com/fighters/banjo_and_kazooie-180.webp | #link/vs/banjo
-@ Ken | 47% | https://smashmatchup.com/fighters/ken-180.webp | #link/vs/ken
-@ Lucas | 47% | https://smashmatchup.com/fighters/lucas-180.webp | #link/vs/lucas
-@ Mr. Game & Watch | 46% | https://smashmatchup.com/fighters/mr_game_and_watch-180.webp | #link/vs/mr-game-and-watch
-@ Duck Hunt | 46% | https://smashmatchup.com/fighters/duck_hunt-180.webp | #link/vs/duck-hunt
-@ Villager | 46% | https://smashmatchup.com/fighters/villager-180.webp | #link/vs/villager
+@ Little Mac | 54% | img/fighters/little-mac.webp | #link/vs/little-mac
+@ Pikachu | 54% | img/fighters/pikachu.webp | #link/vs/pikachu
+@ Diddy Kong | 53% | img/fighters/diddy-kong.webp | #link/vs/diddy-kong
+@ Rosalina & Luma | 53% | img/fighters/rosalina.webp | #link/vs/rosalina
+@ Greninja | 52% | img/fighters/greninja.webp | #link/vs/greninja
+@ Mii Brawler | 52% | img/fighters/mii-brawler.webp | #link/vs/mii-brawler
+@ Pac-Man | 52% | img/fighters/pac-man.webp | #link/vs/pac-man
+@ Young Link | 52% | img/fighters/young-link.webp | #link/vs/young-link
+@ Isabelle | 52% | img/fighters/isabelle.webp | #link/vs/isabelle
+@ Incineroar | 51% | img/fighters/incineroar.webp | #link/vs/incineroar
+@ Bowser | 51% | img/fighters/bowser.webp | #link/vs/bowser
+@ Zero Suit Samus | 51% | img/fighters/zero-suit-samus.webp | #link/vs/zero-suit-samus
+@ Sephiroth | 51% | img/fighters/sephiroth.webp | #link/vs/sephiroth
+@ Ike | 51% | img/fighters/ike.webp | #link/vs/ike
+@ Pyra / Mythra | 50% | img/fighters/pyra-mythra.webp | #link/vs/pyra-mythra
+@ Roy | 50% | img/fighters/roy.webp | #link/vs/roy
+@ Wolf | 50% | img/fighters/wolf.webp | #link/vs/wolf
+@ King Dedede | 50% | img/fighters/king-dedede.webp | #link/vs/king-dedede
+@ Inkling | 50% | img/fighters/inkling.webp | #link/vs/inkling
+@ Zelda | 50% | img/fighters/zelda.webp | #link/vs/zelda
+@ Bowser Jr. | 50% | img/fighters/bowser-jr.webp | #link/vs/bowser-jr
+@ Corrin | 50% | img/fighters/corrin.webp | #link/vs/corrin
+@ Jigglypuff | 50% | img/fighters/jigglypuff.webp | #link/vs/jigglypuff
+@ Lucina | 50% | img/fighters/lucina.webp | #link/vs/lucina
+@ Piranha Plant | 50% | img/fighters/piranha-plant.webp | #link/vs/piranha-plant
+@ Ness | 49% | img/fighters/ness.webp | #link/vs/ness
+@ Sora | 49% | img/fighters/sora.webp | #link/vs/sora
+@ Kirby | 49% | img/fighters/kirby.webp | #link/vs/kirby
+@ Mii Gunner | 49% | img/fighters/mii-gunner.webp | #link/vs/mii-gunner
+@ Cloud | 48% | img/fighters/cloud.webp | #link/vs/cloud
+@ Captain Falcon | 48% | img/fighters/captain-falcon.webp | #link/vs/captain-falcon
+@ Mario | 48% | img/fighters/mario.webp | #link/vs/mario
+@ Falco | 48% | img/fighters/falco.webp | #link/vs/falco
+@ Byleth | 48% | img/fighters/byleth.webp | #link/vs/byleth
+@ Wii Fit Trainer | 48% | img/fighters/wii-fit-trainer.webp | #link/vs/wii-fit-trainer
+@ Robin | 48% | img/fighters/robin.webp | #link/vs/robin
+@ Shulk | 48% | img/fighters/shulk.webp | #link/vs/shulk
+@ Pichu | 48% | img/fighters/pichu.webp | #link/vs/pichu
+@ Yoshi | 47% | img/fighters/yoshi.webp | #link/vs/yoshi
+@ Banjo & Kazooie | 47% | img/fighters/banjo.webp | #link/vs/banjo
+@ Ken | 47% | img/fighters/ken.webp | #link/vs/ken
+@ Lucas | 47% | img/fighters/lucas.webp | #link/vs/lucas
+@ Mr. Game & Watch | 46% | img/fighters/mr-game-and-watch.webp | #link/vs/mr-game-and-watch
+@ Duck Hunt | 46% | img/fighters/duck-hunt.webp | #link/vs/duck-hunt
+@ Villager | 46% | img/fighters/villager.webp | #link/vs/villager
 
 ### {tr:Hard} 45% or less (29)
-@ Terry | {r:45%} | https://smashmatchup.com/fighters/terry-180.webp | #link/vs/terry
-@ Luigi | {r:45%} | https://smashmatchup.com/fighters/luigi-180.webp | #link/vs/luigi
-@ Sonic | {r:45%} | https://smashmatchup.com/fighters/sonic-180.webp | #link/vs/sonic
-@ Fox | {r:45%} | https://smashmatchup.com/fighters/fox-180.webp | #link/vs/fox
-@ Wario | {r:45%} | https://smashmatchup.com/fighters/wario-180.webp | #link/vs/wario
-@ Peach | {r:45%} | https://smashmatchup.com/fighters/peach-180.webp | #link/vs/peach
-@ Mewtwo | {r:45%} | https://smashmatchup.com/fighters/mewtwo-180.webp | #link/vs/mewtwo
-@ Samus | {r:44%} | https://smashmatchup.com/fighters/samus-180.webp | #link/vs/samus
-@ Hero | {r:44%} | https://smashmatchup.com/fighters/dq_hero-180.webp | #link/vs/hero
-@ Dark Samus | {r:44%} | https://smashmatchup.com/fighters/dark_samus-180.webp | #link/vs/dark-samus
-@ Donkey Kong | {r:43%} | https://smashmatchup.com/fighters/donkey_kong-180.webp | #link/vs/donkey-kong
-@ Ice Climbers | {r:43%} | https://smashmatchup.com/fighters/ice_climbers-180.webp | #link/vs/ice-climbers
-@ Pokémon Trainer | {r:43%} | https://smashmatchup.com/fighters/pokemon_trainer-180.webp | #link/vs/pokemon-trainer
-@ Mii Swordfighter | {r:42%} | https://smashmatchup.com/fighters/mii_fighter-180.webp | #link/vs/mii-swordfighter
-@ Palutena | {r:42%} | https://smashmatchup.com/fighters/palutena-180.webp | #link/vs/palutena
-@ R.O.B. | {r:41%} | https://smashmatchup.com/fighters/rob-180.webp | #link/vs/rob
-@ Dr. Mario | {r:41%} | https://smashmatchup.com/fighters/dr_mario-180.webp | #link/vs/dr-mario
-@ Olimar | {r:41%} | https://smashmatchup.com/fighters/olimar-180.webp | #link/vs/olimar
-@ Simon | {r:41%} | https://smashmatchup.com/fighters/simon-180.webp | #link/vs/simon
-@ Snake | {r:40%} | https://smashmatchup.com/fighters/snake-180.webp | #link/vs/snake
-@ Bayonetta | {r:40%} | https://smashmatchup.com/fighters/bayonetta-180.webp | #link/vs/bayonetta
-@ Ganondorf | {r:40%} | https://smashmatchup.com/fighters/ganondorf-180.webp | #link/vs/ganondorf
-@ Ridley | {r:40%} | https://smashmatchup.com/fighters/ridley-180.webp | #link/vs/ridley
-@ Richter | {r:39%} | https://smashmatchup.com/fighters/richter-180.webp | #link/vs/richter
-@ Steve | {r:39%} | https://smashmatchup.com/fighters/steve-180.webp | #link/vs/steve
-@ Min Min | {r:38%} | https://smashmatchup.com/fighters/minmin-180.webp | #link/vs/min-min
-@ Meta Knight | {r:36%} | https://smashmatchup.com/fighters/meta_knight-180.webp | #link/vs/meta-knight
-@ Daisy | {r:34%} | https://smashmatchup.com/fighters/daisy-180.webp | #link/vs/daisy
-@ Kazuya | {r:34%} | https://smashmatchup.com/fighters/kazuya-180.webp | #link/vs/kazuya
+@ Terry | {r:45%} | img/fighters/terry.webp | #link/vs/terry
+@ Luigi | {r:45%} | img/fighters/luigi.webp | #link/vs/luigi
+@ Sonic | {r:45%} | img/fighters/sonic.webp | #link/vs/sonic
+@ Fox | {r:45%} | img/fighters/fox.webp | #link/vs/fox
+@ Wario | {r:45%} | img/fighters/wario.webp | #link/vs/wario
+@ Peach | {r:45%} | img/fighters/peach.webp | #link/vs/peach
+@ Mewtwo | {r:45%} | img/fighters/mewtwo.webp | #link/vs/mewtwo
+@ Samus | {r:44%} | img/fighters/samus.webp | #link/vs/samus
+@ Hero | {r:44%} | img/fighters/hero.webp | #link/vs/hero
+@ Dark Samus | {r:44%} | img/fighters/dark-samus.webp | #link/vs/dark-samus
+@ Donkey Kong | {r:43%} | img/fighters/donkey-kong.webp | #link/vs/donkey-kong
+@ Ice Climbers | {r:43%} | img/fighters/ice-climbers.webp | #link/vs/ice-climbers
+@ Pokémon Trainer | {r:43%} | img/fighters/pokemon-trainer.webp | #link/vs/pokemon-trainer
+@ Mii Swordfighter | {r:42%} | img/fighters/mii-swordfighter.webp | #link/vs/mii-swordfighter
+@ Palutena | {r:42%} | img/fighters/palutena.webp | #link/vs/palutena
+@ R.O.B. | {r:41%} | img/fighters/rob.webp | #link/vs/rob
+@ Dr. Mario | {r:41%} | img/fighters/dr-mario.webp | #link/vs/dr-mario
+@ Olimar | {r:41%} | img/fighters/olimar.webp | #link/vs/olimar
+@ Simon | {r:41%} | img/fighters/simon.webp | #link/vs/simon
+@ Snake | {r:40%} | img/fighters/snake.webp | #link/vs/snake
+@ Bayonetta | {r:40%} | img/fighters/bayonetta.webp | #link/vs/bayonetta
+@ Ganondorf | {r:40%} | img/fighters/ganondorf.webp | #link/vs/ganondorf
+@ Ridley | {r:40%} | img/fighters/ridley.webp | #link/vs/ridley
+@ Richter | {r:39%} | img/fighters/richter.webp | #link/vs/richter
+@ Steve | {r:39%} | img/fighters/steve.webp | #link/vs/steve
+@ Min Min | {r:38%} | img/fighters/min-min.webp | #link/vs/min-min
+@ Meta Knight | {r:36%} | img/fighters/meta-knight.webp | #link/vs/meta-knight
+@ Daisy | {r:34%} | img/fighters/daisy.webp | #link/vs/daisy
+@ Kazuya | {r:34%} | img/fighters/kazuya.webp | #link/vs/kazuya
 
 ## Sources
 1. [Smash Ultimate: Art of Link](https://www.youtube.com/watch?v=VlKkv5HSYVA)
@@ -528,6 +528,7 @@ Inputs are only shown on screen in the video. Tap a name to jump to it.
 5. [How to Bomb recover (Link Guide #1)](https://www.youtube.com/watch?v=htrWn8QT6TA)
 6. [Link matchup chart and tips (smashmatchup.com)](https://smashmatchup.com/m/link)
 7. [Link frame data (ultimateframedata.com)](https://ultimateframedata.com/link)
+8. [Fighter portraits: The Spriters Resource, ripped by Random Talking Bush](https://www.spriters-resource.com/nintendo_switch/supersmashbrosultimate/)
 
 ### Color key
 {tg:safe / good} {tr:unsafe / risky} {tk:kill} {tp:percent}
