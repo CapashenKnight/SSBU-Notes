@@ -23,4 +23,4 @@ Dthrow = down throw
 Bair1 / Fair2 = first / second hit of a multi-hit move
 -> = leads into
 DI = directional influence
-Z-drop = drop an item in the air (Z / grab)
+Z-drop = drop an item in the air (grab button)

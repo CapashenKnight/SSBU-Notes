@@ -211,7 +211,7 @@ Inputs are only shown on screen in the video. Tap a name to jump to it.
 
 ### At the ledge
 1. Let go of ledge
-2. C-stick throw the Bomb at the wall
+2. Throw the Bomb at the wall
 3. DB to detonate
 4. Tech off the wall
 
@@ -220,7 +220,7 @@ Inputs are only shown on screen in the video. Tap a name to jump to it.
 
 ### Vault tech Boomerang ([video](https://www.youtube.com/watch?v=htrWn8QT6TA&t=426s))
 1. Bomb recover
-2. L + R together (wall tech jump)
+2. Jump + Shield together (wall tech jump)
 3. SideB offstage
 4. Flick stick toward stage
 
