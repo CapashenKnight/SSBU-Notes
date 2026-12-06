@@ -199,18 +199,37 @@ Frames stuck on the ground if you land during the move.
 * Hold down: short boost. Hold up: far boost
 
 ### Variations
-| Variation | Note |
+Inputs are only shown on screen in the video. Tap a name to jump to it.
+
+| Variation | When / why |
 |---|---|
-| SideB | auto-turn, {g:easy}, {r:slow} |
-| NB B-reverse | harder, {g:faster} |
-| NB double B-reverse | vs offstage edgeguards |
-| Fastfall | low recovery / under stage |
-| Switch sides | under stage, avoids traps |
+| [SideB](https://www.youtube.com/watch?v=htrWn8QT6TA&t=303s) | Boomerang turns Link around for you, so no drift needed. {g:Easiest}, but {r:slower and easier to react to} |
+| [NB B-reverse](https://www.youtube.com/watch?v=htrWn8QT6TA&t=324s) | B-reverse the Bow to turn around. {r:Harder} than SideB but {g:faster} |
+| [NB double B-reverse](https://www.youtube.com/watch?v=htrWn8QT6TA&t=339s) | vs an opponent who goes offstage to edgeguard: moves you toward the blast zone, away from them. {r:Very hard} |
+| [Fastfall](https://www.youtube.com/watch?v=htrWn8QT6TA&t=357s) | Link and Bomb travel close together. {g:Good for low recovery or going under stage}, harder to react to |
+| [Switch sides](https://www.youtube.com/watch?v=htrWn8QT6TA&t=372s) | Go under the stage to the other ledge. Confuses them, {g:avoids a ledge trap} |
 
 ### At the ledge
-* Let go, C-stick Bomb at the wall, detonate + tech
-* Tech: Jump + Shield = wall jump
+1. Let go of ledge
+2. C-stick throw the Bomb at the wall
+3. DB to detonate
+4. Tech off the wall
+
+* Tech: Jump + Shield together = wall tech jump, stick stays neutral
 - {r:Low with no double jump = hard}
+
+### Vault tech Boomerang ([video](https://www.youtube.com/watch?v=htrWn8QT6TA&t=426s))
+1. Bomb recover
+2. L + R together (wall tech jump)
+3. SideB offstage
+4. Flick stick toward stage
+
+- {r:Very hard}
+
+### Practice setup
+* CPU Mario, behavior: Side Smash, your damage {p:55%}
+* Hold stick up when hit to fly far
+* L + R + A resets position
 
 ## Kill confirms and loops
 | % | Route |
