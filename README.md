@@ -8,4 +8,5 @@ Offline phone app for Super Smash Bros. Ultimate character notes.
 - Colors: `{g:safe}` green, `{r:unsafe}` red, `{k:kill}` orange, `{p:50%}` blue; tags `{tg:..}` `{tr:..}` `{ty:..}` `{tk:..}` `{tp:..}`. Move names are bolded automatically and `->` becomes an arrow.
 - Fighter portraits: `img/fighters/<slug>.webp` (180x180, from The Spriters Resource). A character whose id has a sprite there also shows it on the home list. `build.py` adds them to the offline cache.
 - Matchup pages: `notes/matchups/<character>.md`, one section per opponent starting `## slug: Name` (e.g. `## sheik: Sheik`). They don't show in the page list; they open from portrait tiles and work offline.
+- Home list order: `notes/order.txt`, one character id per line (top first). Characters not listed follow alphabetically.
 - After editing notes, run `python3 build.py` to rebuild `notes.json` and refresh the offline cache.
