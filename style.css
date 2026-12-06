@@ -77,9 +77,9 @@ strong .mv, th .mv { font-size: inherit; }
 .tile { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 2px 5px; border-radius: 12px;
   background: var(--card); border: 1px solid var(--line); color: var(--text); text-decoration: none; text-align: center; }
 .tile:active { transform: scale(.96); }
-.tile .pic { position: relative; width: 56px; height: 56px; border-radius: 50%; overflow: hidden; background: var(--line);
+.tile .pic { position: relative; width: 64px; height: 64px; border-radius: 10px; overflow: hidden; background: var(--line);
   display: grid; place-items: center; }
-.tile .pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.tile .pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .tile .pic i { font-style: normal; font-weight: 700; color: var(--muted); }
 .tile .nm { color: var(--text); font-size: 11px; line-height: 1.2; min-height: 2.4em; display: flex; align-items: center; }
 .tile .wr { color: var(--muted); font-size: 13px; font-weight: 700; }
