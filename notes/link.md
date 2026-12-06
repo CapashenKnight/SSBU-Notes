@@ -52,6 +52,19 @@
 | UpB | out of shield, burst | 7 | {r:-56} |
 | grab | very fast | 6 | – |
 
+### Follow-ups on hit
+| Move | Leads to |
+|---|---|
+| Fair (low %) | grab / Nair / Bair |
+| Dair (low %) | grab / Nair / Bair / UpB |
+| Bair1 landing | Uptilt / Upsmash / Bair / reverse UpB. {g:Good mixup once they parry your Nair} |
+| Fair cross-up | Uptilt / Upsmash, or anti-air a late jump |
+| Fsmash middle of blade | combos into hit 2, which {k:kills earlier} than the tip |
+| Dtilt (DI in) | Upair |
+
+* Fsmash at {p:0%} fires a sword beam
+* Fair: hitting only the first swing is generally bad
+
 ### Out of shield
 Fastest moves after blocking an attack.
 | Option | Frames |
@@ -75,17 +88,22 @@ Frames stuck on the ground if you land during the move.
 | Air dodge | 10 |
 | UpB in the air | {r:30} |
 
-## Dthrow combos
+## Throws
+### Dthrow combos
 | % | No DI | DI in | DI away |
 |---|---|---|---|
 | {p:0–20%} | Uptilt | Uptilt / Bair | Nair |
 | {p:20–50%} | – | Full hop Bair, short hop Upair | Full hop Nair, UpB {r:risky} |
 
-### Later
-| | |
+### Other throws
+| Throw | Use |
 |---|---|
-| {p:50%+} | Fthrow / Bthrow -> edgeguard |
-| {p:High %} | Upthrow {k:kills} |
+| Fthrow | {p:50%+} -> edgeguard. DI away -> Bomb setup, arrows, or go offstage with Z-drop Nair / reverse UpB |
+| Bthrow | {p:50%+} -> edgeguard. Angle lets you throw a Boomerang after |
+| Dthrow | on platforms -> tech chase |
+| Upthrow | tech chase on platforms, {k:kills} at very high % |
+
+* They DI in and recover high -> stuff it with aerials first, then edgeguard
 
 ## Nair pressure
 ### On shield
@@ -99,6 +117,21 @@ Frames stuck on the ground if you land during the move.
 
 > **Full hop Nair + fastfall** {g:beats jumps} and pressures shield. {r:Loses to parry.}
 > Mix up with: fastfall grab, double jump Nair, or SideB.
+> Or full hop Nair -> second Nair before landing to hit shield with the sweetspot.
+
+### Shield poke
+* Once they block one move, Nair starts {g:shield poking}
+* That forces them to hold up on shield. Bair can poke tall characters even on full shield
+
+### How they beat it
+| They do | Watch for |
+|---|---|
+| Whiff punish your landing | burst option as you land (hard for them) |
+| Full hop before you | {r:risky for them:} Uptilt / anti-air them |
+| Upsmash / UpB before Nair hits | mix in waiting, shield or grab |
+| Parry | land with Bair1 instead, or fastfall grab |
+
+* Full hop + double jump Nair punishes their full hop from above
 
 ### Landing with no lag
 | Move | No landing lag when |
@@ -118,6 +151,78 @@ Frames stuck on the ground if you land during the move.
 | Sweet | {p:low %} | dash grab |
 | Sweet | {p:30%+} | tech chase |
 
+### Tech chase
+| They do | You do |
+|---|---|
+| Miss tech / tech in place / tech away | jump in with SideB |
+| Miss tech / tech in place / tech away | dash in UpB |
+| Tech in | any smash attack |
+
+* Nair out of shield: you can drift back while doing it
+
+## Boomerang
++ Always be moving or jumping when you throw it
++ Tilt = soft throw, smash = hard throw
++ Angle up vs full hops, down vs short hops
++ Can B-reverse it for mixups
+
+### Close range
+* {g:Safe on shield}: shield right after
+* They grab you -> UpB to punish
+* Long-range grabs -> spotdodge or roll. Tether grabs -> jump over
+- {r:Can still be parried and punished}
+- {r:Slow startup, easy to attack through up close}
+
+### Mid range (conditioning)
+| They do after blocking | You do |
+|---|---|
+| Jump in | full hop anti-air |
+| Keep shielding | Nair {g:shield pokes} |
+| Roll | adjust: the only real answer they have |
+
+### Returning Boomerang
+* Set knockback -> {g:combos at all %}
+* Missed throw still comes back as pressure: if it hits -> anything
+* Nair -> returning Boomerang -> Nair
+* They shield it -> grab or pressure
+* Breaks combos, conditions jumps
+* {g:Keeps them onstage} when they try to go offstage to edgeguard
+
+* Only close-range Boomerang combos. DI away: only UpB punishes, until too high %
+
+## Bow
++ Longer charge = faster, more damage and knockback
++ Turnaround, B-reverse and wavebounce: mix up your landing
+
+### Uncharged
+* Full hop and shoot to harass or stop full hops from far away
+* Shoot on the ground, pick it up: charge for two arrows, or throw / Z-drop it
+* Launched them sideways -> full hop offstage, shoot 1–2 arrows vs a high recovery
+* Arrow hits their double jump -> combo into an aerial
+
+### Fully charged
+* Covers the whole stage, unreactable, big damage and shield damage
+* {g:Forces them to come to you}
+* Cover landings right after they double jump
+* Airdodged offstage from far -> low edgeguard with Dair / Nair / Bomb
+
+### Recovery trick
+1. Shoot an arrow at the ledge before recovering
+2. Catch it
+3. Throw it as an extra ledge option
+
+## Hylian Shield
++ Blocks almost any projectile while standing, crouching or walking
++ {g:Better than shielding or parrying}: you can move sooner after
+* Opponents can still aim projectiles around it
+
+### Dash to walk
+1. Dash
+2. Tap tilt stick up or down and let go fast
+3. Link goes from dash straight to max-speed walk (shield up)
+
+* Double tapping forward also works. Works with every character
+
 ## Bomb basics
 | | |
 |---|---|
@@ -126,7 +231,12 @@ Frames stuck on the ground if you land during the move.
 | Lasts | 30 seconds |
 | Absorbs | {p:60%} damage |
 
-+ Fire sets it off
++ Fire sets it off, unless the Bomb has an active hitbox (it blocks the fire)
+* Explosion lasts 2 frames
+* {r:Can't detonate while they hold it}. If they grab it the same frame you detonate, it blows up in their hand
+* Moving Bomb has a hitbox and bounces 4 times. Hitbox ends after it hits once
+* Z-drop out of shield: hitbox from frame 4 -> Nair regrabs it -> combo
+* Z-drop on fire recoveries right away
 
 ### Throw distance
 | Distance | How |
@@ -140,8 +250,39 @@ Frames stuck on the ground if you land during the move.
 * Hit it while falling -> barely moves
 
 ### Tricks
-> **Shield trap:** Bomb near their shield -> their out of shield aerial hits it -> punish
+> **Shield trap:** Bomb near their shield -> their out of shield aerial grabs it -> punish
 > **After a stock:** Z-drop it near them
+> **Bomb at the edge:** SideB hits it and comes back faster, more stage control
+
+### When they hold your Bomb
+* They {r:can't aerial or Upsmash out of shield} -> pressure them
+* They want to throw it at you -> SideB into it, then {k:detonate} in their face
+* They only want to hold it when you are offstage needing a Bomb recovery
+
+### Bomb + Nair on shield
+1. Z-drop or Dthrow the Bomb onto their shield
+2. It bounces once, comes down with one hitbox
+3. Jump after the bounce = interrupted. Spaced Nair covers jump out of shield too
+
+* They jump out of shield and get hit -> {k:detonate}
+* They parry -> detonate while jumping away, or land with Nair
+* After: retreating SideB
+* Jump above, Z-drop + fastfall sweet Nair: if they punish, they grab the Bomb
+* Z-drop right in front: Bair1 -> short hop Bair -> double jump Bair catches Bomb -> throw -> Nair -> Dair
+* Dthrow Nair the Bomb and run in with aerials
+
+### Aim the Bomb with moves
+Anything moves the Bomb: tilts, Fair, Arrow, Boomerang.
+| Want | Do |
+|---|---|
+| Far | Z-drop, hit it with SideB or Uptilt as it bounces |
+| Straight up | full hop, Dthrow at peak, Upair |
+| Up and away | full hop, Dthrow at peak, Dair |
+| High or low | Dthrow Nair, charged NB: hit after bounce = high, before = low edgeguard |
+| Cover full hop twice | Dthrow Nair Bomb, then SideB: Boomerang hits it up again |
+
+* Up and away is great vs high recoveries (Snake, R.O.B.)
+* Bomb up while they recover -> Fthrow their getup -> combos into Bomb for a {k:kill}
 
 ### Bomb hit leads to
 | From | Follow-up |
@@ -171,6 +312,14 @@ Frames stuck on the ground if you land during the move.
 | Ledge jump | Fair / Ftilt / Dash attack |
 | Roll | Ftilt / Upsmash |
 
+### Extras
+* Plant it at the **very edge**: regular getup combos into Ftilt / UpB / smash for an {k:early kill}
+* Detonating there launches them toward you, not offstage -> combo at low–mid %
+* Bomb behind them always combos
+* Double jump back plant makes roll look safe -> bait the roll
+* Bomb hitbox outlasts their ledge invincibility
+* They expect the trap -> pick the Bomb up, Z-drop offstage instead, double jump back with Dair. Dair hitting the Bomb {k:extends the spike} by ~9 frames
+
 ## Edgeguard
 > **Start with:** Fthrow / Bthrow / Nair / SideB
 
@@ -183,7 +332,16 @@ Frames stuck on the ground if you land during the move.
 | Fully charged NB | they airdodge -> Dair / Nair |
 
 * SideB keeps them offstage
-* {r:Don't force the Bomb every time}
+* {r:Don't force the Bomb every time}: they learn to recover around it, and you lose chances to go offstage yourself
+* Start options: Nair, jab, SideB -> Fair, UpB, Fthrow, then throw the Bomb right after
+
+### Bomb extras
+* Z-drop above them: hits from frame 15 with a big hitbox -> NB
+* Z-drop to cover the 2-frame -> explosion
+* {k:Detonate} before they grab it, and before or after a reflect
+* Teching it is hard: tech too early = airdodge -> {k:dies}
+* High and far: smash Upthrow Bomb, full hop and charge NB level with them, release -> Bomb flies low and punishes airdodge
+* Bomb in hand + SideB: throw the Bomb at the returning Boomerang to cover full hop
 
 ## Recovery
 ### Bomb recovery (DB)
@@ -209,6 +367,13 @@ Inputs are only shown on screen in the video. Tap a name to jump to it.
 | [NB double B-reverse](https://www.youtube.com/watch?v=htrWn8QT6TA&t=339s) | vs an opponent who goes offstage to edgeguard: moves you toward the blast zone, away from them. {r:Very hard} |
 | [Fastfall](https://www.youtube.com/watch?v=htrWn8QT6TA&t=357s) | Link and Bomb travel close together. {g:Good for low recovery or going under stage}, harder to react to |
 | [Switch sides](https://www.youtube.com/watch?v=htrWn8QT6TA&t=372s) | Go under the stage to the other ledge. Confuses them, {g:avoids a ledge trap} |
+
+### Get past ledge traps
+* {g:Hard to react to}: you can blow yourself to mid-stage any time
+* Walled stages: jump back, throw the Bomb, detonate -> fly to mid-stage
+* Drop from ledge, fastfall, Dthrow Bomb, drift slightly to stage, {k:detonate} -> other side
+* Bomb behind you when facing stage, in front when facing blast zone
+* You can Bomb recover multiple times in a row
 
 ### At the ledge
 1. Let go of ledge
@@ -240,6 +405,25 @@ Inputs are only shown on screen in the video. Tap a name to jump to it.
 | {p:60–70%+} | **Bomb loop:** short hop Z-drop, Fair / Bair fastfall, dash, repeat. End with {k:UpB} or {k:Z-drop Dair} |
 | {p:90%} | short hop Z-drop, Bair, catch, throw Bomb -> grab / jab |
 | Any | Bair -> {k:UpB} (simple) |
+| {p:Fair -> UpB won't kill} | Bair -> Z-drop footstool: grab as you footstool, throw Bomb down to lock them, fastfall, {k:Fsmash} |
+| {p:Low %} | short hop Z-drop Nair -> Bomb resets them -> NB covers all options |
+| {p:Start} | holding Bomb: close SideB -> Z-drop Nair (1–2x) -> throw Bomb -> {k:detonate}. Big characters only |
+
+### Bomb loop input
+* Buffer Jump + grab together = auto Z-drop on a short hop
+* Then tilt stick Fair / Bair, fastfall, dash a few frames, repeat
+* End with UpB, or Z-drop Dair
+
+### Footstool Z-drop loop
+1. Short footstool, Z-drop as you footstool
+2. Fastfall
+3. Footstool again, double tap grab
+4. Land with Bair -> start the Z-drop Fair / Bair loop
+
+* Footstool out of shield {g:punishes cross-ups}, good at low % where the loop doesn't work
+* Z-drop Dair -> Z-drop Dair only if they don't DI away; Z-drop Nair or UpB finishes regardless of DI
+
+
 
 ## Matchup tierlist
 > Link's win rate vs each character (start.gg tournament sets, last 12 months, updated Dec 3, 2026). Overall: **47%**.
