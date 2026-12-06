@@ -6,6 +6,8 @@
 + Fastfall at {p:90%+} lands well
 - Weak to fast close-up pressure
 - Easy to combo, few ledge options
+- Slow movement: hard to approach, gets out-zoned by Samus / Min Min
+* Let them come to you and take space with Nair
 
 ### Quick stats
 | | |
@@ -20,6 +22,20 @@
 |---|---|---|---|
 | NB | Bow | SideB | Boomerang |
 | UpB | Spin | DB | Bomb |
+
+### Tool priority
+| | |
+|---|---|
+| 1st | Nair, Boomerang, grab |
+| 2nd | Fair, Ftilt, Bomb, UpB out of shield |
+| 3rd | everything else: depends on the situation |
+
+### By range
+| Range | Use |
+|---|---|
+| Up close | Nair, jump Bair, dash grab |
+| Mid | short hop Fair2 low. Ftilt {r:only near the ledge} (slow anywhere else) |
+| Far | Bomb, Boomerang, arrows |
 
 ### By game phase
 | | |
@@ -95,6 +111,8 @@ Frames stuck on the ground if you land during the move.
 | {p:0–20%} | Uptilt | Uptilt / Bair | Nair |
 | {p:20–50%} | – | Full hop Bair, short hop Upair | Full hop Nair, UpB {r:risky} |
 
+* Default: Dthrow -> rising Nair (hold Jump + attack). Doesn't work -> Uptilt or Fthrow
+
 ### Other throws
 | Throw | Use |
 |---|---|
@@ -106,14 +124,24 @@ Frames stuck on the ground if you land during the move.
 * They DI in and recover high -> stuff it with aerials first, then edgeguard
 
 ## Nair pressure
+### Three Nairs
+| Nair | Use |
+|---|---|
+| Low landing (short hop, fastfall helps) | {g:safe on shield}: approach with it |
+| Rising (buffered) | only to get them off you. {r:Unsafe on shield} |
+| Full hop (fastfall or not) | catches their jump, pressures shield |
+
 ### On shield
 | Hit | Spacing | Follow-up |
 |---|---|---|
 | Sour | unspaced | spotdodge only |
 | Sour | {g:spaced} | anything |
-| Sour | cross-up | shield / Uptilt / Bair |
+| Sour | cross-up | shield / Uptilt / Bair / {g:Dash away} |
 | Sweet | unspaced | short hop Nair / UpB / full hop |
 | Sweet | {g:spaced} | Uptilt, short hop Nair |
+
+* Cross-up -> Dash away: {g:nothing punishes it}
+* Low landing Nair -> Jump {g:escapes their grab, Nair and UpB}. Then Nair, jump away Boomerang or Dash away
 
 > **Full hop Nair + fastfall** {g:beats jumps} and pressures shield. {r:Loses to parry.}
 > Mix up with: fastfall grab, double jump Nair, or SideB.
@@ -190,6 +218,14 @@ Frames stuck on the ground if you land during the move.
 
 * Only close-range Boomerang combos. DI away: only UpB punishes, until too high %
 
+### Boomerang -> Fair mixup
+1. Boomerang
+2. Short hop Fair (full hop at higher %), fastfall right as it hits -> Fair2 low
+3. Dtilt -> Jump -> UpB
+4. Or grab -> Dthrow -> short hop Upair / full hop Nair
+
+* {r:Fastfall timing is hard}: only a true combo if exact, otherwise a mixup
+
 ## Bow
 + Longer charge = faster, more damage and knockback
 + Turnaround, B-reverse and wavebounce: mix up your landing
@@ -199,6 +235,7 @@ Frames stuck on the ground if you land during the move.
 * Shoot on the ground, pick it up: charge for two arrows, or throw / Z-drop it
 * Launched them sideways -> full hop offstage, shoot 1–2 arrows vs a high recovery
 * Arrow hits their double jump -> combo into an aerial
+* Fair hits -> shoot arrows to burn their jump or airdodge, then go offstage
 
 ### Fully charged
 * Covers the whole stage, unreactable, big damage and shield damage
@@ -248,6 +285,7 @@ Frames stuck on the ground if you land during the move.
 
 * Hit it while it bounces up -> goes far
 * Hit it while falling -> barely moves
+* Bomb rolls past them = thrown too hard. You can also kick it, not only throw it
 
 ### Tricks
 > **Shield trap:** Bomb near their shield -> their out of shield aerial grabs it -> punish
@@ -319,6 +357,16 @@ Anything moves the Bomb: tilts, Fair, Arrow, Boomerang.
 * Double jump back plant makes roll look safe -> bait the roll
 * Bomb hitbox outlasts their ledge invincibility
 * They expect the trap -> pick the Bomb up, Z-drop offstage instead, double jump back with Dair. Dair hitting the Bomb {k:extends the spike} by ~9 frames
+
+### Ledge spike (no time for a Bomb)
+1. Boomerang
+2. Nair
+3. Returning Boomerang hits them as they get up
+4. Full hop Dair -> {k:spike}
+
+* Too far away -> Fair. Need a faster move -> Nair
+* Best vs a normal getup. Bomb ledge trap is better when you have time
+* Practice: CPU Mario at {p:80%}, Omega FD, hit him with Ftilt to put him on the ledge
 
 ## Edgeguard
 > **Start with:** Fthrow / Bthrow / Nair / SideB
@@ -404,10 +452,27 @@ Inputs are only shown on screen in the video. Tap a name to jump to it.
 | {p:40–70%} | full hop Z-drop Nair fastfall, dash, short hop Z-drop, footstool -> {k:detonate} |
 | {p:60–70%+} | **Bomb loop:** short hop Z-drop, Fair / Bair fastfall, dash, repeat. End with {k:UpB} or {k:Z-drop Dair} |
 | {p:90%} | short hop Z-drop, Bair, catch, throw Bomb -> grab / jab |
-| Any | Bair -> {k:UpB} (simple) |
+| Any | Bair1 -> {k:UpB} (simple) |
+| {p:Up to 80%} | Boomerang -> {k:Fair}, even with DI away |
+| {p:Under 75%} | Nair (or arrow) -> returning Boomerang -> Fair, fastfall -> {k:UpB}. Kills Mario before {p:75%} |
+| {p:Kill %} | Z-drop -> Nair catches the Bomb -> dash a tiny bit -> throw Bomb -> {k:detonate} |
 | {p:Fair -> UpB won't kill} | Bair -> Z-drop footstool: grab as you footstool, throw Bomb down to lock them, fastfall, {k:Fsmash} |
 | {p:Low %} | short hop Z-drop Nair -> Bomb resets them -> NB covers all options |
 | {p:Start} | holding Bomb: close SideB -> Z-drop Nair (1–2x) -> throw Bomb -> {k:detonate}. Big characters only |
+
+* Near the ledge: Fair, Ftilt or UpB {k:kill} at {p:under 100%}
+* Returning Boomerang -> Fair (not just Fair): Fair alone is easier but {k:kills later}. Can't see it? Listen for the whoosh when it turns back
+* Bomb kill: no dash = not a true combo, too much dash = your own Bomb hits you
+
+### Bair cross-up combo (low %)
+1. Bair1
+2. Short hop Bair, fastfall
+3. Turnaround Dash
+4. Short hop Nair, fastfall ({g:true combo})
+5. grab -> Dthrow -> reverse Uptilt or full hop Nair
+
+* Floaty characters with DI away (Peach): grab won't connect
+* Full hop Nair chases on platforms or pushes them offstage. Add Nair / Fair on a missed tech
 
 ### Bomb loop input
 * Buffer Jump + grab together = auto Z-drop on a short hop
@@ -526,9 +591,12 @@ Inputs are only shown on screen in the video. Tap a name to jump to it.
 3. [How to use the Remote Bomb #2](https://www.youtube.com/watch?v=YA9SwIKnyl0)
 4. [How to use the Remote Bomb #3](https://www.youtube.com/watch?v=nmpLGNRTYm0)
 5. [How to Bomb recover (Link Guide #1)](https://www.youtube.com/watch?v=htrWn8QT6TA)
-6. [Link matchup chart and tips (smashmatchup.com)](https://smashmatchup.com/m/link)
-7. [Link frame data (ultimateframedata.com)](https://ultimateframedata.com/link)
-8. [Fighter portraits: The Spriters Resource, ripped by Random Talking Bush](https://www.spriters-resource.com/nintendo_switch/supersmashbrosultimate/)
+6. [5 advanced Link combos (Link Guide #2)](https://www.youtube.com/watch?v=XlTN3M7LVFM)
+7. [How to Link neutral](https://www.youtube.com/watch?v=WKiLPHbbqm0)
+8. [Why no one plays: Link](https://www.youtube.com/watch?v=974JcR_mY3c)
+9. [Link matchup chart and tips (smashmatchup.com)](https://smashmatchup.com/m/link)
+10. [Link frame data (ultimateframedata.com)](https://ultimateframedata.com/link)
+11. [Fighter portraits: The Spriters Resource, ripped by Random Talking Bush](https://www.spriters-resource.com/nintendo_switch/supersmashbrosultimate/)
 
 ### Color key
 {tg:safe / good} {tr:unsafe / risky} {tk:kill} {tp:percent}
