@@ -86,3 +86,7 @@ strong .mv, th .mv { font-size: inherit; }
 .tile, .tile:visited { color: var(--text); text-decoration: none; }
 .page.solo { height: 100%; }
 #index[hidden] { display: none; }
+/* Character sprite on the home list (img/fighters/<id>.webp, hidden if missing) */
+.list button { gap: 14px; padding: 10px 16px 10px 10px; }
+.list button > span { flex: 1; }
+.list .av { width: 56px; height: 56px; object-fit: contain; border-radius: 10px; background: var(--line); flex: none; }
