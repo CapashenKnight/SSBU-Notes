@@ -3,7 +3,10 @@ Note format: '# Name', then each page starts with '## Title' followed by its mar
 import json, pathlib, re, hashlib
 root = pathlib.Path(__file__).parent
 chars = []
-for f in sorted((root / "notes").glob("*.md")):
+# Home list order: ids in notes/order.txt first (top to bottom), then any others alphabetically.
+order = [l.strip() for l in (root / "notes" / "order.txt").read_text().splitlines() if l.strip()] if (root / "notes" / "order.txt").exists() else []
+files = sorted((root / "notes").glob("*.md"), key=lambda f: (order.index(f.stem) if f.stem in order else len(order), f.stem))
+for f in files:
     text = f.read_text()
     name = re.search(r"^# (.+)$", text, re.M).group(1).strip()
     parts = re.split(r"^## (.+)$", text, flags=re.M)[1:]

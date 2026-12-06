@@ -1,6 +1,414 @@
 {
  "characters": [
   {
+   "id": "snake",
+   "name": "Snake",
+   "pages": [
+    {
+     "title": "Game plan",
+     "body": "+ Grenades break combos and shield pressure (frame 1)\n+ Huge damage on every move, Uptilt and Dthrow {k:kill} confirms\n+ Heavy (106): lives long, wins most explosion trades\n+ Opponent has to watch Snake and his explosives at the same time\n- Slow on the ground, low jump, slowest air acceleration in the game\n- Bad Disadvantage: easy to juggle and easy to Edgeguard horizontally\n- Committal UpB recovery: plan your recovery early\n* Play your own game with grenades. Don't play the usual \"land aerials on shield\" game\n\n### Quick stats\n| | |\n|---|---|\n| Weight | 106 (heavy, lives long) |\n| Jump squat | 3 frames |\n| Short hop | 37 frames in the air (23 with fastfall) |\n| Full hop | 42 frames in the air (28 with fastfall) |\n| Air drift | worst in the game: every jump is a commitment |\n\n### Specials\n| | | | |\n|---|---|---|---|\n| NB | Grenade | SideB | Nikita (missile) |\n| UpB | Cypher (drone) | DB | C4 |\n\n### 3 play styles\nGood Snakes switch between these depending on matchup, % and position.\n| Style | How |\n|---|---|\n| Bait and punish | toss and drop grenades so they approach, answer with Dash attack, dash grab, parry, spot dodge, tilts, anti-air |\n| Defensive | only use explosives, leave every close fight, only go in once an explosive hits |\n| Pressure | toss explosives to make openings, then approach yourself |\n\n### By game phase\n| | |\n|---|---|\n| {ty:Neutral} | grenades + C4, Dtilt to space, Dash attack to whiff punish |\n| {tg:Advantage} | launched far -> Nikita. Close -> toss a grenade and watch what they do. No good launch -> reposition |\n| {tr:Disadvantage} | grenade to break combos, recover high, B-reverse grenades on the way down |\n\n### Game plan by %\n| % | Go for |\n|---|---|\n| {p:Low} | grenades, Upthrow -> Uptilt, grenade explosion -> Nair / Dair |\n| {p:Mid} | Edgeguard and Ledge trap with SideB and Upsmash |\n| {p:High} | fish for Uptilt, Dthrow, Dash attack |\n\n### Anti-air\n* Full hop aerials don't reach high: you need Jump + Double jump into Bair / Nair\n* Usually better to stay grounded: Uptilt, catch the landing, or parry\n* Save Double jump aerials for their Double jump in or ledge jump\n\n### Weak matchups\n- Ness, Lucas, Mr. Game & Watch absorb his explosives\n- R.O.B., Mii Gunner, Mega Man win the projectile fight\n\n> **Keep it simple:** avoid getting grabbed (spot dodge, jump, roll), plan grenades / C4 / Nikita around their strengths. You don't need to win every neutral interaction."
+    },
+    {
+     "title": "Move cheat sheet",
+     "body": "> **Startup** = frames until the move hits. **On shield** = frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish.\n\n| Move | Use | Startup | On shield |\n|---|---|---|---|\n| jab | fastest ground move, punish spot dodge, getups | 3 | jab1 -8, {r:jab3 -32} |\n| Ftilt | quick punish, Ftilt1 alone is a mixup | 4 | {r:-22} |\n| Uptilt | huge anti-air, {k:kill}, sharks platforms | 6 | {r:-18} |\n| Dtilt | {g:best neutral poke}, long disjoint, ducks on frame 1 | 6 | -13, {g:safest spaced} |\n| Dash attack | whiff / landing punish, tech chase. Intangible arms (frames 5\u201312) | 5 | {r:-26}, {g:crosses up thin characters} |\n| Fsmash | hard punish, 2-frame, {k:kills} very early | 41 | {r:-18} |\n| Upsmash | mortar for Ledge traps, charge = higher (same damage) | 11 / mortar 35 | {r:-39 slam}, mortar +1 |\n| Dsmash | faster, safer 2-frame, low angle {k:kill} | 8 / 20 | {r:-28} / -14 |\n| Nair | big damage after a grenade hit, risky short hop call-out | 10 | -14 |\n| Fair | {k:spike} (outer hitbox), hard read offstage | 23 | -14 |\n| Bair | long, huge hitbox: walls recoveries, approach with RAR | 7 | -13 |\n| Upair | {k:kills} off the top, after grenades | 10 | -10 |\n| Dair | fastest aerial, out of shield, ledge jump anti-air | 3 | {r:-17} |\n| NB | grenade: core tool, combo breaker | 1 | \u2013 |\n| SideB | Nikita: edgeguard, cover space | 41 | -19 / -14 |\n| UpB | Cypher recovery, armor frames 7\u201394 | \u2013 | \u2013 |\n| DB | C4 plant / detonate | 9 / 25 | {g:+11, +20 stuck} |\n| grab | dash grab 11, pivot 9 | 8 | \u2013 |\n\n### Move tips\n* jab1 alone is a shield poke: then dash away, shield, grab or tilt\n* Ftilt: only press Ftilt2 if Ftilt1 hit. Delay Ftilt2 to beat their shield drop\n* Ftilt is active only 2 frames (1 on Ftilt2): airborne opponents can fall out of it. jab or Uptilt may be better\n* Uptilt: hit 1 is the strongest and pushes their shield away. Don't spam it at high %\n* Dtilt picks up shield-dropped grenades\n* Dash attack: crouch right after to duck shield grabs. Reactable from far: don't make it a habit\n* Nair1 alone (short hop, fastfall) -> Uptilt or jab. Nair at low % -> Dash attack\n* Fair sourspot sends straight up: {k:kills} off the top around {p:90%}\n* Bair is {r:unsafe on hit at 0%}: don't start with it. Offstage it chains into itself 2\u20133 times\n* Upair and Bair move your hurtbox: good to land with\n* Dair: drift or fastfall it on shield to make it harder to punish. Dair, fastfall -> Dash attack\n* Upsmash and Nikita explosions can't hurt you\n* Fsmash charged at the ledge covers getup attack and neutral getup\n\n### Out of shield\n| Option | Frames |\n|---|---|\n| Dair | 6 |\n| Bair | 10 |\n| Upsmash | 11 |\n| Drop shield | 11 |\n| grab | 12 |\n| Nair | 13 |\n\n### Landing lag\n| Move | Landing lag |\n|---|---|\n| Upair | 15 |\n| Nair | 16 |\n| Fair | 19 |\n| Bair | 19 |\n| Dair | {r:20} |\n\n### Landing with no lag\n| Move | No landing lag from |\n|---|---|\n| Bair | frame 40 |\n| Upair | frame 36 |\n| Nair | frame 50 |\n| Dair | frame 54 |\n| Fair | frame 63 |"
+    },
+    {
+     "title": "Grenades",
+     "body": "| | |\n|---|---|\n| Pull | frame 1, can't throw or shield for 21 frames |\n| Explodes | 2.5 seconds after the pull (150 frames) |\n| Max out | 2 grenades at once |\n| Damage | about {p:10%} still, up to {p:14%} when moving fast |\n\n* Explosion is smaller for the owner. Also true if they catch it and throw it back\n* Hit it while he holds it -> it explodes. Hitting only his head or feet is safe\n\n### Throws\n| Do | Result |\n|---|---|\n| Let go of special | normal toss |\n| Hold forward + let go | far toss |\n| Hold back + let go | lob up and behind |\n| Shield | drop it at your feet |\n| Shield, then Jump + grab together | Z-catch it in the air |\n| After a drop: attack / smash input | soft toss / fast smash toss |\n\n### Moving with a grenade\n* Keep holding special: you can walk and jump\n* Tap forward / back to dash: {g:as fast as without a grenade}\n* Hold the dash until the animation ends, go back to neutral, then tap again\n* Shield, spot dodge or grab while holding it: all drop the grenade\n\n### Drop options\n| Do | Why |\n|---|---|\n| grab | Dthrow into the explosion with throw invincibility, or throw any direction while it lands |\n| Shield | drop, pick up, re-toss any angle. Or dash grab, Dash attack, jump, pull a second one |\n| Spot dodge | dodge grabs, cancel into strong tilts or grab |\n| Z-catch | toss it at them, soft toss down, or shield-dash in with it (only loses to grab) |\n\n### Traps\n* Turnaround and B-reverse grenades for landing and pressure mixups\n* Cover two options at once: ground and jump\n* Two grenades exploding together on the ground\n* Drop one, pull a second, toss both\n* {g:Endless setups: get creative}\n\n### Grenade practice\n1. Learn where each toss explodes: normal, soft, hard\n2. Same with a jump: pull then jump, or jump then pull\n3. Shield-drop, then soft toss and smash toss\n4. Hold it for a bit before tossing: watch where it explodes now\n5. Target practice: CPU at full stage distance, make it reach them right as it explodes\n6. Same vs a jumping / double jumping CPU\n7. Two-grenade combos with B-reverse: first one explodes -> jump, toss the second\n8. Fixed camera: up and down throws, fresh and held\n\n* Practice until you feel the timing. No need to count"
+    },
+    {
+     "title": "Grenade defense",
+     "body": "> Pull a grenade, then hold Shield. Hitting the grenade blows it up on them, even through your shield.\n\n| Pull it | For |\n|---|---|\n| Facing them | aggressive dash grabs |\n| Turned around | {g:defense}: grenade sits behind your shield |\n\n* Grenade behind your shield punishes their landing aerials, Dash attacks and tilts\n* Explosion pops them straight up -> any aerial at low\u2013mid %\n- {r:Pressure on top or front of your shield is still safe for them}: Snake has no great out of shield answer there\n\n### How opponents beat it\n* Patient jumps, Z-catch your uncooked grenades and use them on you\n* You drop and re-grab your grenade + shield -> it can't be hit, they pressure freely\n* They grab you holding a grenade: they shouldn't pummel, throws combo better off the explosion\n\n### Disadvantage\n* Grenades are your combo breaker: pull one and they must stop\n* {r:At high %} each self-hit launches you higher: know when to trade and when not to"
+    },
+    {
+     "title": "C4",
+     "body": "> Best as a complement to grenade pressure. Don't focus on hitting it: just detonate often.\n\n| | |\n|---|---|\n| Plant | crouch first (faster, low profile) or short hop away (stay mobile) |\n| Explodes alone | after 26.6 seconds |\n| Damage | {p:17%}, goes through shields, {g:+11 on shield} |\n| Self-boost | stops working around {p:140%} |\n\n### Where\n* Platforms, mid-stage, or the edge vs bad recoveries: where they are strongest\n* Under yourself: punishes dash grabs. Full hop + Bair for a {k:shield break}\n* Behind you before a Dthrow: stops them rolling behind\n\n### Sticky\n| Time | What happens |\n|---|---|\n| 0\u20133 s | flashes red, can't move to anyone |\n| 3\u201310 s | light off: moves to whoever touches (even grab or push) |\n| After 10 s | drops to the ground |\n\n* About {p:10%} chance it falls off when the stuck person is hit (lower at high %)\n* Bthrow past {p:80%} + sticky C4 = semi-reliable {k:kill}\n* Can be absorbed, not reflected\n\n### Why detonate often\n* Covers more space, catches people who forgot it\n* Less risk of tunnel vision, of it blowing up on you, or of getting gimped offstage"
+    },
+    {
+     "title": "Nikita",
+     "body": "> Use right after you launch them offstage. Start by firing straight at them, then adapt to where they dodge.\n\n| | |\n|---|---|\n| Fresh | {p:8.4%} |\n| After a while | {p:16.8%}, much more knockback (no visual cue) |\n| Cancel | Shield: falls, hits low, always {p:8.4%} |\n\n* Faster missile = stronger. Turning slows it, going straight speeds it up\n* Wiggle it to go extra slow and cover an area longer, or to time it for the ledge\n* Launched high -> jump first, then fire for a faster missile up there\n* Cancel and fire another right away\n* They hit it to turn it off -> cancel on that same frame and it still hits\n* Cancel when it won't hit anymore so you're ready to act\n* Can't hit you. Hit the stage: the explosion can {k:kill}\n* Just flying near them burns their jumps and resources\n* Launch is high -> Upsmash may cover the ledge faster than Nikita"
+    },
+    {
+     "title": "Grab and Dthrow",
+     "body": "### Throws\n| Throw | Use |\n|---|---|\n| Dthrow | {g:most important}: forces a getup option |\n| Upthrow | {p:low %} -> Uptilt on many characters |\n| Bthrow | {p:under 10%} -> Dash attack (most characters) |\n| Fthrow / Bthrow | launch offstage for an Edgeguard |\n\n* Snake has very long throw invincibility: tank your own grenade during a throw\n* Team: partner smashes you during Dthrow for a quick {k:kill}\n\n### Dthrow guaranteed follow-ups\nThey lie down longer at high %: 3 frames at {p:0%}, +3 every {p:50%}, max 13 at {p:160%}.\n\n| % | Guaranteed |\n|---|---|\n| {p:108%+} | jab (only on characters that lie tall enough) |\n| {p:125%+} | Ftilt (some characters {p:142%+}) |\n| {p:159%+} | {k:Uptilt on everyone} |\n\n* {p:108%+} on jab characters: jab1 -> Ftilt is true but 1 frame tight. Only worth it facing the ledge near the blast zone\n* Bowser Jr.: about {p:2%} earlier. Shulk: Uptilt at {p:155%} with Buster, {p:164%} with Shield\n* Stale Dthrow = needs more %. Pummel first to make up for it\n* Uptilt after Dthrow: just hold up on the tilt stick right after the throw (no Upsmash by mistake)\n\n### Getup options they have\nRoll behind, roll in front, getup attack, stand up, wait. Use a grenade or C4 to take some away."
+    },
+    {
+     "title": "Dthrow setups",
+     "body": "All are reads. Per-character lists are only shown in the video: tap a name to jump there.\n\n| Setup | Covers | Notes |\n|---|---|---|\n| [Sidestep](https://www.youtube.com/watch?v=5P0mqZoem9I&t=244s) | roll behind, getup attack, stand | in front -> jab / Ftilt, behind -> reverse Ftilt (Dtilt vs far rolls). Only vs back-then-front getup attacks |\n| [Short hop Dair](https://www.youtube.com/watch?v=5P0mqZoem9I&t=352s) | getup attack, wait, stand | right after the throw. Not vs DK, Falcon |\n| [Reverse Dair](https://www.youtube.com/watch?v=5P0mqZoem9I&t=398s) | all but back roll | only 5 short-rolling characters, input right away |\n| [Dash back](https://www.youtube.com/watch?v=5P0mqZoem9I&t=455s) | roll behind, getup attack | getup attack -> Dash attack |\n| [Option select](https://www.youtube.com/watch?v=5P0mqZoem9I&t=559s) | forward roll, getup attack | dash forward, tap Shield, Dtilt. Keep holding forward |\n| [Short hop over](https://www.youtube.com/watch?v=5P0mqZoem9I&t=722s) | forward roll, getup attack | short hop forward, fastfall. {p:50%+} only |\n| [Run in Dash attack](https://www.youtube.com/watch?v=5P0mqZoem9I&t=839s) | stand, forward roll | run forward a bit first |\n\n### Roll behind punishes\n| Option | Notes |\n|---|---|\n| Dair | works on everyone except Isabelle |\n| jab | 2x faster than Dair, misses short rollers |\n| Ftilt backwards | for short rollers |\n| Uptilt | {k:kill} at high %, turnaround vs short rollers |\n| Dtilt | if they roll into you: pops straight up -> turnaround Uptilt (low %) or Bair (mid %), ~{p:40%} |\n\n### Option select details\n* Getup attack hits around frame 15: dash, tap Shield, the shield holds, then the buffered Dtilt comes out\n* Higher % -> dash a bit further before Shield\n* Short rollers: mash Ftilt instead. High %: Uptilt\n* Far rollers: Dash attack (turns into Ftilt if they did getup attack)\n* Grenade in hand + short hop over: getup attack -> Ftilt1 into the explosion -> aerial\n\n### Character specific\n* [Short hop forward, fastfall Fair](https://www.youtube.com/watch?v=5P0mqZoem9I&t=869s): 6 characters, covers getup attack, forward roll, stand -> Uptilt / Upair / Nair (~{p:50%})\n* [Turnaround Bair, fastfall](https://www.youtube.com/watch?v=5P0mqZoem9I&t=907s): 5 characters (Bowser, K. Rool {p:50%+}), covers 4 options. DK, Charizard, R.O.B.: reverse Bair\n* {r:Both are high risk}: back roll or wait gets you punished\n* Mario, Luigi, Dr. Mario: roll forward right after Dthrow ({p:60%+} Luigi, {p:90%+} Mario / Doc) -> Dash attack / Dtilt, or Ftilt if they rolled\n\n### At the ledge\n* Dthrow facing near the ledge: dash back covers {g:everything}. If they wait, you wait\n* Toe right on the ledge: nothing works there, just Fthrow"
+    },
+    {
+     "title": "Getting off ledge",
+     "body": "| Option | When | Risk |\n|---|---|---|\n| Neutral getup | hard to punish the timing | {r:shortest range in the game} |\n| Getup attack | they're right there charging a smash | {r:shielded = punished} |\n| Roll | they stand near the ledge: roll -> Ftilt, or roll away to reset | \u2013 |\n| Ledge jump | Dair, or Double jump B-reverse grenade, UpB, C4 | {r:Snake in the air is weak} |\n| Drop + aerial | Dair, Nair, Fair back on stage | {r:landing lag} |\n\n* Ledge jump Dair: some aerials beat its hitbox\n\n### Advanced\n| Option | How | Use |\n|---|---|---|\n| [Ledge drop + Double jump](https://www.youtube.com/watch?v=Pqo8iwzqJoE&t=241s) | drop with tilt stick + Shield together, drift, Double jump | escape Fox / Wolf Bair camping, reach a platform |\n| [B-reverse grenade](https://www.youtube.com/watch?v=Pqo8iwzqJoE&t=314s) | back (let go), Jump, B-reverse, Shield | {g:grenade faces them}: their attack hits it |\n| [B-reverse C4 Bair](https://www.youtube.com/watch?v=Pqo8iwzqJoE&t=403s) | same, with DB, then instant Bair | surprise. {r:Bair shielded = punished} |\n\n* Practice both in slow training speed first\n* B-reverse grenade is the useful one: hit on shield -> Bair follow-up depending on %"
+    },
+    {
+     "title": "Ledge trap",
+     "body": "* Upsmash mortar at the ledge with different charge timings: covers many options\n* Beginner: just spam Upsmash spaced so the mortar lands where they hang\n* Cover roll with Uptilt or Dair, react to getup with Dash attack (it lasts long) or dash grab mixup\n* jab punishes spot dodge, ledge jump or getup\n* Dsmash: both hits can 2-frame\n* Fsmash: strongest 2-frame. Charged, covers getup attack and neutral getup\n* Pair with grenades, C4, Nikita for more coverage\n\n| They do | You do |\n|---|---|\n| Roll | Uptilt / Dair |\n| Neutral getup | Dash attack / jab |\n| Ledge jump | jab / Upsmash mortar |\n| Stall | Dsmash / Fsmash 2-frame |"
+    },
+    {
+     "title": "Edgeguard",
+     "body": "| Tool | Use |\n|---|---|\n| Nikita | {g:lowest risk}, right after launch |\n| Bair | walls recoveries, late hit lasts long, chains 2\u20133 times offstage |\n| Fair | {k:spike} vs obvious Double jump in or to ledge. {r:Risky}: miss = no Ledge trap |\n| C4 | Jump, Double jump, DB: repeatable |\n| Upsmash | covers a high recovery or the ledge fast |\n\n* Fair {k:kills} at {p:30\u201340%} at ledge height, lower the deeper they are\n* Bair takes you offstage too: Nikita is safer, but more precise\n* Rare: 2 grenades out, then Nikita straight or toward their jump"
+    },
+    {
+     "title": "Recovery",
+     "body": "> **Go high whenever you can.** Jump + UpB together to rise fast. UpB alone lingers and gets hit.\n\n| | |\n|---|---|\n| Can't act | 47 frames after UpB |\n| Armor | frames 7\u201394, breaks on one hit over {p:8.4%} |\n| Drone breaks | after {p:15.6%} total damage -> you fall |\n| Drift | move forward before UpB for more distance |\n\n### Coming down from high\n* B-reverse grenades, C4, fastfall aerials, fastfall Nair, Air dodge\n* Higher = more B-reverses. Very high: Nikita and cancel fast as a backup\n* After letting go of the drone, it keeps rising as a hitbox: Air dodge to ledge and it can hit their getup cover\n\n### Going low (dangerous)\n- {r:Hit = likely death. Drone destroyed = almost certain death}\n- Low Cypher extends hitboxes: easy to spike\n* Toss grenades before Cypher, or long directional Air dodge\n* Cancel UpB with grenade toss + Dair (stalls), then directional Air dodge up\n* Toss grenade toward you, UpB, diagonal Air dodge into it\n* Grenade toward you, UpB, Nikita aimed at the ledge: grenade boosts you back\n* C4 self-boost: drop C4, don't fastfall, detonate. Works until ~{p:140%}. {r:Can be footstooled}\n\n### At the ledge\n* Grabbed ledge -> Double jump in with turnaround or B-reverse grenades\n* C4 is also a ledge option to dodge Ledge traps\n* After losing a stock: jump offstage, toss grenades, C4 next to the ledge -> very hard to challenge"
+    },
+    {
+     "title": "Terms",
+     "body": "| Term | Meaning |\n|---|---|\n| Nade | grenade (NB) |\n| Cypher | the UpB drone. Breaks after {p:15.6%} total damage |\n| Cypher armor | breaks on one hit over {p:8.4%} |\n| Sticky | C4 stuck on a fighter |\n| Mortar | the Upsmash shell |\n| Z-catch | catch an item in the air with Jump + grab together |\n| Pancake | crouch / low profile: very short hurtbox |\n| Sharking | hitting through a platform from below (Uptilt) |\n| Cook | hold a grenade before throwing so it explodes sooner |\n\n### Movement\n* Crouch and crawl: low profile under many attacks, grabs and specials (Wii Fit Trainer's Sun Salutation, Mega Man's pellets)\n* Dtilt drops you into crouch faster\n* Angling the shield with the stick alone can roll you by accident: use two Shield inputs"
+    },
+    {
+     "title": "Matchup tierlist",
+     "body": "> Snake's win rate vs each character (start.gg tournament sets, last 12 months, updated Dec 3, 2026). Overall: **57%**.\n> Tap a portrait for that matchup's tips.\n\n### {tg:Good} 55%+ (65)\n@ Pit | {g:77%} | img/fighters/pit.webp | #snake/vs/pit\n@ Piranha Plant | {g:73%} | img/fighters/piranha-plant.webp | #snake/vs/piranha-plant\n@ Kirby | {g:69%} | img/fighters/kirby.webp | #snake/vs/kirby\n@ Duck Hunt | {g:65%} | img/fighters/duck-hunt.webp | #snake/vs/duck-hunt\n@ Roy | {g:65%} | img/fighters/roy.webp | #snake/vs/roy\n@ Sora | {g:65%} | img/fighters/sora.webp | #snake/vs/sora\n@ Joker | {g:64%} | img/fighters/joker.webp | #snake/vs/joker\n@ Lucina | {g:64%} | img/fighters/lucina.webp | #snake/vs/lucina\n@ Pichu | {g:64%} | img/fighters/pichu.webp | #snake/vs/pichu\n@ Byleth | {g:63%} | img/fighters/byleth.webp | #snake/vs/byleth\n@ Cloud | {g:63%} | img/fighters/cloud.webp | #snake/vs/cloud\n@ Ganondorf | {g:63%} | img/fighters/ganondorf.webp | #snake/vs/ganondorf\n@ King K. Rool | {g:63%} | img/fighters/king-k-rool.webp | #snake/vs/king-k-rool\n@ Bowser Jr. | {g:62%} | img/fighters/bowser-jr.webp | #snake/vs/bowser-jr\n@ Marth | {g:62%} | img/fighters/marth.webp | #snake/vs/marth\n@ Bowser | {g:61%} | img/fighters/bowser.webp | #snake/vs/bowser\n@ Jigglypuff | {g:61%} | img/fighters/jigglypuff.webp | #snake/vs/jigglypuff\n@ Mewtwo | {g:61%} | img/fighters/mewtwo.webp | #snake/vs/mewtwo\n@ Shulk | {g:61%} | img/fighters/shulk.webp | #snake/vs/shulk\n@ Villager | {g:61%} | img/fighters/villager.webp | #snake/vs/villager\n@ Chrom | {g:60%} | img/fighters/chrom.webp | #snake/vs/chrom\n@ King Dedede | {g:60%} | img/fighters/king-dedede.webp | #snake/vs/king-dedede\n@ Link | {g:60%} | img/fighters/link.webp | #snake/vs/link\n@ Pikachu | {g:60%} | img/fighters/pikachu.webp | #snake/vs/pikachu\n@ Pyra / Mythra | {g:60%} | img/fighters/pyra-mythra.webp | #snake/vs/pyra-mythra\n@ Terry | {g:60%} | img/fighters/terry.webp | #snake/vs/terry\n@ Zelda | {g:60%} | img/fighters/zelda.webp | #snake/vs/zelda\n@ Bayonetta | {g:59%} | img/fighters/bayonetta.webp | #snake/vs/bayonetta\n@ Captain Falcon | {g:59%} | img/fighters/captain-falcon.webp | #snake/vs/captain-falcon\n@ Diddy Kong | {g:59%} | img/fighters/diddy-kong.webp | #snake/vs/diddy-kong\n@ Dr. Mario | {g:59%} | img/fighters/dr-mario.webp | #snake/vs/dr-mario\n@ Fox | {g:59%} | img/fighters/fox.webp | #snake/vs/fox\n@ Hero | {g:59%} | img/fighters/hero.webp | #snake/vs/hero\n@ Ice Climbers | {g:59%} | img/fighters/ice-climbers.webp | #snake/vs/ice-climbers\n@ Little Mac | {g:59%} | img/fighters/little-mac.webp | #snake/vs/little-mac\n@ Pac-Man | {g:59%} | img/fighters/pac-man.webp | #snake/vs/pac-man\n@ Zero Suit Samus | {g:59%} | img/fighters/zero-suit-samus.webp | #snake/vs/zero-suit-samus\n@ Incineroar | {g:58%} | img/fighters/incineroar.webp | #snake/vs/incineroar\n@ Isabelle | {g:58%} | img/fighters/isabelle.webp | #snake/vs/isabelle\n@ Meta Knight | {g:58%} | img/fighters/meta-knight.webp | #snake/vs/meta-knight\n@ Richter | {g:58%} | img/fighters/richter.webp | #snake/vs/richter\n@ Samus | {g:58%} | img/fighters/samus.webp | #snake/vs/samus\n@ Sephiroth | {g:58%} | img/fighters/sephiroth.webp | #snake/vs/sephiroth\n@ Mii Gunner | {g:57%} | img/fighters/mii-gunner.webp | #snake/vs/mii-gunner\n@ Mii Swordfighter | {g:57%} | img/fighters/mii-swordfighter.webp | #snake/vs/mii-swordfighter\n@ Olimar | {g:57%} | img/fighters/olimar.webp | #snake/vs/olimar\n@ Yoshi | {g:57%} | img/fighters/yoshi.webp | #snake/vs/yoshi\n@ Corrin | {g:56%} | img/fighters/corrin.webp | #snake/vs/corrin\n@ Dark Samus | {g:56%} | img/fighters/dark-samus.webp | #snake/vs/dark-samus\n@ Donkey Kong | {g:56%} | img/fighters/donkey-kong.webp | #snake/vs/donkey-kong\n@ Inkling | {g:56%} | img/fighters/inkling.webp | #snake/vs/inkling\n@ Lucas | {g:56%} | img/fighters/lucas.webp | #snake/vs/lucas\n@ Luigi | {g:56%} | img/fighters/luigi.webp | #snake/vs/luigi\n@ Pok\u00e9mon Trainer | {g:56%} | img/fighters/pokemon-trainer.webp | #snake/vs/pokemon-trainer\n@ Sonic | {g:56%} | img/fighters/sonic.webp | #snake/vs/sonic\n@ Wolf | {g:56%} | img/fighters/wolf.webp | #snake/vs/wolf\n@ Dark Pit | {g:55%} | img/fighters/dark-pit.webp | #snake/vs/dark-pit\n@ Greninja | {g:55%} | img/fighters/greninja.webp | #snake/vs/greninja\n@ Lucario | {g:55%} | img/fighters/lucario.webp | #snake/vs/lucario\n@ Mario | {g:55%} | img/fighters/mario.webp | #snake/vs/mario\n@ Mega Man | {g:55%} | img/fighters/mega-man.webp | #snake/vs/mega-man\n@ Ness | {g:55%} | img/fighters/ness.webp | #snake/vs/ness\n@ Robin | {g:55%} | img/fighters/robin.webp | #snake/vs/robin\n@ Rosalina & Luma | {g:55%} | img/fighters/rosalina.webp | #snake/vs/rosalina\n@ Simon | {g:55%} | img/fighters/simon.webp | #snake/vs/simon\n\n### {ty:Even} 46\u201354% (20)\n@ Falco | 54% | img/fighters/falco.webp | #snake/vs/falco\n@ Palutena | 54% | img/fighters/palutena.webp | #snake/vs/palutena\n@ Ridley | 54% | img/fighters/ridley.webp | #snake/vs/ridley\n@ Ryu | 54% | img/fighters/ryu.webp | #snake/vs/ryu\n@ Sheik | 54% | img/fighters/sheik.webp | #snake/vs/sheik\n@ Wario | 54% | img/fighters/wario.webp | #snake/vs/wario\n@ Wii Fit Trainer | 54% | img/fighters/wii-fit-trainer.webp | #snake/vs/wii-fit-trainer\n@ Young Link | 54% | img/fighters/young-link.webp | #snake/vs/young-link\n@ Ike | 53% | img/fighters/ike.webp | #snake/vs/ike\n@ Steve | 53% | img/fighters/steve.webp | #snake/vs/steve\n@ Mii Brawler | 52% | img/fighters/mii-brawler.webp | #snake/vs/mii-brawler\n@ Mr. Game & Watch | 52% | img/fighters/mr-game-and-watch.webp | #snake/vs/mr-game-and-watch\n@ Peach | 52% | img/fighters/peach.webp | #snake/vs/peach\n@ Banjo & Kazooie | 51% | img/fighters/banjo.webp | #snake/vs/banjo\n@ Daisy | 51% | img/fighters/daisy.webp | #snake/vs/daisy\n@ Ken | 51% | img/fighters/ken.webp | #snake/vs/ken\n@ Kazuya | 50% | img/fighters/kazuya.webp | #snake/vs/kazuya\n@ Min Min | 50% | img/fighters/min-min.webp | #snake/vs/min-min\n@ Toon Link | 50% | img/fighters/toon-link.webp | #snake/vs/toon-link\n@ R.O.B. | 49% | img/fighters/rob.webp | #snake/vs/rob\n\n### {tr:Hard} 45% or less (0)\n* No hard matchups in the data: R.O.B. is the lowest at 49%"
+    },
+    {
+     "title": "Sources",
+     "body": "1. [Smash Ultimate: Art of Snake](https://www.youtube.com/watch?v=MOSi3kG6H60)\n2. [Optimizing Snake's Down Throw](https://www.youtube.com/watch?v=5P0mqZoem9I)\n3. [Improve Your Grenade Usage And Timings](https://www.youtube.com/watch?v=Bn_BvrmXO6k)\n4. [Snake Out Of Ledge Options: Advanced Guide](https://www.youtube.com/watch?v=Pqo8iwzqJoE)\n5. [Why Is Snake So Popular?](https://www.youtube.com/watch?v=2zmVi-9XpN0)\n6. Snake SSBU Discord guide (relic zekenator, 2020)\n7. [Snake matchup chart and tips (smashmatchup.com)](https://smashmatchup.com/m/snake)\n8. [Snake frame data (ultimateframedata.com)](https://ultimateframedata.com/snake)\n9. Home screen sprite: costume 5 render from smashbros.com\n\n### Color key\n{tg:safe / good} {tr:unsafe / risky} {tk:kill} {tp:percent}"
+    }
+   ],
+   "matchups": {
+    "pit": {
+     "name": "Pit",
+     "body": "> {tg:Good} Snake wins **77%** (64\u201319 in 83 sets)\n\n### Do\n+ Stay at Dash attack range instead of full screen, keep the pressure on\n+ Crouch and crawl: Pit's arrows and moves have a hard time hitting you\n+ Edgeguard when Pit has no jump left\n\n### Watch out\n- Pit's Guardian Orbitals (DB) can reflect and push your explosives away\n- Pit can grab your C4 if you leave it alone near him"
+    },
+    "piranha-plant": {
+     "name": "Piranha Plant",
+     "body": "> {tg:Good} Snake wins **73%** (127\u201348 in 175 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:93%} (13\u20131 in games)\n\n### Do\n+ Plant has slow air speed: SideB (Nikita) to stop its recovery\n+ Dair out of shield (frame 6) to get out of its pressure\n\n### Watch out\n- Ptooie (NB) hits hard and beats a lot of moves: don't run into it\n- Your UpB armor breaks on any hit over {p:8.4%}"
+    },
+    "kirby": {
+     "name": "Kirby",
+     "body": "> {tg:Good} Snake wins **69%** (222\u201399 in 321 sets)\n\n### Do\n+ Grenade breaks Kirby's combos (comes out frame 1)\n+ Kirby is slow in the air: a wall of grenades makes approaching hard\n+ Uptilt (frame 6) catches his floaty jumps and {k:kills}\n+ Dash attack (frame 5, intangible arms) punishes his approaches\n\n### Watch out\n- Kirby has many jumps: he can wait out or break your UpB drone"
+    },
+    "duck-hunt": {
+     "name": "Duck Hunt",
+     "body": "> {tg:Good} Snake wins **65%** (97\u201353 in 150 sets)\n> Best stage: Small Battlefield at {p:67%} (10\u20135 in games)\n\n### Do\n+ Pick your moments to get in instead of running through his projectiles\n+ grab him when he is stuck in a move\n+ Bair, not Upair, to {k:kill} on his landings: Upair loses to him pulling your grenade\n\n### Watch out\n- Careful at the ledge on small stages: his Uptilt kills you early"
+    },
+    "roy": {
+     "name": "Roy",
+     "body": "> {tg:Good} Snake wins **65%** (346\u2013188 in 534 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:73%} (22\u20138 in games)\n\n### Do\n+ In Disadvantage, recover high and find a creative way back\n+ Keep grenades between you and Roy: he wants to rush in\n\n### Watch out\n- Don't force grenade trades while you are in Disadvantage"
+    },
+    "sora": {
+     "name": "Sora",
+     "body": "> {tg:Good} Snake wins **65%** (226\u2013123 in 349 sets)\n> Best stage: Small Battlefield at {p:75%} (30\u201310 in games)\n\n### Do\n+ When he waits to react, just take the grenade trade: you are heavier\n+ Sora is light: Uptilt and Upair {k:kill} early"
+    },
+    "joker": {
+     "name": "Joker",
+     "body": "> {tg:Good} Snake wins **64%** (531\u2013297 in 828 sets)\n> Best stage: Smashville at {p:71%} (10\u20134 in games)\n\n### Do\n+ Grenade (frame 1) breaks his fast multi-hit strings\n+ Uptilt (frame 6, {p:14.5%}) is your main {k:kill} move\n+ His out of shield options are slow (Upair frame 8): pressure his shield\n+ Dash attack punishes his landings\n+ His UpB has no hitbox after the invincible start: hit him late in it\n\n### Watch out\n- With Arsene out, his DB reflects your grenades and Nikita"
+    },
+    "lucina": {
+     "name": "Lucina",
+     "body": "> {tg:Good} Snake wins **64%** (148\u201384 in 232 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:61%} (11\u20137 in games)\n\n### Do\n+ Grenade breaks her sword strings\n+ Ledge trap her recovery with C4 and Upsmash\n+ Dair out of shield (frame 6) when she presses your shield\n+ Dash attack closes the gap against her sword\n+ Middleweight: Uptilt {k:kills} early\n\n### Watch out\n- Her Counter (DB) punishes big hits: don't throw out Fsmash into it"
+    },
+    "pichu": {
+     "name": "Pichu",
+     "body": "> {tg:Good} Snake wins **64%** (103\u201357 in 160 sets)\n\n### Do\n+ Pichu is very light: Uptilt {k:kills} very early\n+ Falls fast: easy to combo after a grenade hit\n+ Dash attack punishes his approaches\n\n### Watch out\n- Tiny and fast: some moves whiff over him, use Dtilt and jab"
+    },
+    "byleth": {
+     "name": "Byleth",
+     "body": "> {tg:Good} Snake wins **63%** (189\u2013110 in 299 sets)\n\n### Do\n+ Hold him in the corner: Byleth is slow and has trouble getting out\n+ Crouch under his long-range NB and SideB, then Dash attack\n\n### Watch out\n- His smash attacks and Fair outrange you: don't stand at their tip"
+    },
+    "cloud": {
+     "name": "Cloud",
+     "body": "> {tg:Good} Snake wins **63%** (476\u2013277 in 753 sets)\n> Best stage: Hollow Bastion at {p:82%} (9\u20132 in games)\n\n### Do\n+ Shield with a grenade out: his aerials on your shield blow it up on him\n+ Wait for his landings and punish hard instead of jumping at him\n+ C4 on a platform controls half the stage\n+ He goes low to recover: {k:kill} him offstage\n\n### Watch out\n- Cloud's aerials pressure shield well: don't sit in shield without a grenade"
+    },
+    "ganondorf": {
+     "name": "Ganondorf",
+     "body": "> {tg:Good} Snake wins **63%** (137\u201380 in 217 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:70%} (21\u20139 in games)\n\n### Do\n+ Grenade (frame 1) interrupts his slow moves\n+ Dash attack slips past his hitboxes\n+ SideB (Nikita) edgeguards his weak recovery\n+ Punish his landing lag with Dair or Dash attack\n+ Dthrow tech chase -> Uptilt\n+ C4 traps him: he is slow in the air\n\n### Watch out\n- Everything he lands hits hard: don't trade with him at high %"
+    },
+    "king-k-rool": {
+     "name": "King K. Rool",
+     "body": "> {tg:Good} Snake wins **63%** (260\u2013154 in 414 sets)\n> Best stage: Smashville at {p:73%} (8\u20133 in games)\n\n### Do\n+ Big, heavy target: grenades and Nikita hit him easily\n+ Uptilt and Dash attack punish his slow moves\n\n### Watch out\n- His Gut Check (DB) counter and crown can turn your explosives back on you\n- Keep track of where your C4 is so you don't walk into it"
+    },
+    "bowser-jr": {
+     "name": "Bowser Jr.",
+     "body": "> {tg:Good} Snake wins **62%** (197\u2013123 in 320 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:57%} (13\u201310 in games)\n\n### Do\n+ C4 on a platform to control space\n+ Dash attack when he lands from his aerials\n+ Dthrow follow-ups work about {p:2%} earlier on him (Dthrow hits his head)\n\n### Watch out\n- Get off the platform when he is above you: he juggles well"
+    },
+    "marth": {
+     "name": "Marth",
+     "body": "> {tg:Good} Snake wins **62%** (58\u201336 in 94 sets)\n\n### Do\n+ Take the platforms and play with C4 and grenades\n+ Grenade breaks his sword strings\n+ Dash attack beats his spacing with its intangible arms\n\n### Watch out\n- Don't stand at the tip of his sword: his tipper {k:kills} early"
+    },
+    "bowser": {
+     "name": "Bowser",
+     "body": "> {tg:Good} Snake wins **61%** (253\u2013159 in 412 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:70%} (33\u201314 in games)\n\n### Do\n+ Grenade (frame 1) breaks his combos\n+ His Nair is {r:-12} on shield: punish it\n+ SideB (Nikita) hits his slow, big recovery\n+ Uptilt punishes his landings and {k:kills}\n+ C4 on stage limits where he can move\n\n### Watch out\n- One strong hit over {p:8.4%} breaks your UpB armor: recover away from him"
+    },
+    "jigglypuff": {
+     "name": "Jigglypuff",
+     "body": "> {tg:Good} Snake wins **61%** (205\u2013132 in 337 sets)\n> Best stage: Battlefield at {p:75%} (9\u20133 in games)\n\n### Do\n+ Grenade breaks her lingering aerial strings\n+ Very light: Uptilt or Dash attack {k:kill} around {p:115%}\n+ Dair out of shield punishes her unsafe aerials\n+ She grabs you near a grenade -> spot dodge\n\n### Watch out\n- She can gimp your UpB offstage: recover high"
+    },
+    "mewtwo": {
+     "name": "Mewtwo",
+     "body": "> {tg:Good} Snake wins **61%** (150\u201394 in 244 sets)\n> Best stage: Small Battlefield at {p:72%} (13\u20135 in games)\n\n### Do\n+ Camp on platforms with C4 range\n+ Mewtwo is light with a big hurtbox: lots of your moves {k:kill} early\n\n### Watch out\n- His Confusion (SideB) reflects grenades and Nikita"
+    },
+    "shulk": {
+     "name": "Shulk",
+     "body": "> {tg:Good} Snake wins **61%** (108\u201369 in 177 sets)\n> Best stage: Small Battlefield at {p:80%} (12\u20133 in games)\n\n### Do\n+ Play defensive: make Shulk approach and grenade every attempt\n+ Big stages: more room to pick fights and hide the C4 light\n+ Retreating Bair (RAR) walls him out and {k:kills}\n\n### Watch out\n- Dthrow -> Uptilt kill works a bit earlier vs Buster ({p:155%}) and later vs Shield ({p:164%})"
+    },
+    "villager": {
+     "name": "Villager",
+     "body": "> {tg:Good} Snake wins **61%** (68\u201343 in 111 sets)\n\n### Do\n+ Time your approach around grenade explosions\n+ Dash attack cross-up: Villager can't punish it well\n+ Uptilt and Dash attack beat his slow approach\n\n### Watch out\n- His Pocket (NB) can take your grenades and Nikita and use them on you\n- Watch for his tree and axe: they do big shield damage"
+    },
+    "chrom": {
+     "name": "Chrom",
+     "body": "> {tg:Good} Snake wins **60%** (73\u201349 in 122 sets)\n\n### Do\n+ Grenade (frame 1) breaks his combos\n+ His UpB (Soaring Slash) is easy to hit offstage with Nikita or grenades\n+ Dair out of shield (frame 6) when he hits your shield\n+ Dash attack's intangible arms beat his sword\n+ Dthrow tech chase"
+    },
+    "king-dedede": {
+     "name": "King Dedede",
+     "body": "> {tg:Good} Snake wins **60%** (230\u2013153 in 383 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:62%} (26\u201316 in games)\n\n### Do\n+ C4 on the platform he likes to camp on\n+ Big and slow: grenades and Nikita hit him easily\n+ Uptilt punishes his landings\n\n### Watch out\n- His Gordo (SideB) can be hit back at you: don't stand in its path"
+    },
+    "link": {
+     "name": "Link",
+     "body": "> {tg:Good} Snake wins **60%** (192\u2013127 in 319 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:71%} (17\u20137 in games)\n\n### Do\n+ Grenade breaks his sword combos and resets neutral\n+ Dash attack's intangible arms plow through his moves\n+ Uptilt catches his landings and high recovery\n+ Nikita edgeguards his predictable UpB from across the stage\n+ You're heavier: survive his hits and use your rage\n+ C4 under platforms controls space\n\n### Watch out\n- His Bomb and arrows can hit your grenade and Nikita early"
+    },
+    "pikachu": {
+     "name": "Pikachu",
+     "body": "> {tg:Good} Snake wins **60%** (199\u2013134 in 333 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:76%} (19\u20136 in games)\n\n### Do\n+ Hold center stage and control the pace\n+ Lob grenades where he wants to land\n+ Pikachu is light: Uptilt {k:kills} early\n\n### Watch out\n- Avoid grenade trades: his combos are longer than yours\n- Small and fast: hard to hit, use Dtilt and jab"
+    },
+    "pyra-mythra": {
+     "name": "Pyra / Mythra",
+     "body": "> {tg:Good} Snake wins **60%** (356\u2013239 in 595 sets)\n> Best stage: Battlefield at {p:72%} (13\u20135 in games)\n\n### Do\n+ Grenade (frame 1) breaks Mythra's fast combos\n+ Uptilt is your main {k:kill} move\n+ Dair out of shield when she pressures your shield\n+ Dash attack beats their sword with intangible arms\n+ grab and tech chase Pyra: she is slow\n\n### Watch out\n- Your UpB armor only takes {p:8.4%}: Pyra's hits break it"
+    },
+    "terry": {
+     "name": "Terry",
+     "body": "> {tg:Good} Snake wins **60%** (394\u2013262 in 656 sets)\n> Best stage: Hollow Bastion at {p:73%} (8\u20133 in games)\n\n### Do\n+ Play defensive: make Terry approach and make bad choices\n+ Circle camp on stages with top platforms (Hollow Bastion, Smashville) with C4 and B-reverse grenades\n+ Grenade close to the ledge punishes his UpB recovery\n\n### Watch out\n- Use close-range moves (Dtilt, Ftilt, Uptilt) only when you know they're safe: he punishes hard up close"
+    },
+    "zelda": {
+     "name": "Zelda",
+     "body": "> {tg:Good} Snake wins **60%** (187\u2013127 in 314 sets)\n> Best stage: Battlefield at {p:67%} (8\u20134 in games)\n\n### Do\n+ Zelda is light: Uptilt {k:kills} early\n+ Dash attack bursts through her zoning\n+ Catch her landings with Upair or Upsmash: she has few safe ways down\n+ Dthrow tech chase\n\n### Watch out\n- Her Nayru's Love (NB) reflects your grenades and Nikita"
+    },
+    "bayonetta": {
+     "name": "Bayonetta",
+     "body": "> {tg:Good} Snake wins **59%** (244\u2013169 in 413 sets)\n> Best stage: Battlefield at {p:82%} (9\u20132 in games)\n\n### Do\n+ Fire the Nikita early so you have time to punish when she goes through it\n+ Throw right away instead of pummeling: she escapes grabs fast\n\n### Watch out\n- Don't trade grenades with her: you end up high in the air, where her combos are best\n- Her Witch Time (DB) punishes your big moves"
+    },
+    "captain-falcon": {
+     "name": "Captain Falcon",
+     "body": "> {tg:Good} Snake wins **59%** (307\u2013210 in 517 sets)\n> Best stage: Small Battlefield at {p:56%} (24\u201319 in games)\n\n### Do\n+ Grenade breaks his combo strings\n+ C4 on platforms limits his movement\n+ Uptilt catches his landings and {k:kills}\n+ Dtilt ducks under his aerials\n+ Falls fast and tall: easy to combo after grenades\n\n### Watch out\n- He hunts your high recovery: drop grenades on the way down"
+    },
+    "diddy-kong": {
+     "name": "Diddy Kong",
+     "body": "> {tg:Good} Snake wins **59%** (274\u2013189 in 463 sets)\n> Best stage: Small Battlefield at {p:71%} (24\u201310 in games)\n\n### Do\n+ Be more aggressive: Diddy can't pull your grenades as well as others\n+ Stay calm and catch his landings\n\n### Watch out\n- Don't fight him up close: his fast moves beat yours\n- His Banana can trip you mid-grenade play"
+    },
+    "dr-mario": {
+     "name": "Dr. Mario",
+     "body": "> {tg:Good} Snake wins **59%** (107\u201374 in 181 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:53%} (34\u201330 in games)\n\n### Do\n+ His recovery is weak: Nikita or Upsmash at the ledge\n+ Grenade breaks his high-damage strings\n+ Dash attack and Dthrow tech chase\n+ C4 limits where he can move\n\n### Watch out\n- His Cape (SideB) turns your grenades and Nikita around"
+    },
+    "fox": {
+     "name": "Fox",
+     "body": "> {tg:Good} Snake wins **59%** (274\u2013192 in 466 sets)\n> Best stage: Battlefield at {p:80%} (8\u20132 in games)\n\n### Do\n+ Grenade breaks his fast strings\n+ Nikita edgeguards his straight-line recovery\n+ Dash attack's intangible arms beat his approaches\n+ Uptilt anti-airs his jumps\n+ He uses Reflector too much -> hold the grenade longer so it explodes right away\n\n### Watch out\n- He's fast: he dodges C4 easily and runs around your setups"
+    },
+    "hero": {
+     "name": "Hero",
+     "body": "> {tg:Good} Snake wins **59%** (246\u2013170 in 416 sets)\n> Best stage: Final Destination at {p:73%} (8\u20133 in games)\n\n### Do\n+ After his Crackle Slash or freeze spell, use Uptilt (lasts longer) instead of Upsmash\n\n### Watch out\n- His spells can hit your grenades and Nikita from far away\n- Bounce (from Command Selection) reflects your explosives"
+    },
+    "ice-climbers": {
+     "name": "Ice Climbers",
+     "body": "> {tg:Good} Snake wins **59%** (133\u201394 in 227 sets)\n> Best stage: Hollow Bastion at {p:75%} (12\u20134 in games)\n\n### Do\n+ Throw grenades at their feet when they approach\n+ Hold a grenade: it cuts off their grab combos\n+ Pull grenades in the air to break combos at kill %\n+ Separate them, then punish the lone climber\n\n### Watch out\n- One grab can lead to a long combo: respect their grab range"
+    },
+    "little-mac": {
+     "name": "Little Mac",
+     "body": "> {tg:Good} Snake wins **59%** (218\u2013152 in 370 sets)\n> Best stage: Battlefield at {p:74%} (17\u20136 in games)\n\n### Do\n+ Camp on platforms: Mac is weak in the air\n+ Build a wall of grenades and C4, pick your moment, then go for the {k:kill}\n+ His recovery is terrible: edgeguard with Nikita and Bair\n\n### Watch out\n- On the ground he's very fast and hits hard: don't stand next to him"
+    },
+    "pac-man": {
+     "name": "Pac-Man",
+     "body": "> {tg:Good} Snake wins **59%** (194\u2013133 in 327 sets)\n\n### Do\n+ On Battlefield, set C4 and grenades on the platforms: hard for him to reach you\n+ Shield while holding a grenade vs his Dash attack\n+ Learn his patterns before going in\n\n### Watch out\n- Avoid trades at high %: they can {k:kill} you\n- His fruit and hydrant can set off your grenades"
+    },
+    "zero-suit-samus": {
+     "name": "Zero Suit Samus",
+     "body": "> {tg:Good} Snake wins **59%** (209\u2013144 in 353 sets)\n\n### Do\n+ Grenades control the game: she has to come to you\n+ Fish for Uptilt when she lands or jumps in a bad spot\n+ Play patient and chip your way back in\n\n### Watch out\n- Don't commit to Dash attack: dash to keep good position instead\n- She's fast and light: don't get too fancy with grenades"
+    },
+    "incineroar": {
+     "name": "Incineroar",
+     "body": "> {tg:Good} Snake wins **58%** (313\u2013229 in 542 sets)\n> Best stage: Hollow Bastion at {p:70%} (7\u20133 in games)\n\n### Do\n+ Mix up your landing: slow fall, fastfall, Air dodge in different directions\n+ He's slow and big: grenades and Nikita hit him easily\n\n### Watch out\n- Careful with B-reverse grenades near him: he can punish them\n- His Revenge (DB) counter punishes big hits"
+    },
+    "isabelle": {
+     "name": "Isabelle",
+     "body": "> {tg:Good} Snake wins **58%** (152\u2013109 in 261 sets)\n> Best stage: Small Battlefield at {p:71%} (12\u20135 in games)\n\n### Do\n+ Don't give up in Disadvantage: that's the main reason Snakes lose here\n+ She is light: Uptilt {k:kills} early\n\n### Watch out\n- Avoid her Lloyd rocket (SideB)\n- Her Pocket (NB) can steal your grenades and Nikita"
+    },
+    "meta-knight": {
+     "name": "Meta Knight",
+     "body": "> {tg:Good} Snake wins **58%** (105\u201376 in 181 sets)\n> Best stage: Small Battlefield at {p:57%} (12\u20139 in games)\n\n### Do\n+ Grenade (frame 1) breaks his rapid combos\n+ Very light: Uptilt {k:kills} early\n+ C4 limits his landing spots\n+ Dash attack plows through his small sword hitboxes\n+ Punish his Mach Tornado landing ({p:29} frames of landing lag)\n\n### Watch out\n- He's fast in the air: he chases your recovery and juggles well"
+    },
+    "richter": {
+     "name": "Richter",
+     "body": "> {tg:Good} Snake wins **58%** (53\u201339 in 92 sets)\n> Best stage: Small Battlefield at {p:60%} (6\u20134 in games)\n\n### Do\n+ Throw him offstage to set up the {k:kill}\n+ Retreating Bair walls him out\n+ Don't let him pressure you for free: answer with grenades\n\n### Watch out\n- Don't use UpB to escape Disadvantage: he punishes it hard\n- His Holy Water (DB) hits you while you crawl under his attacks\n- His trades are as strong as yours: avoid trading"
+    },
+    "samus": {
+     "name": "Samus",
+     "body": "> {tg:Good} Snake wins **58%** (284\u2013206 in 490 sets)\n> Best stage: Smashville at {p:75%} (9\u20133 in games)\n\n### Do\n+ A grenade can stop her Charge Shot\n+ Hide C4s and detonate when she isn't watching\n+ C4 on platforms punishes her approach\n+ Time your grenades and explosives to keep stage control"
+    },
+    "sephiroth": {
+     "name": "Sephiroth",
+     "body": "> {tg:Good} Snake wins **58%** (172\u2013125 in 297 sets)\n> Best stage: Small Battlefield at {p:72%} (21\u20138 in games)\n\n### Do\n+ Keep him out with grenades and Nikita\n+ Keep putting grenades at the ledge\n+ Walk in slowly instead of dashing\n\n### Watch out\n- Don't let your shield break in trades\n- Be careful in his Uptilt range"
+    },
+    "mii-gunner": {
+     "name": "Mii Gunner",
+     "body": "> {tg:Good} Snake wins **57%** (78\u201360 in 138 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:53%} (9\u20138 in games)\n\n### Do\n+ Grenade breaks her combos\n+ Dair out of shield punishes her moves on your shield\n+ Dash attack plows through her projectiles\n\n### Watch out\n- Echo Reflector and Absorbing Vortex stop your explosives: check her moveset\n- She beats you in a pure projectile fight"
+    },
+    "mii-swordfighter": {
+     "name": "Mii Swordfighter",
+     "body": "> {tg:Good} Snake wins **57%** (97\u201373 in 170 sets)\n\n### Do\n+ Ledge trap: Uptilt covers roll, Upsmash covers jump, Nikita if they stay on the ledge\n+ Pull a grenade as soon as they throw a tornado\n+ Wait for their jump or roll at the ledge, then Uptilt\n+ Stand behind your C4 so they can't recover safely"
+    },
+    "olimar": {
+     "name": "Olimar",
+     "body": "> {tg:Good} Snake wins **57%** (70\u201353 in 123 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:55%} (11\u20139 in games)\n\n### Do\n+ Dash attack knocks off Pikmin, crosses up, and {k:kills}\n+ Shield when a Pikmin is about to hit you: few of your moves knock them off\n\n### Watch out\n- Avoid his grab: one grab into a tilt can {k:kill} you\n- Careful offstage: he is small and hard to hit there"
+    },
+    "yoshi": {
+     "name": "Yoshi",
+     "body": "> {tg:Good} Snake wins **57%** (357\u2013271 in 628 sets)\n> Best stage: Battlefield at {p:70%} (16\u20137 in games)\n\n### Do\n+ Hold grenades before throwing and change your rhythm: his eggs win a fast camping fight\n+ Stay on the ground: Upsmash out of shield and as anti-air, Uptilt to trade\n+ Don't Ledge trap him (eggs hit you): watch his getup and punish that\n\n### Watch out\n- Don't pull a grenade in hitstun: his double jump has armor and goes through it\n- Shielding with a grenade? Watch for Egg Lay (NB): it grabs through that\n- Only Dair when he's already in hitstun"
+    },
+    "corrin": {
+     "name": "Corrin",
+     "body": "> {tg:Good} Snake wins **56%** (117\u201392 in 209 sets)\n\n### Do\n+ Wait for Corrin to approach: Corrin moves slower than most sword characters\n+ Grenade punishes careless attacks -> Upair\n+ Time C4 for their ledge getup or landing lag\n+ On Battlefield, set up under the middle platform and zone from the platforms"
+    },
+    "dark-samus": {
+     "name": "Dark Samus",
+     "body": "> {tg:Good} Snake wins **56%** (83\u201367 in 150 sets)\n> Best stage: Small Battlefield at {p:55%} (6\u20135 in games)\n\n### Do\n+ Mix up your timing: she floats more than most of the cast\n+ C4 on the platform catches her off guard\n\n### Watch out\n- Her Fair is explosive and starts combos\n- Fair also clears your grenades: don't leave them out for free"
+    },
+    "donkey-kong": {
+     "name": "Donkey Kong",
+     "body": "> {tg:Good} Snake wins **56%** (214\u2013168 in 382 sets)\n> Best stage: Smashville at {p:58%} (7\u20135 in games)\n\n### Do\n+ Uptilt (frame 6) {k:kills} his big body\n+ Grenade breaks his combos\n+ Dash attack catches him with intangible arms\n+ His vertical recovery is poor: Nikita his UpB\n+ Dair out of shield punishes his moves on your shield\n+ C4 on platforms makes his movement predictable\n\n### Watch out\n- His cargo throw combos are long: avoid his grab"
+    },
+    "inkling": {
+     "name": "Inkling",
+     "body": "> {tg:Good} Snake wins **56%** (194\u2013149 in 343 sets)\n> Best stage: Small Battlefield at {p:77%} (27\u20138 in games)\n\n### Do\n+ Close out stocks fast once you get the lead\n+ Get your grenade timing right: Inkling is fast and dodges early throws\n+ Inkling is light: Uptilt {k:kills} early\n\n### Watch out\n- Ink makes you take more damage: get out of her pressure with grenades"
+    },
+    "lucas": {
+     "name": "Lucas",
+     "body": "> {tg:Good} Snake wins **56%** (176\u2013141 in 317 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:70%} (26\u201311 in games)\n\n### Do\n+ Crouch under his moves that hit in front of him, like Fair\n+ Charge Fsmash when he double jumps toward you\n+ Dash attack takes stage control and catches landings\n\n### Watch out\n- His PSI Magnet (DB) absorbs your grenades, Nikita and C4: don't rely on C4 setups"
+    },
+    "luigi": {
+     "name": "Luigi",
+     "body": "> {tg:Good} Snake wins **56%** (369\u2013294 in 663 sets)\n> Best stage: Hollow Bastion at {p:73%} (8\u20133 in games)\n\n### Do\n+ Grenade breaks his high-damage strings\n+ Uptilt catches his floaty landings and {k:kills}\n+ Nikita edgeguards his straight-line recovery\n+ Dair out of shield when he approaches carelessly\n+ Keep distance with grenades: his grab is slow (frame 14) but deadly\n\n### Watch out\n- His grab starts long combos: don't let him in"
+    },
+    "pokemon-trainer": {
+     "name": "Pok\u00e9mon Trainer",
+     "body": "> {tg:Good} Snake wins **56%** (221\u2013175 in 396 sets)\n> Best stage: Small Battlefield at {p:70%} (23\u201310 in games)\n\n### Do\n+ Dair out of shield only when they're in front of you or at your feet, not behind\n+ Move left and right a lot: mix up your positions\n+ Not sure what's happening? Uptilt\n\n### Watch out\n- Watch for their Uptilts (Squirtle and Ivysaur juggle well)"
+    },
+    "sonic": {
+     "name": "Sonic",
+     "body": "> {tg:Good} Snake wins **56%** (294\u2013235 in 529 sets)\n> Best stage: Final Destination at {p:64%} (7\u20134 in games)\n\n### Do\n+ Grenades control the pace and annoy him\n+ Learn his recovery routes and cover them\n+ Big stages like Pok\u00e9mon Stadium 2 give you room to set up\n\n### Watch out\n- He's the fastest character: don't chase him, make him come to you"
+    },
+    "wolf": {
+     "name": "Wolf",
+     "body": "> {tg:Good} Snake wins **56%** (277\u2013215 in 492 sets)\n> Best stage: Small Battlefield at {p:74%} (23\u20138 in games)\n\n### Do\n+ Move with small hops instead of dashing: dashing stops you from shielding his blaster\n+ Pick small stages (Small Battlefield) so he has less room to escape\n+ Bait a roll with a grenade, then grab\n\n### Watch out\n- His blaster can hit your grenade early\n- Don't tech too early when he jumps in: land and shield, then grab"
+    },
+    "dark-pit": {
+     "name": "Dark Pit",
+     "body": "> {tg:Good} Snake wins **55%** (103\u201383 in 186 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:69%} (9\u20134 in games)\n\n### Do\n+ Grenade breaks his combos\n+ His SideB (Electroshock Arm) is {r:-36} on shield: punish it\n+ Uptilt is your surest {k:kill} move\n+ His UpB has no hitbox: hit him while he flies back\n+ Dash attack goes through his arrows"
+    },
+    "greninja": {
+     "name": "Greninja",
+     "body": "> {tg:Good} Snake wins **55%** (229\u2013187 in 416 sets)\n> Best stage: Small Battlefield at {p:53%} (21\u201319 in games)\n\n### Do\n+ Throw the grenade down so it bounces up past his shuriken and stays active\n+ Your full hop is low: use another way (double jump, UpB) to put C4 on top platforms\n\n### Watch out\n- His Substitute (DB) counter punishes careless big moves"
+    },
+    "lucario": {
+     "name": "Lucario",
+     "body": "> {tg:Good} Snake wins **55%** (77\u201366 in 143 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:67%} (8\u20134 in games)\n\n### Do\n+ Uptilt anti-airs him when he is too close: it covers in front and above\n+ Grenade trades are fine early, before his Aura gets strong\n\n### Watch out\n- Lucario gets stronger the more damage he has: close the stock before he hits high %"
+    },
+    "mario": {
+     "name": "Mario",
+     "body": "> {tg:Good} Snake wins **55%** (299\u2013244 in 543 sets)\n> Best stage: Smashville at {p:58%} (7\u20135 in games)\n\n### Do\n+ Grenade breaks his Upair strings\n+ Dash attack punishes his approaches\n+ Uptilt is your main {k:kill} move\n+ C4 on platforms or stage traps his approach\n+ Dair out of shield (frame 6) resets neutral\n\n### Watch out\n- Offstage, his Fair and Cape (SideB) beat Nikita easily\n- Cape also turns your grenades around"
+    },
+    "mega-man": {
+     "name": "Mega Man",
+     "body": "> {tg:Good} Snake wins **55%** (149\u2013127 in 276 sets)\n> Best stage: Battlefield at {p:80%} (8\u20132 in games)\n\n### Do\n+ He falls fast: juggle him with Upair\n+ Dash attack punishes his landing or projectile startup\n+ Dair out of shield punishes him\n+ Dthrow tech chase works well on him\n\n### Watch out\n- He intercepts your UpB recovery easily\n- He beats you in a pure projectile fight: crawl under pellets and get in"
+    },
+    "ness": {
+     "name": "Ness",
+     "body": "> {tg:Good} Snake wins **55%** (299\u2013243 in 542 sets)\n> Best stage: Battlefield at {p:54%} (7\u20136 in games)\n\n### Do\n+ Use physical hits up close: Ftilt and Uptilt can't be absorbed\n+ Dash attack breaks through PK Fire and his aerials\n+ SideB (Nikita) edgeguards his PK Thunder recovery\n+ Grenade escapes his multi-hit Fair\n+ Dthrow tech chase at low %, Uptilt {k:kills} him early at high %\n\n### Watch out\n- PSI Magnet (DB) absorbs your grenades, Nikita and C4 and heals him\n- His Fsmash (bat) reflects your projectiles"
+    },
+    "robin": {
+     "name": "Robin",
+     "body": "> {tg:Good} Snake wins **55%** (125\u2013101 in 226 sets)\n> Best stage: Hollow Bastion at {p:69%} (9\u20134 in games)\n\n### Do\n+ Play keep-away: avoid fighting up close\n+ Crouch (pancake) a lot to dodge her approaches and spells\n+ Hit Robin out of her jump, then cover the ledge and the roll\n\n### Watch out\n- Avoid stages with platforms she can camp on out of reach\n- Her Arcfire and Thoron can set off your grenades from far"
+    },
+    "rosalina": {
+     "name": "Rosalina & Luma",
+     "body": "> {tg:Good} Snake wins **55%** (62\u201350 in 112 sets)\n\n### Do\n+ Grenade traps punish her mistakes\n+ C4 around the stage can {k:kill} early\n+ Keep good spacing while holding a grenade so she can't walk in\n+ Under pressure, UpB up to the top of the stage to escape\n\n### Watch out\n- Avoid stages with a middle platform (Small Battlefield, Hollow Bastion)\n- Her Gravitational Pull (DB) absorbs grenades and Nikita"
+    },
+    "simon": {
+     "name": "Simon",
+     "body": "> {tg:Good} Snake wins **55%** (26\u201321 in 47 sets)\n\n### Do\n+ Grenade traps punish his mistakes\n+ C4 around the stage can {k:kill} early\n+ Under pressure, UpB up to the top of the stage\n\n### Watch out\n- Don't run up and grab: he rolls away and punishes\n- Drift away from his Upair\n- His long whip and axe outrange your normals"
+    },
+    "falco": {
+     "name": "Falco",
+     "body": "> {ty:Even} Snake wins **54%** (274\u2013234 in 508 sets)\n> Best stage: Smashville at {p:82%} (9\u20132 in games)\n\n### Do\n+ Grenade breaks his multi-hit aerials (Nair, Fair)\n+ Dash attack punishes his landings\n+ He's light: Uptilt {k:kills} early\n+ His recovery is straight and slow to start: edgeguard it\n+ Dair out of shield punishes badly spaced aerials\n\n### Watch out\n- His Reflector sends grenades back: switch to Ftilt and Dtilt up close"
+    },
+    "palutena": {
+     "name": "Palutena",
+     "body": "> {ty:Even} Snake wins **54%** (288\u2013245 in 533 sets)\n> Best stage: Small Battlefield at {p:67%} (33\u201316 in games)\n\n### Do\n+ Hold center stage and play neutral\n+ Crouch: it ducks under most of her attacks\n+ Dair out of shield\n+ Let her take damage, then catch her with a surprise grenade\n\n### Watch out\n- Her Counter (DB) reflects your projectiles"
+    },
+    "ridley": {
+     "name": "Ridley",
+     "body": "> {ty:Even} Snake wins **54%** (101\u201385 in 186 sets)\n\n### Do\n+ Stay disciplined: let grenades and C4 make him approach\n+ Mix up your recovery so he can't read it\n+ Big target: Uptilt and Dash attack hit him easily\n\n### Watch out\n- He's strong above you: careful when he's in the air over your head\n- His Fair and Bair outrange your aerials"
+    },
+    "ryu": {
+     "name": "Ryu",
+     "body": "> {ty:Even} Snake wins **54%** (176\u2013148 in 324 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:70%} (14\u20136 in games)\n\n### Do\n+ Back off and C4 the platform: he has to jump over it or stay cornered\n+ One grenade on the floor to stop his approach, a second in hand\n+ Shield at mid range, not point blank, so his Dash attack can't cross you up -> Bair\n+ C4 or grenade on side platforms so he can't land there safely\n\n### Watch out\n- Don't recover from below: he spikes you or hits you onstage"
+    },
+    "sheik": {
+     "name": "Sheik",
+     "body": "> {ty:Even} Snake wins **54%** (63\u201352 in 115 sets)\n\n### Do\n+ Grenade breaks her combos\n+ She's very light: Uptilt {k:kills} early\n+ Dair out of shield when she pressures your shield\n+ Dash attack in neutral\n+ grab -> Dthrow tech chase\n\n### Watch out\n- She edgeguards your recovery very well (Vanish, Bouncing Fish): recover high"
+    },
+    "wario": {
+     "name": "Wario",
+     "body": "> {ty:Even} Snake wins **54%** (157\u2013132 in 289 sets)\n> Best stage: Smashville at {p:64%} (7\u20134 in games)\n\n### Do\n+ Grenade breaks his aerial strings\n+ Dair out of shield when he pressures your shield\n+ Uptilt catches his landings and {k:kills}\n+ Dthrow tech chase -> Dtilt or Uptilt\n+ Dash attack beats his short tilts and Nair\n\n### Watch out\n- Offstage he chases you fast, and his Chomp (NB) eats your Nikita and grenades"
+    },
+    "wii-fit-trainer": {
+     "name": "Wii Fit Trainer",
+     "body": "> {ty:Even} Snake wins **54%** (201\u2013171 in 372 sets)\n> Best stage: Battlefield at {p:55%} (6\u20135 in games)\n\n### Do\n+ Use Ledge traps instead of Nikita: she recovers past Nikita easily\n+ Lob grenades upward to catch her when she jumps over your projectiles\n+ Crouch-crawl under Sun Salutation (any charge)\n+ On Battlefield, stay behind platforms, set C4 and toss grenades\n\n### Watch out\n- Don't approach while her Deep Breathing buff is active"
+    },
+    "young-link": {
+     "name": "Young Link",
+     "body": "> {ty:Even} Snake wins **54%** (150\u2013128 in 278 sets)\n> Best stage: Small Battlefield at {p:62%} (8\u20135 in games)\n\n### Do\n+ Grenade breaks his fast sword combos\n+ He's light: Uptilt {k:kills} early\n+ Dash attack bursts through his projectiles\n+ Dair out of shield escapes his pressure\n+ His recovery is predictable: Nikita or Upsmash to stop it\n+ You're heavier: use your rage\n\n### Watch out\n- His bombs and arrows can set off your grenades early"
+    },
+    "ike": {
+     "name": "Ike",
+     "body": "> {ty:Even} Snake wins **53%** (129\u2013116 in 245 sets)\n> Best stage: Small Battlefield at {p:71%} (15\u20136 in games)\n\n### Do\n+ Make Ike approach: you lose if you approach him\n+ Use C4 as a threat that pushes him to come in\n+ Lob grenades from far instead of walking up holding one\n+ Stick C4 on Ike -> Upthrow or Upair punish\n\n### Watch out\n- Don't get pushed below the ledge: his falling Bair {k:kills} you there"
+    },
+    "steve": {
+     "name": "Steve",
+     "body": "> {ty:Even} Snake wins **53%** (420\u2013379 in 799 sets)\n> Best stage: Smashville at {p:71%} (12\u20135 in games)\n\n### Do\n+ Lob grenades over his blocks and mines\n+ Uptilt hits hard when you're close\n+ Crawl under his blocks to use them as cover and avoid his Uptilt\n+ Bait out his minecarts, then punish\n+ Keep pressure on while he mines so he can't get resources"
+    },
+    "mii-brawler": {
+     "name": "Mii Brawler",
+     "body": "> {ty:Even} Snake wins **52%** (210\u2013194 in 404 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:67%} (22\u201311 in games)\n\n### Do\n+ Dash attack and grenade setups make your {k:kill} chances\n+ Big stages like Pok\u00e9mon Stadium 2: more room for projectiles\n\n### Watch out\n- Don't panic Air dodge vs Helicopter Kick combos: that's how you die\n- Small Battlefield squeezes your space"
+    },
+    "mr-game-and-watch": {
+     "name": "Mr. Game & Watch",
+     "body": "> {ty:Even} Snake wins **52%** (318\u2013293 in 611 sets)\n> Best stage: Hollow Bastion at {p:64%} (9\u20135 in games)\n\n### Do\n+ Stay on the ground and Dash attack to cross up and avoid juggles\n+ Place C4 where your throw sends him, so he lands on it\n+ Wait for openings while he tries to wall you out\n\n### Watch out\n- Oil Panic (DB) absorbs your grenades, Nikita and C4: be careful how many you throw\n- Don't fight his shield head-on"
+    },
+    "peach": {
+     "name": "Peach",
+     "body": "> {ty:Even} Snake wins **52%** (140\u2013131 in 271 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:59%} (10\u20137 in games)\n\n### Do\n+ Grenade breaks her high-damage strings\n+ You're heavy: survive her aerials and use rage\n+ Dair out of shield when she pressures your shield up close\n+ C4 on platforms keeps her from landing there\n+ Play \"textbook\" Snake: wall of projectiles, then fish for Uptilt\n+ Dash attack beats her small hitboxes\n\n### Watch out\n- Her float lets her intercept your predictable UpB"
+    },
+    "banjo": {
+     "name": "Banjo & Kazooie",
+     "body": "> {ty:Even} Snake wins **51%** (148\u2013145 in 293 sets)\n> Best stage: Battlefield at {p:54%} (7\u20136 in games)\n\n### Do\n+ Grenade traps punish his mistakes\n+ C4 around the stage can {k:kill} early\n+ With a lead, sit back and spam grenades\n+ Grenades stop his Ledge trap\n+ Under pressure, UpB up to the top of the stage\n\n### Watch out\n- His Wonderwing (SideB) goes through your projectiles"
+    },
+    "daisy": {
+     "name": "Daisy",
+     "body": "> {ty:Even} Snake wins **51%** (30\u201329 in 59 sets)\n\n### Do\n+ Grenade often: breaks her float pressure\n+ Uptilt is your surest {k:kill} on her\n+ Her SideB (Daisy Bomber) is {r:-13} on shield: Dair or Bair out of shield\n+ Dash attack after her bad landings\n+ C4 pushes her out of her float spacing\n\n### Watch out\n- Your UpB armor only takes {p:8.4%}: she breaks it"
+    },
+    "ken": {
+     "name": "Ken",
+     "body": "> {ty:Even} Snake wins **51%** (135\u2013131 in 266 sets)\n> Best stage: Small Battlefield at {p:61%} (17\u201311 in games)\n\n### Do\n+ Uptilt spacing keeps him from grabbing you out of shield\n+ Put grenades between you and him to block his spin kick\n+ Even stocks? Play offensive so it doesn't stall\n\n### Watch out\n- Don't jump into his shield: his Shoryuken out of shield {k:kills}"
+    },
+    "kazuya": {
+     "name": "Kazuya",
+     "body": "> {ty:Even} Snake wins **50%** (428\u2013433 in 861 sets)\n> Best stage: Battlefield at {p:73%} (8\u20133 in games)\n\n### Do\n+ Play the grenade game to keep him away\n+ Keep your distance: he's deadly up close\n+ Mix up Nikita and jumping SideB so his laser (NB) can't interrupt you\n\n### Watch out\n- One of his grab or Electric Wind God Fist hits can take a stock: never stay next to him"
+    },
+    "min-min": {
+     "name": "Min Min",
+     "body": "> {ty:Even} Snake wins **50%** (288\u2013291 in 579 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:53%} (33\u201329 in games)\n\n### Do\n+ Play carefully and stick to Snake basics: grenades, C4, punish\n+ Crawl under her arms and get in close: she's weak up close\n\n### Watch out\n- Her ARMS outrange you and hit your grenades: don't sit at mid range"
+    },
+    "toon-link": {
+     "name": "Toon Link",
+     "body": "> {ty:Even} Snake wins **50%** (149\u2013147 in 296 sets)\n\n### Do\n+ C4 on the center platform to control space in front of you\n+ Play the camping game so he has to come in eventually\n+ Take space step by step instead of running in to punish\n\n### Watch out\n- Your jumps and ground movement are a commitment: move in and out carefully\n- His bombs, arrows and Boomerang set off your grenades early"
+    },
+    "rob": {
+     "name": "R.O.B.",
+     "body": "> {ty:Even} Snake wins **49%** (423\u2013432 in 855 sets)\n\n### Do\n+ Pick up his Gyro: it shuts down a lot of his game\n+ Hold grenades to force trades, or punish his moves into combos\n+ Throw the Gyro up to stop him recovering high\n+ C4 on the middle platform controls a lot of space\n\n### Watch out\n- He beats you in a pure projectile fight and his Arm Rotor reflects"
+    }
+   }
+  },
+  {
    "id": "link",
    "name": "Link",
    "pages": [
