@@ -8,7 +8,15 @@ for f in sorted((root / "notes").glob("*.md")):
     name = re.search(r"^# (.+)$", text, re.M).group(1).strip()
     parts = re.split(r"^## (.+)$", text, flags=re.M)[1:]
     pages = [{"title": t.strip(), "body": b.strip("\n")} for t, b in zip(parts[::2], parts[1::2])]
-    chars.append({"id": f.stem, "name": name, "pages": pages})
+    # Optional matchup pages: notes/matchups/<id>.md, each section '## slug: Name'.
+    m = root / "notes" / "matchups" / f"{f.stem}.md"
+    matchups = {}
+    if m.exists():
+        mparts = re.split(r"^## (.+)$", m.read_text(), flags=re.M)[1:]
+        for head, body in zip(mparts[::2], mparts[1::2]):
+            slug, mname = [x.strip() for x in head.split(":", 1)]
+            matchups[slug] = {"name": mname, "body": body.strip("\n")}
+    chars.append({"id": f.stem, "name": name, "pages": pages, "matchups": matchups})
 gloss = [l.split(" = ", 1) for l in (root / "notes" / "glossary.txt").read_text().splitlines() if " = " in l]
 out = json.dumps({"characters": chars, "glossary": gloss}, indent=1)
 (root / "notes.json").write_text(out)
@@ -16,4 +24,4 @@ files = ["index.html", "app.js", "style.css", "notes.json"]
 h = hashlib.sha1("".join((root / p).read_text() for p in files).encode()).hexdigest()[:8]
 sw = (root / "sw.js").read_text()
 (root / "sw.js").write_text(re.sub(r'const VERSION = "[^"]*"', f'const VERSION = "{h}"', sw))
-print(len(chars), "characters,", sum(len(c["pages"]) for c in chars), "pages, cache", h)
+print(len(chars), "characters,", sum(len(c["pages"]) for c in chars), "pages,", sum(len(c["matchups"]) for c in chars), "matchups, cache", h)

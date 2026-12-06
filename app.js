@@ -5,7 +5,9 @@ function esc(s) {
   return s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
 }
 
-function setBar(title, showBack) {
+let backTo = "";
+function setBar(title, showBack, back = "") {
+  backTo = back;
   $("title").textContent = title;
   $("back").hidden = !showBack;
   $("count").textContent = "";
@@ -44,7 +46,7 @@ function inline(s) {
   return s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<a href="${links[i][1]}" target="_blank" rel="noopener">${esc(links[i][0])}</a>`);
 }
 
-// Block markup: ### header, | tables |, + pro / - con / * bullet lists, 1. steps, > card.
+// Block markup: ### header, | tables |, @ portrait grid, + pro / - con / * bullet lists, 1. steps, > card.
 function render(md) {
   const out = [];
   const lines = md.split("\n");
@@ -70,6 +72,17 @@ function render(md) {
       continue;
     }
     if (/^\d+\. /.test(l)) { out.push(`<ol class="card">${take(/^\d+\. /).map((x) => `<li>${inline(x.replace(/^\d+\. /, ""))}</li>`).join("")}</ol>`); continue; }
+    if (l.startsWith("@ ")) {
+      // Portrait grid: "@ Name | {g:61%} | image url | link". Tapping a tile opens the link ("#link/vs/sheik" = in-app matchup page).
+      out.push(`<div class="grid">${take(/^@ /).map((x) => {
+        const [name, pct, img, url] = x.slice(2).split("|").map((c) => c.trim());
+        const ext = url.startsWith("#") ? "" : ` target="_blank" rel="noopener"`;
+        return `<a class="tile" href="${esc(url)}"${ext}>` +
+          `<span class="pic"><img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()"><i>${esc(name.slice(0, 2))}</i></span>` +
+          `<span class="nm">${esc(name)}</span><span class="wr">${inline(pct)}</span></a>`;
+      }).join("")}</div>`);
+      continue;
+    }
     if (l.startsWith("> ")) { out.push(`<div class="card">${take(/^> /).map((x) => `<p>${inline(x.slice(2))}</p>`).join("")}</div>`); continue; }
     out.push(`<p>${inline(l)}</p>`); i++;
   }
@@ -105,10 +118,20 @@ function showCharacter(c, startPage) {
   mark(start);
 }
 
+// One matchup page (from notes/matchups/<character>.md), opened from a portrait tile. Back returns to the tile's page.
+function showMatchup(c, slug) {
+  const m = (c.matchups || {})[slug];
+  if (!m) return showCharacter(c, 0);
+  const from = c.pages.findIndex((p) => p.body.includes(`#${c.id}/vs/`));
+  setBar(`vs ${m.name}`, true, `${c.id}/${from + 1}`);
+  $("view").innerHTML = `<section class="page solo">${render(m.body)}</section>`;
+}
+
 function route() {
-  const [id, page] = location.hash.slice(1).split("/");
+  const [id, page, slug] = location.hash.slice(1).split("/");
   const c = data.characters.find((x) => x.id === id);
-  if (c) showCharacter(c, (parseInt(page) || 1) - 1);
+  if (c && page === "vs") showMatchup(c, slug);
+  else if (c) showCharacter(c, (parseInt(page) || 1) - 1);
   else if (id === "glossary") showGlossary();
   else showHome();
 }
@@ -117,7 +140,7 @@ $("view").addEventListener("click", (e) => {
   const b = e.target.closest("[data-go]");
   if (b) location.hash = b.dataset.go;
 });
-$("back").onclick = () => { location.hash = ""; };
+$("back").onclick = () => { location.hash = backTo; };
 window.addEventListener("hashchange", route);
 
 fetch("notes.json").then((r) => r.json()).then((d) => { data = d; route(); });
