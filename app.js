@@ -44,7 +44,7 @@ function inline(s) {
   return s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<a href="${links[i][1]}" target="_blank" rel="noopener">${esc(links[i][0])}</a>`);
 }
 
-// Block markup: ### header, | tables |, + pro / - con / * bullet lists, 1. steps, > card.
+// Block markup: ### header, | tables |, @ portrait grid, + pro / - con / * bullet lists, 1. steps, > card.
 function render(md) {
   const out = [];
   const lines = md.split("\n");
@@ -70,6 +70,16 @@ function render(md) {
       continue;
     }
     if (/^\d+\. /.test(l)) { out.push(`<ol class="card">${take(/^\d+\. /).map((x) => `<li>${inline(x.replace(/^\d+\. /, ""))}</li>`).join("")}</ol>`); continue; }
+    if (l.startsWith("@ ")) {
+      // Portrait grid: "@ Name | {g:61%} | image url | link url". Tapping a tile opens the link.
+      out.push(`<div class="grid">${take(/^@ /).map((x) => {
+        const [name, pct, img, url] = x.slice(2).split("|").map((c) => c.trim());
+        return `<a class="tile" href="${esc(url)}" target="_blank" rel="noopener">` +
+          `<span class="pic"><img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()"><i>${esc(name.slice(0, 2))}</i></span>` +
+          `<span class="nm">${esc(name)}</span><span class="wr">${inline(pct)}</span></a>`;
+      }).join("")}</div>`);
+      continue;
+    }
     if (l.startsWith("> ")) { out.push(`<div class="card">${take(/^> /).map((x) => `<p>${inline(x.slice(2))}</p>`).join("")}</div>`); continue; }
     out.push(`<p>${inline(l)}</p>`); i++;
   }
