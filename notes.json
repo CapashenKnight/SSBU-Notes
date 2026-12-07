@@ -813,6 +813,422 @@
    }
   },
   {
+   "id": "luigi",
+   "name": "Luigi",
+   "pages": [
+    {
+     "title": "Game plan",
+     "body": "+ Best Dthrow in the game: zero to death at {p:0%}, kill confirms at mid and high %\n+ Very fast frame data: jab frame 2, Nair frame 3, Nair out of shield frame 6\n+ Zair is a safe, spammable plunger that starts combos and covers the ledge\n+ Air Cyclone (DB) is invincible on frames 1\u20137: breaks a lot of combos\n- 2nd slowest air speed in the game: hard to land, easy to juggle\n- Bad, predictable recovery: Green Missile (SideB) and Super Jump Punch (UpB) go one way only\n- Slow grab (frame 14 tether) and short range: zoners and campers give him trouble\n* A bait-and-punish character: fish with fireballs, Zair and grabs, then one hit turns into a stock\n\n### Quick stats\n| | |\n|---|---|\n| Weight | 97 (middleweight) |\n| Run speed | 1.65 |\n| Air speed | 0.77 (2nd slowest) |\n| Jump squat | 3 frames |\n| Short hop | 45 frames in the air (32 with fastfall) |\n| Full hop | 67 frames in the air (47 with fastfall) |\n| Fall speed | 1.32 (2.112 fastfall) |\n\n### Specials\n| | | | |\n|---|---|---|---|\n| NB | Fireball | SideB | Green Missile |\n| UpB | Super Jump Punch | DB | Luigi Cyclone |\n\n### By game phase\n| | |\n|---|---|\n| {ty:Neutral} | fireball and Zair from mid range, Fair -> Zair spacing, Dtilt, Parry and Nair out of shield. Grab is a mix-up, not your main tool |\n| {tg:Advantage} | Dthrow combos, kill confirms into UpB, Zair ledge trap, Cyclone at high % |\n| {tr:Disadvantage} | time air Cyclone on their jump, go to the ledge instead of landing, mix up your recovery |\n\n### Game plan by %\n| % | Go for |\n|---|---|\n| {p:0%} | zero to death, or 60\u201380% off one grab |\n| {p:7\u201318%} | PCF: Dthrow -> Dair -> Nair -> delayed Dair -> fastfall UpB |\n| {p:30\u201360%} | Dthrow, wait, react to their DI. Landing Upair -> dash Uptilt -> UpB |\n| {p:60\u2013110%} | Dthrow UpB, Nair -> UpB, Zair -> Uptilt -> UpB |\n| {p:120%+} | Dthrow Cyclone or Dthrow Bair, Fsmash, Upsmash |\n\n> Expect people to camp you. Don't approach every time: wait for your turn with fireball and Zair."
+    },
+    {
+     "title": "Move cheat sheet",
+     "body": "> **Startup** = frames until the move hits. **On shield** = frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish.\n\n| Move | Use | Startup | On shield |\n|---|---|---|---|\n| jab | {g:fastest move}: get-off-me, sets up tech chases | 2 | -13 |\n| Ftilt | poke, not much else | 5 | {r:-18} |\n| Uptilt | anti-air, combos and {k:kill confirms} into UpB | 5 | -15 |\n| Dtilt | {g:best poke}: free shield pressure, combos into almost anything, 2-frames at the ledge | 5 | {g:-2} |\n| Dash attack | very fast surprise approach | 4 | -17 |\n| Fsmash | great shield damage, {k:kills early}. Only safe when max spaced | 12 | {r:-18} |\n| Upsmash | out of shield, catches landings, {k:kills}. Head intangible | 9 | -20 |\n| Dsmash | punishes rolls and getup at the ledge | 6 / 14 | -20 / -12 |\n| Nair | {g:fastest out of shield}, combo breaker, combos into UpB | 3 | {g:-3} |\n| Fair | main neutral aerial, combos into Nair or Zair | 7 | -9 |\n| Bair | quick punish, {k:kills}, safe if spaced low | 6 | {g:-5} |\n| Upair | juggles, combos, {k:kill confirms} | 5 | {g:-2} |\n| Dair | spike (early hit), zero to death starter | 10 | -8 |\n| Zair | [his best move](#luigi/3): safe plunger, combo starter | 14 (6 on landing) | {g:-2} |\n| NB | Fireball: bait, wall, combo from the ledge | 17 | -17 |\n| SideB | Green Missile: recovery, misfire {k:kills} | 22 | {r:-23 to -10} |\n| UpB | Super Jump Punch: {k:kill} finisher, sweetspot 25% on the ground | 8 | {r:-79} |\n| DB | Cyclone: invincible, combo breaker, high % {k:kill} | 10 | {r:-40} |\n| grab | tether: dash grab 16, pivot grab 17 | 14 | \u2013 |\n\n### Move tips\n* Dtilt grab is {r:not a true combo}. At {p:0%} use Dtilt -> Dsmash for a free 25%\n* Bair at {p:0%}: hit it as low as possible, then Dtilt -> Dash attack for 36%\n* Fsmash beats a lot of shields: great for chip and shield breaks\n* Upsmash backwards: the back hit is very hard to punish\n* Upair is frame 5: use it in neutral like Mario's\n* Crawl ducks under some projectiles\n\n### Out of shield\n| Option | Frames |\n|---|---|\n| Nair | {g:6} |\n| Upair | 8 |\n| UpB | 8 |\n| Bair | 9 |\n| Upsmash | 9 |\n| Drop shield | 11 |\n| grab | {r:18} |\n\n### Landing lag\n| Move | Landing lag |\n|---|---|\n| Upair | {g:7} |\n| Nair | {g:8} |\n| Bair | 10 |\n| Dair | 12 |\n| Fair | 13 |\n\n### Landing with no lag\n| Move | No landing lag from |\n|---|---|\n| Upair | frame 19 |\n| Fair | frame 21 |\n| Dair | frame 24 (or before frame 6) |\n| Bair | frame 33 (or before frame 3) |\n| Nair | frame 36 (or before frame 3) |"
+    },
+    {
+     "title": "Zair",
+     "body": "> Press grab in the air: Luigi shoots the plunger. If you **land before it comes out** (frame 14), it turns into the ground version: it fires 6 frames after you land and you can act much sooner.\n\n### Air vs landing\n| | In the air | Landing |\n|---|---|---|\n| Fires | frame 14 | 6 frames after landing |\n| Can act again | frame 53 | {g:~frame 22} |\n* So: Short hop and Zair right before you land\n* The plunger falls off and drops down: it keeps hitting for a while and hits people hanging on the ledge\n* It can't be reflected (counters still work)\n\n### Why it's his best move\n+ Safe and spammable: you can throw out a lot of them\n+ Good landing option: protects you from dash attacks and many projectiles\n+ Clanks with weak, fast attacks: a clank gives you so much time you can punish\n- Doesn't beat strong moves, and some characters just outrange it\n- {r:No good if they're right under you}: Air dodge instead\n\n### Combos\n| Zair -> | When |\n|---|---|\n| dash Uptilt -> UpB | {g:works on everyone}, best on floaties (Peach, Rosalina, Ness) |\n| dash grab -> Dthrow UpB | fast fallers. {r:Floaties can Air dodge out} |\n| Dash attack | anytime it hits close |\n| Fair / Dair / Bair | offstage: two hitboxes at once |\n\n### Neutral loop\nShort hop fireball -> Zair, over and over. Mix in Fair instead of the fireball, and a surprise Dash attack. That's the neutral of a top Luigi."
+    },
+    {
+     "title": "Neutral",
+     "body": "> Fish for fireballs and grabs, space Fair -> Zair, Dtilt up close. Build habits in their play, then punish them.\n\n### Fireball\n| They | You |\n|---|---|\n| shield it | grab |\n| jump over it | aerial |\n| spot dodge it | any attack |\n* Short hop fireball, then Zair, covers short hops and the ground\n* From the ledge, fireball that hits -> Nair, Zair, tilts, jab, UpB at high %\n* It bounces off walls\n\n### Don't\n- {r:Approach every time}: if they camp, you don't have to go in. Fireball and Zair until it's your turn\n- {r:Rely on grab}: people respect it and jump around it. Use it as a mix-up or to catch landings\n* Close up: Fair or Dair -> Nair, Upair, Bair or Cyclone are mix-ups, but the first hit is often punished before the second\n\n### Parry\n* Parry lets you punish moves that are safe on shield: Dash attack after a parry, UpB on a parried R.O.B. Nair"
+    },
+    {
+     "title": "Grab and Dthrow",
+     "body": "> Tether grab: frame 14, dash 16, pivot 17. Dthrow (about 3% + 3%) sends them up and you can act as soon as you land. Best Dthrow in the game.\n\n| % | Dthrow -> |\n|---|---|\n| {p:0%} | [zero to death](#luigi/6) |\n| {p:7\u201318%} | PCF (below) |\n| {p:~30%} | wait, then react to their DI: about 42% damage |\n| {p:~60\u2013110%} | UpB (by DI, see [Kill confirms](#luigi/8)) |\n| {p:120%+} | Cyclone (DI in or none), Bair (DI out) |\n\n### PCF combo\nNamed by the Luigi Discord. When they're not in tumble yet ({p:~12%} on Corrin, {p:~7%} on Pikachu):\n1. Dthrow\n2. Dair\n3. Nair\n4. delayed Dair\n5. fastfall right away -> UpB\n* No Upair or Bair needed. Harder to SDI than the zero to death\n* Around {p:18%} they can DI out: you have to guess\n\n### Aim\n> At {p:0%}, one grab should be worth **60\u201380%**. Under 60 means your combos need work."
+    },
+    {
+     "title": "Zero to death",
+     "body": "### Inputs\n1. grab -> Dthrow\n2. Short hop rising Dair\n3. fastfall, landing Nair\n4. Short hop rising Dair\n5. fastfall, landing Upair\n6. dash forward -> UpB\n\n### Tricky spots\n* **First Dair:** you need the spike hitbox. Hit them in the middle of Dair, as high on them as you can. Buffer it during Dthrow (hold Jump + attack + down, toward them)\n* **Fastfall into Nair:** flick down and let go right away, then attack. Still holding down = another Dair\n* **Second Dair:** Short hop aerial (Jump + attack together) makes it easier, but you drift less\n* **Last Upair:** land it as low as you can, or they get out before the UpB\n\n### Versions\n| Opponent | Change |\n|---|---|\n| short (Fox, small hurtboxes) | Zair instead of the last Upair. UpB timing is almost frame perfect |\n| Pikachu | Bair instead of Upair |\n| super heavy | one extra Dair -> Nair loop before the last Dair -> Upair |\n| has rage, or SDI is strong | take the safe 60\u201380% instead |\n* Mess up? Change plans and take the damage"
+    },
+    {
+     "title": "Combos by %",
+     "body": "| % | Combo |\n|---|---|\n| {p:0%} | Dtilt -> Dsmash (25%) |\n| {p:0%} | low Bair -> Dtilt -> Dash attack (36%) |\n| {p:0\u201330%} | jump forward Fair -> Nair. At {p:0%}: Short hop and delay the Fair a little |\n| {p:20%+} | Fair -> fastfall Nair -> Dair -> Upair -> UpB (easier the higher their %) |\n| {p:40\u201360%} | delayed Fair -> Zair -> Dash attack or grab |\n| {p:40\u201350%} | Dthrow -> jump, wave land, jab (if they don't tech) -> UpB {k:kills}. If they tech: chase with UpB or grab |\n| {p:60%+} | Fair sets up a tech chase |\n* Rising Upair hits tall characters (R.O.B., Sephiroth) easily: Upair -> Upair or Upair -> Nair\n* Stale moves: the same kill confirm twice in a row may not work"
+    },
+    {
+     "title": "Kill confirms",
+     "body": "> Luigi can kill from almost any hit. Numbers are on mid-weights like Corrin; heavier = later.\n\n| Confirm | % |\n|---|---|\n| Uptilt -> Upair -> Nair -> UpB | {k:~36%} (Sephiroth), after a parry or dash Uptilt |\n| rising Upair (they're falling) -> Nair -> UpB | {k:~37%} (G&W, tall characters) |\n| landing Upair -> dash far -> Uptilt -> UpB | {k:~52\u201358%} |\n| Nair sweetspot -> UpB | {k:60\u2013100%} |\n| Zair -> dash Uptilt -> UpB | {k:mid %} |\n| Uptilt -> UpB | {k:70\u201390%} |\n| Dthrow -> UpB | {k:~60\u2013110%} |\n| Dthrow -> Cyclone / Bair | {k:120%+} |\n| sour Nair -> Bair (ledge trap) | {k:high %} |\n* Landing Upair confirm: dash **far** before the Uptilt or the UpB misses. If they end up behind you: Bair. Sometimes you need to double jump the UpB\n\n### Dthrow UpB by DI\n| They DI | You |\n|---|---|\n| in | jump back -> [B-reverse](#techniques/5) UpB |\n| none | B-reverse UpB (most people try no DI vs Luigi) |\n| out | jump back Bair, or dash forward -> UpB |\n* Kash's way: turn around, jump back, then react. Covers all three\n\n### Double dash ({p:~90\u2013108%})\n1. Dthrow\n2. dash, then dash back right away\n3. react: DI in or none -> jump, Double jump UpB. DI out -> [RAR](#techniques/1) Bair\n* Above that: Dthrow Cyclone\n\n### High %: Dthrow Cyclone\n* Dash forward, then react to their DI\n* DI in or none: jump, Double jump, B-reverse Cyclone. Mash special for all hits\n* DI out: jump back Bair (more reliable than Cyclone, even at {p:135%})\n* On a platform, or low-ceiling stages (Smashville, Pok\u00e9mon Stadium 2, Final Destination), Dthrow Cyclone kills earlier"
+    },
+    {
+     "title": "Cyclone",
+     "body": "| | Ground | Air |\n|---|---|---|\n| Invincible | frames 4\u20138 | {g:frames 1\u20137} |\n| Hits from | frame 10 | frame 10 |\n| On shield | {r:-40} | |\n\n### Combo breaker (air)\nMany \"true\" combos are 1 frame off, so air Cyclone gets you out. It also sucks them in.\n* **Time it:** press it when you see them jump at you (Pikachu double jumps for Fair -> Cyclone right then)\n* {r:Don't press it in a panic} when they fastfall away: easy to punish\n- Loses or trades with multi-hit moves: you are hittable on frames 8\u20139\n- Mashing adds little height. Under- or over-mashing near the ledge can get you killed\n\n### On the ground\n* A desperate kill mix-up, not a combo breaker\n* At high % in ledge trap: drift-back aerial, then Cyclone on reaction. Beats getup, getup attack and roll, {r:not ledge jump}"
+    },
+    {
+     "title": "Out of shield",
+     "body": "| Option | Use |\n|---|---|\n| Nair (6) | {g:fastest}, more range. Use it more than UpB |\n| UpB (8) | hard read, {k:kills}. {r:Miss = sourspot, hard punished} |\n| Upsmash (9) | catch landings, {k:kills} |\n| Bair (9) | {k:kills} vs ledge jumps |\n| grab (18) | {r:too slow} for most shield grabs |\n* Against safe, spaced moves: Parry, then Dash attack or UpB"
+    },
+    {
+     "title": "Ledge trap",
+     "body": "> Three rules: **condition** them (make them move), stay **safe**, **react** to what they pick.\n\n### Condition\n* One or two Dtilts: they don't want to get hit again, so they pick an option. Be ready\n* Bair close to the ledge: covers ledge jump and neutral getup, forces a move\n* Zair plunger: falls like Robin's Arcfire. Plant it, they wait it out, then react. Throw more if you like\n* Dair -> Nair near the ledge: beats ledge jump and neutral getup. {r:Loses to getup attack}\n* At high % their ledge invincibility is shorter: one Dtilt, then react\n\n### Stay safe\n* **Reposition**: back off to roll distance with shield up. That space is still yours\n* From there: Upsmash their roll, UpB out of shield, Zair, react to their jump\n* Characters with a strong getup UpB (Mr. Game & Watch): don't stand right at the ledge\n* {r:Don't run up and charge Upsmash}, don't spam the same option\n\n### Mix it up\n| Instead of | Try |\n|---|---|\n| Dtilt Dtilt Dtilt | Dtilt -> back off -> react |\n| Dair Nair every time | Dair, drift back, Zair or Fair |\n| | Dtilt -> Bair, Dtilt -> Dair -> shield -> grab |\n| | Dtilt or drift-back Dair -> Cyclone at high % |\n\n### 2-frame\n* Dtilt when they grab the ledge. The right spot depends on the character: lab it\n* Some UpBs can't be 2-framed with Dtilt (Rosalina, Pac-Man): Zair can"
+    },
+    {
+     "title": "Edgeguard",
+     "body": "> Fast Fair makes up for short range. Go out when they're out of options or far away. {r:Don't go deep}: your recovery is bad.\n\n### When\n* They used their double jump\n* They're far and have to use their slow recovery (Luigi or Pikachu SideB)\n* They have a bad recovery (Roy and Terry are linear, Little Mac)\n* {r:Don't edgeguard Bayonetta or Sonic}: ledge trap instead\n\n### How\n* Zair offstage, then Fair, Dair or Bair: two hitboxes at once\n* Plant plungers near the ledge: they combo into Fair and Dair\n* Learn how each character recovers (Terry: Crack Shoot or Power Dunk, then Rising Tackle; Roy recovers low)\n* Meet them where they will be when the special ends\n* UpBs with no hitbox (Rosalina, Pit, Duck Hunt): go out and hit them\n* Missed? Go back to ledge trap"
+    },
+    {
+     "title": "Recovery",
+     "body": "> His recovery is bad. Make it back without SideB if you can.\n\n### Plan\n* Save your Double jump: recover low and Double jump late as a mix-up\n* Low: drift in, Double jump, UpB\n* {g:Sometimes go high}: burn the Double jump early, fireball, grab the ledge. Few characters can reach you up there\n* Double jump while charging SideB: big boost upward\n\n### Green Missile (SideB)\n* Smash the stick sideways and press special: goes further than holding sideways first\n* {r:Don't SideB next to the stage}: drift in and UpB instead. SideB close is slow and predictable\n* SideB far away is fine, and a mix-up\n* Too far into the wall = you get stuck. 50/50 to tech\n* Misfire: about 1 in 10. Goes much further (and {k:kills} in neutral), but can send you under the stage\n\n### Fireballs offstage\n* One fireball while recovering is fine\n* {r:Fireball after fireball} = they catch on and come out to kill you\n\n### Landing\n* Bad air speed = few ways to land: Cyclone, fastfall Air dodge, B-reverse fireball, Zair\n* If those stop working: go to the ledge, don't keep trying to land\n* From the ledge: normal options, Double jump aerial, Double jump Cyclone, Double jump fireball, Zair drift in\n- {r:Get hit before landing = you're probably dead}"
+    },
+    {
+     "title": "Common mistakes",
+     "body": "From \"Top 10 Mistakes that Luigi Players Make\".\n\n### Disadvantage\n1. {r:SideB when you don't need it}: close to the stage, drift in and UpB\n2. Never recovering high: go high when the low path is dangerous (Mr. Game & Watch, Pikachu)\n3. {r:Panic Cyclone}: time it when they jump at you\n4. Too many fireballs offstage: one or none\n\n### Neutral\n5. Relying on grab: it should be a mix-up or a landing catch\n6. Approaching every time: camp them back with fireball and Zair\n7. Not using fireball and Zair enough\n\n### Defense\n8. UpB or grab out of shield: Nair is faster (frame 6) and has more range\n9. Not parrying: Parry opens up safe moves\n\n### Ledge trap\n10. Same ledge trap every time: see [Ledge trap](#luigi/11)"
+    },
+    {
+     "title": "Terms",
+     "body": "| Term | Meaning |\n|---|---|\n| Zair | plunger. Grab in the air |\n| Misfire | 1 in 10 Green Missile that goes much further and hits harder |\n| Cyclone | DB, Luigi Cyclone |\n| Zero to death | combo from {p:0%} to a kill off one grab |\n| PCF | Dthrow -> Dair -> Nair -> delayed Dair -> UpB at {p:7\u201318%} |\n| Double dash | Dthrow, dash, dash back, react to DI |\n| Sweetspot UpB | Super Jump Punch on the first frame, touching them: {k:kills}. Sourspot does 1% |\n| B-reverse | turn your special around in the air. See [Techniques](#techniques/5) |\n| RAR | turn around and jump back. See [Techniques](#techniques/1) |\n| Reposition | back off to roll distance during ledge trap |\n| 2-frame | hit them in the 2 frames after they grab the ledge |\n| Tumble | % where they can Air dodge out of hitstun |\n| DI / SDI | hold a direction to change where you fly / tap to slide out of multi-hits |\n| Parry | drop shield right as a hit lands: you can act fast |\n| Short hop aerial | press Jump + attack together: short hop and aerial in one input |"
+    },
+    {
+     "title": "Matchup tierlist",
+     "body": "> Luigi's win rate vs each character (start.gg tournament sets, last 12 months, updated Dec 5, 2026). Overall: **54%**.\n> Tap a portrait for that matchup's tips.\n\n### {tg:Good} 55%+ (44)\n@ Kirby | {g:70%} | img/fighters/kirby.webp | #luigi/vs/kirby\n@ Captain Falcon | {g:63%} | img/fighters/captain-falcon.webp | #luigi/vs/captain-falcon\n@ Dark Pit | {g:68%} | img/fighters/dark-pit.webp | #luigi/vs/dark-pit\n@ Chrom | {g:63%} | img/fighters/chrom.webp | #luigi/vs/chrom\n@ Sheik | {g:63%} | img/fighters/sheik.webp | #luigi/vs/sheik\n@ Joker | {g:62%} | img/fighters/joker.webp | #luigi/vs/joker\n@ Lucario | {g:62%} | img/fighters/lucario.webp | #luigi/vs/lucario\n@ Marth | {g:62%} | img/fighters/marth.webp | #luigi/vs/marth\n@ Meta Knight | {g:62%} | img/fighters/meta-knight.webp | #luigi/vs/meta-knight\n@ Little Mac | {g:61%} | img/fighters/little-mac.webp | #luigi/vs/little-mac\n@ Pikachu | {g:61%} | img/fighters/pikachu.webp | #luigi/vs/pikachu\n@ Corrin | {g:60%} | img/fighters/corrin.webp | #luigi/vs/corrin\n@ Incineroar | {g:60%} | img/fighters/incineroar.webp | #luigi/vs/incineroar\n@ Jigglypuff | {g:60%} | img/fighters/jigglypuff.webp | #luigi/vs/jigglypuff\n@ Ken | {g:60%} | img/fighters/ken.webp | #luigi/vs/ken\n@ Mii Brawler | {g:60%} | img/fighters/mii-brawler.webp | #luigi/vs/mii-brawler\n@ Rosalina | {g:60%} | img/fighters/rosalina.webp | #luigi/vs/rosalina\n@ Byleth | {g:59%} | img/fighters/byleth.webp | #luigi/vs/byleth\n@ Inkling | {g:59%} | img/fighters/inkling.webp | #luigi/vs/inkling\n@ Lucina | {g:59%} | img/fighters/lucina.webp | #luigi/vs/lucina\n@ Piranha Plant | {g:59%} | img/fighters/piranha-plant.webp | #luigi/vs/piranha-plant\n@ Roy | {g:59%} | img/fighters/roy.webp | #luigi/vs/roy\n@ Bowser | {g:58%} | img/fighters/bowser.webp | #luigi/vs/bowser\n@ Falco | {g:58%} | img/fighters/falco.webp | #luigi/vs/falco\n@ King Dedede | {g:58%} | img/fighters/king-dedede.webp | #luigi/vs/king-dedede\n@ Fox | {g:58%} | img/fighters/fox.webp | #luigi/vs/fox\n@ Pok\u00e9mon Trainer | {g:58%} | img/fighters/pokemon-trainer.webp | #luigi/vs/pokemon-trainer\n@ Sora | {g:58%} | img/fighters/sora.webp | #luigi/vs/sora\n@ Terry | {g:58%} | img/fighters/terry.webp | #luigi/vs/terry\n@ Donkey Kong | {g:57%} | img/fighters/donkey-kong.webp | #luigi/vs/donkey-kong\n@ Ike | {g:57%} | img/fighters/ike.webp | #luigi/vs/ike\n@ King K. Rool | {g:57%} | img/fighters/king-k-rool.webp | #luigi/vs/king-k-rool\n@ Yoshi | {g:57%} | img/fighters/yoshi.webp | #luigi/vs/yoshi\n@ Ganondorf | {g:56%} | img/fighters/ganondorf.webp | #luigi/vs/ganondorf\n@ Mario | {g:56%} | img/fighters/mario.webp | #luigi/vs/mario\n@ Mega Man | {g:56%} | img/fighters/mega-man.webp | #luigi/vs/mega-man\n@ Ness | {g:56%} | img/fighters/ness.webp | #luigi/vs/ness\n@ Ridley | {g:56%} | img/fighters/ridley.webp | #luigi/vs/ridley\n@ Young Link | {g:56%} | img/fighters/young-link.webp | #luigi/vs/young-link\n@ Cloud | {g:55%} | img/fighters/cloud.webp | #luigi/vs/cloud\n@ Villager | {g:55%} | img/fighters/villager.webp | #luigi/vs/villager\n@ Link | {g:55%} | img/fighters/link.webp | #luigi/vs/link\n@ Olimar | {g:55%} | img/fighters/olimar.webp | #luigi/vs/olimar\n@ Wolf | {g:55%} | img/fighters/wolf.webp | #luigi/vs/wolf\n\n### {ty:Even} 46\u201354% (34)\n@ Banjo & Kazooie | 54% | img/fighters/banjo.webp | #luigi/vs/banjo\n@ Bowser Jr. | 54% | img/fighters/bowser-jr.webp | #luigi/vs/bowser-jr\n@ Diddy Kong | 54% | img/fighters/diddy-kong.webp | #luigi/vs/diddy-kong\n@ Mii Gunner | 54% | img/fighters/mii-gunner.webp | #luigi/vs/mii-gunner\n@ Isabelle | 54% | img/fighters/isabelle.webp | #luigi/vs/isabelle\n@ Mii Swordfighter | 54% | img/fighters/mii-swordfighter.webp | #luigi/vs/mii-swordfighter\n@ Pit | 54% | img/fighters/pit.webp | #luigi/vs/pit\n@ Pyra / Mythra | 54% | img/fighters/pyra-mythra.webp | #luigi/vs/pyra-mythra\n@ Toon Link | 54% | img/fighters/toon-link.webp | #luigi/vs/toon-link\n@ Zelda | 54% | img/fighters/zelda.webp | #luigi/vs/zelda\n@ Mr. Game & Watch | 53% | img/fighters/mr-game-and-watch.webp | #luigi/vs/mr-game-and-watch\n@ Shulk | 53% | img/fighters/shulk.webp | #luigi/vs/shulk\n@ Dr. Mario | 52% | img/fighters/dr-mario.webp | #luigi/vs/dr-mario\n@ Greninja | 52% | img/fighters/greninja.webp | #luigi/vs/greninja\n@ Kazuya | 52% | img/fighters/kazuya.webp | #luigi/vs/kazuya\n@ Peach | 52% | img/fighters/peach.webp | #luigi/vs/peach\n@ Sephiroth | 52% | img/fighters/sephiroth.webp | #luigi/vs/sephiroth\n@ Wario | 52% | img/fighters/wario.webp | #luigi/vs/wario\n@ Dark Samus | 51% | img/fighters/dark-samus.webp | #luigi/vs/dark-samus\n@ Mewtwo | 51% | img/fighters/mewtwo.webp | #luigi/vs/mewtwo\n@ Ryu | 51% | img/fighters/ryu.webp | #luigi/vs/ryu\n@ Samus | 51% | img/fighters/samus.webp | #luigi/vs/samus\n@ Lucas | 50% | img/fighters/lucas.webp | #luigi/vs/lucas\n@ Sonic | 50% | img/fighters/sonic.webp | #luigi/vs/sonic\n@ Pac-Man | 49% | img/fighters/pac-man.webp | #luigi/vs/pac-man\n@ Richter | 49% | img/fighters/richter.webp | #luigi/vs/richter\n@ Zero Suit Samus | 49% | img/fighters/zero-suit-samus.webp | #luigi/vs/zero-suit-samus\n@ Bayonetta | 48% | img/fighters/bayonetta.webp | #luigi/vs/bayonetta\n@ Daisy | 48% | img/fighters/daisy.webp | #luigi/vs/daisy\n@ Hero | 47% | img/fighters/hero.webp | #luigi/vs/hero\n@ Palutena | 47% | img/fighters/palutena.webp | #luigi/vs/palutena\n@ Pichu | 47% | img/fighters/pichu.webp | #luigi/vs/pichu\n@ Min Min | 46% | img/fighters/min-min.webp | #luigi/vs/min-min\n@ Simon | 46% | img/fighters/simon.webp | #luigi/vs/simon\n\n### {tr:Hard} 45% and under (7)\n@ Snake | {r:45%} | img/fighters/snake.webp | #luigi/vs/snake\n@ R.O.B. | {r:45%} | img/fighters/rob.webp | #luigi/vs/rob\n@ Robin | {r:45%} | img/fighters/robin.webp | #luigi/vs/robin\n@ Wii Fit Trainer | {r:45%} | img/fighters/wii-fit-trainer.webp | #luigi/vs/wii-fit-trainer\n@ Duck Hunt | {r:44%} | img/fighters/duck-hunt.webp | #luigi/vs/duck-hunt\n@ Steve | {r:43%} | img/fighters/steve.webp | #luigi/vs/steve\n@ Ice Climbers | {r:42%} | img/fighters/ice-climbers.webp | #luigi/vs/ice-climbers"
+    },
+    {
+     "title": "Sources",
+     "body": "1. [Smash Ultimate: Art of Luigi](https://www.youtube.com/watch?v=E7e7fYu2pdM)\n2. [Top 10 Mistakes that Luigi Players Make](https://www.youtube.com/watch?v=SRpCObeMTIY)\n3. [Luigi's Zero-to-Death Combo: In-Depth Tutorial](https://www.youtube.com/watch?v=lVWhQgZXO0k)\n4. [Most Optimal Luigi Combos](https://www.youtube.com/watch?v=pwbMrw119os)\n5. [Most Optimal Luigi Combos Part 2: Kill Confirms](https://www.youtube.com/watch?v=LoVyf9pAbMY)\n6. [How to Ledgetrap and Edgeguard Like a Pro with Luigi](https://www.youtube.com/watch?v=JjUf42X_QUU)\n7. [Luigi's BEST Move in Smash Ultimate](https://www.youtube.com/watch?v=5-idjBD4GcE)\n8. [Luigi matchup chart and tips (smashmatchup.com)](https://smashmatchup.com/m/luigi)\n9. [Luigi frame data (ultimateframedata.com)](https://ultimateframedata.com/luigi)\n10. Home screen sprite: costume 7 render (dark blue hat, green shirt) from smashbros.com\n\n### Color key\n{tg:safe / good} {tr:unsafe / risky} {tk:kill} {tp:percent}"
+    }
+   ],
+   "matchups": {
+    "kirby": {
+     "name": "Kirby",
+     "body": "> {tg:Good} Luigi wins **70%** (315\u2013137 in 452 sets)\n> Best stage: Battlefield at {p:81%} (13\u20133 in 16 games) (small sample)\n\n### Do\n+ He is light and small: Dthrow combos and UpB kill him early\n+ Edgeguard with Fair and Dair: his recovery is slow and floaty\n+ Dtilt and Nair beat his short range up close\n\n### Watch out\n- Stone (DB) beats your aerials from above: shield it, then punish\n- Don't chase him offstage too deep: his Bair edgeguards you back"
+    },
+    "captain-falcon": {
+     "name": "Captain Falcon",
+     "body": "> {tg:Good} Luigi wins **63%** (382\u2013221 in 603 sets)\n> Best stage: Smashville at {p:78%} (14\u20134 in 18 games) (small sample)\n\n### Do\n+ He falls fast and is big: zero to death works well\n+ Nair out of shield (frame 6) punishes his bad Nair and Dash attack spacing\n+ Dtilt and jab (frame 2) win close fights\n\n### Watch out\n- His Fair is strong up close: don't jump into it\n- He runs in with Dsmash and grab: use platforms, don't stand still"
+    },
+    "dark-pit": {
+     "name": "Dark Pit",
+     "body": "> {tg:Good} Luigi wins **68%** (79\u201338 in 117 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:75%} (6\u20132 in 8 games) (small sample)\n\n### Do\n+ Grab him on landing, Dthrow -> combo\n+ His UpB has no hitbox: hit him with Zair plunger or Bair when he recovers\n+ Fireball forces him to jump, then catch the landing\n\n### Watch out\n- Electroshock Arm (SideB) kills early: don't roll in front of him\n- Arrows chip you: walk forward with shield, don't jump into them"
+    },
+    "chrom": {
+     "name": "Chrom",
+     "body": "> {tg:Good} Luigi wins **63%** (78\u201346 in 124 sets)\n> Best stage: Small Battlefield at {p:53%} (9\u20138 in 17 games) (small sample)\n\n### Do\n+ His recovery (Soaring Slash, UpB) is linear: chase him offstage with Fair, Dair or Bair\n+ Let him whiff his sword, then dash in with grab or Dash attack\n+ Cyclone (DB) pushes him away when he crowds you\n\n### Watch out\n- Sword outranges your aerials: don't Fair into his Fair\n- Don't overextend combos at high %: his Upsmash and Fsmash kill early"
+    },
+    "sheik": {
+     "name": "Sheik",
+     "body": "> {tg:Good} Luigi wins **63%** (82\u201348 in 130 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:77%} (10\u20133 in 13 games) (small sample)\n\n### Do\n+ She is light: Dthrow UpB kills her early\n+ Shield her Needles and jab strings, then Nair out of shield\n+ Edgeguard Vanish (UpB): it is slow and easy to read\n\n### Watch out\n- Her frame data is as fast as yours: don't mash on her shield\n- Bouncing Fish (SideB) punishes your landings: land on platforms or far away"
+    },
+    "joker": {
+     "name": "Joker",
+     "body": "> {tg:Good} Luigi wins **62%** (506\u2013316 in 822 sets)\n> Best stage: Kalos Pok\u00e9mon League at {p:67%} (6\u20133 in 9 games) (small sample)\n\n### Do\n+ Without Ars\u00e8ne he is much weaker: grab and combo him hard\n+ Punish his Grappling Hook (UpB) recovery with Zair plunger or Dair\n+ Use grab to run under his pressure\n\n### Watch out\n- With Ars\u00e8ne his Fsmash and Bair kill very early: play safer\n- Don't shield his Eiha / Eigaon all day: it chips and he grabs"
+    },
+    "lucario": {
+     "name": "Lucario",
+     "body": "> {tg:Good} Luigi wins **62%** (90\u201355 in 145 sets)\n> Best stage: Hollow Bastion at {p:67%} (6\u20133 in 9 games) (small sample)\n\n### Do\n+ Kill him early before his aura grows\n+ Edgeguard Extreme Speed (UpB): long startup, easy to hit\n+ Bair punishes his jump-off-ledge aerials\n\n### Watch out\n- Aura Sphere punishes a whiffed Cyclone (DB): don't throw it out randomly\n- At high % his attacks get huge range: respect his Fsmash and Bair"
+    },
+    "marth": {
+     "name": "Marth",
+     "body": "> {tg:Good} Luigi wins **62%** (75\u201346 in 121 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:67%} (10\u20135 in 15 games) (small sample)\n\n### Do\n+ Jab (frame 2) and Nair (frame 3) break his close pressure\n+ Dthrow combos and UpB work well: he isn't heavy\n+ Nair out of shield when he hits your shield badly\n\n### Watch out\n- Tipper Fsmash and Fair kill early: don't stand at sword tip range\n- Your SideB and UpB recovery is linear: mix it up, his Dair spikes"
+    },
+    "meta-knight": {
+     "name": "Meta Knight",
+     "body": "> {tg:Good} Luigi wins **62%** (116\u201371 in 187 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:57%} (17\u201313 in 30 games)\n\n### Do\n+ He is light: Dthrow UpB kills early\n+ Read his recovery from above and hit with Dair or Bair\n+ Grab him when he lands next to you\n\n### Watch out\n- His aerials are fast multi-hits: shield, then Nair out of shield\n- Careful at his ledge: his Fair and Upair chain you"
+    },
+    "little-mac": {
+     "name": "Little Mac",
+     "body": "> {tg:Good} Luigi wins **61%** (352\u2013226 in 578 sets)\n> Best stage: Town and City at {p:83%} (10\u20132 in 12 games) (small sample)\n\n### Do\n+ Get him offstage: his recovery is terrible, a single Fair or Bair takes the stock\n+ Fight from the air and with Zair: he can't fight back up there\n+ Throw fireballs and wait: let him come to you\n\n### Watch out\n- His ground moves are very fast: don't dash into him\n- KO Punch beats everything: jump or shield it, never trade"
+    },
+    "pikachu": {
+     "name": "Pikachu",
+     "body": "> {tg:Good} Luigi wins **61%** (210\u2013134 in 344 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:61%} (11\u20137 in 18 games) (small sample)\n\n### Do\n+ Fair and grab are your main ways in\n+ At 0% use Bair (not Upair) to end zero to death on him\n+ Jump down from the ledge early instead of getting trapped\n\n### Watch out\n- Don't use UpB to escape his juggles: he punishes it\n- He is tiny: some of your combos drop, stay patient\n- Thunder Jolt chip: walk with shield, don't jump into it"
+    },
+    "corrin": {
+     "name": "Corrin",
+     "body": "> {tg:Good} Luigi wins **60%** (172\u2013115 in 287 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:71%} (17\u20137 in 24 games)\n\n### Do\n+ Her UpB (Dragon Ascent) is linear: Zair plunger and fireballs hit it\n+ Dtilt is safe pressure ({g:-2 on shield})\n+ Upsmash with its intangible head beats her landing Dair and Nair\n\n### Watch out\n- Her Fair and Fsmash outrange you: don't approach into them\n- Counter (DB): don't throw out slow strong moves on reaction"
+    },
+    "incineroar": {
+     "name": "Incineroar",
+     "body": "> {tg:Good} Luigi wins **60%** (343\u2013231 in 574 sets)\n> Best stage: Battlefield at {p:69%} (20\u20139 in 29 games)\n\n### Do\n+ He is big and slow: Dthrow combos are easy, he can't SDI well\n+ Mix fireball timing: he has no projectile and must come to you\n+ Edgeguard Cross Chop (UpB): little sideways reach\n\n### Watch out\n- Revenge (DB) counter: don't hit it with strong moves, grab him instead\n- He kills with Alolan Whip and throws: don't roll into him at the ledge"
+    },
+    "jigglypuff": {
+     "name": "Jigglypuff",
+     "body": "> {tg:Good} Luigi wins **60%** (206\u2013139 in 345 sets)\n> Best stage: Battlefield at {p:59%} (10\u20137 in 17 games) (small sample)\n\n### Do\n+ She is one of the lightest: Dthrow UpB and Bair kill very early\n+ Use Cyclone or Air dodge to escape her juggles\n+ Edgeguard her from the side: she has no real UpB\n\n### Watch out\n- Rest kills from her Upair and Bair strings: don't let her get above you\n- Don't jump at her: her air speed beats yours"
+    },
+    "ken": {
+     "name": "Ken",
+     "body": "> {tg:Good} Luigi wins **60%** (167\u2013113 in 280 sets)\n> Best stage: Battlefield at {p:60%} (6\u20134 in 10 games) (small sample)\n\n### Do\n+ Keep some distance: he wins close with Dtilt combos\n+ Fireballs and Zair from mid range\n+ Edgeguard his Shoryuken (UpB): it is linear\n\n### Watch out\n- His Shoryuken out of shield kills: don't land on his shield\n- Don't jump in at him: his Upsmash and Shoryuken beat you"
+    },
+    "mii-brawler": {
+     "name": "Mii Brawler",
+     "body": "> {tg:Good} Luigi wins **60%** (190\u2013129 in 319 sets)\n> Best stage: Small Battlefield at {p:56%} (29\u201323 in 52 games)\n\n### Do\n+ Hit Brawler offstage: recovery is easy to cover\n+ Grab when they land\n+ Fireballs make them approach\n\n### Watch out\n- Ftilt and jumping Nair at the ledge: get up with mix-ups\n- Don't be too aggressive: they shield and Upsmash"
+    },
+    "rosalina": {
+     "name": "Rosalina",
+     "body": "> {tg:Good} Luigi wins **60%** (69\u201346 in 115 sets)\n> Best stage: Small Battlefield at {p:62%} (8\u20135 in 13 games) (small sample)\n\n### Do\n+ She is floaty: UpB and Bair kill early (around 85-90%)\n+ Kill Luma first: Rosalina alone is weak\n+ Nair breaks her disjointed aerial strings\n\n### Watch out\n- She has range: don't approach Luma head on\n- Your linear recovery is easy for her to edgeguard: mix up"
+    },
+    "byleth": {
+     "name": "Byleth",
+     "body": "> {tg:Good} Luigi wins **59%** (191\u2013132 in 323 sets)\n> Best stage: Battlefield at {p:77%} (10\u20133 in 13 games) (small sample)\n\n### Do\n+ Byleth is slow: get close and stay there\n+ Edgeguard: Divine Pulse (UpB) is a tether, hit them before it grabs\n+ Dtilt and grab punish whiffed Lance and Bow\n\n### Watch out\n- Long weapons outrange you at mid range: don't jump into Fair\n- Failnaught (NB) charges: stay out of a straight line"
+    },
+    "inkling": {
+     "name": "Inkling",
+     "body": "> {tg:Good} Luigi wins **59%** (199\u2013137 in 336 sets)\n> Best stage: Small Battlefield at {p:66%} (25\u201313 in 38 games)\n\n### Do\n+ Dthrow combos and UpB kill\n+ Punish her ink refill with Dash attack\n+ Edgeguard Super Jump (UpB) from above\n\n### Watch out\n- Her Bair is a reliable kill move: watch her landing spacing\n- Ink raises damage taken: don't get soaked"
+    },
+    "lucina": {
+     "name": "Lucina",
+     "body": "> {tg:Good} Luigi wins **59%** (157\u2013108 in 265 sets)\n> Best stage: Small Battlefield at {p:62%} (26\u201316 in 42 games)\n\n### Do\n+ Fight under platforms with Fair and Zair\n+ She falls fast: Dthrow combos work\n+ Edgeguard her linear UpB (Dolphin Slash)\n\n### Watch out\n- Her sword outranges you: wait for whiffs\n- Don't double jump in front of her"
+    },
+    "piranha-plant": {
+     "name": "Piranha Plant",
+     "body": "> {tg:Good} Luigi wins **59%** (139\u201395 in 234 sets)\n> Best stage: Smashville at {p:89%} (8\u20131 in 9 games) (small sample)\n\n### Do\n+ It is heavy (112): Dthrow combos kill early\n+ Win scrambles with Nair (frame 3)\n+ Upsmash catches its landings\n\n### Watch out\n- Ptooie (NB) ball covers the air above: don't jump into it\n- Air Cyclone breaks its multi-hits"
+    },
+    "roy": {
+     "name": "Roy",
+     "body": "> {tg:Good} Luigi wins **59%** (326\u2013229 in 555 sets)\n> Best stage: Smashville at {p:92%} (11\u20131 in 12 games) (small sample)\n\n### Do\n+ He falls fast: Dthrow combos and zero to death work\n+ Bair to wall him out\n+ Edgeguard Blazer (UpB) from the side\n\n### Watch out\n- His sword base hits hard up close: don't trade near him\n- He rushes down: Nair out of shield"
+    },
+    "bowser": {
+     "name": "Bowser",
+     "body": "> {tg:Good} Luigi wins **58%** (255\u2013183 in 438 sets)\n> Best stage: Small Battlefield at {p:71%} (30\u201312 in 42 games)\n\n### Do\n+ He is big: every combo connects\n+ Slow down the pace and play safe\n+ Punish Fire Breath (NB): lots of end lag\n\n### Watch out\n- Flying Slam (SideB) kills at ledge\n- Don't go offstage deep: you can't make it back"
+    },
+    "falco": {
+     "name": "Falco",
+     "body": "> {tg:Good} Luigi wins **58%** (302\u2013221 in 523 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:68%} (30\u201314 in 44 games)\n\n### Do\n+ He is light (82): Dthrow UpB kills early\n+ Zair plunger hits his linear recovery\n+ Dtilt pressure on shield is safe\n\n### Watch out\n- Reflector (DB) sends your fireballs back\n- His Uptilt combos you: don't stay above him"
+    },
+    "king-dedede": {
+     "name": "King Dedede",
+     "body": "> {tg:Good} Luigi wins **58%** (257\u2013185 in 442 sets)\n> Best stage: Battlefield at {p:75%} (12\u20134 in 16 games) (small sample)\n\n### Do\n+ He is big and slow: grab him and combo\n+ Fireball knocks Gordos away\n+ Play patient: avoid his grab\n\n### Watch out\n- Gordo toss covers the stage: don't walk into it\n- His Fsmash and Bair kill early"
+    },
+    "fox": {
+     "name": "Fox",
+     "body": "> {tg:Good} Luigi wins **58%** (202\u2013149 in 351 sets)\n> Best stage: Small Battlefield at {p:58%} (19\u201314 in 33 games)\n\n### Do\n+ He is a fast faller: Dthrow combos are easy, use Zair at 0%\n+ Plunger from Zair hits his linear recovery\n+ Dtilt pressure on shield\n\n### Watch out\n- His juggles are fast: use Nair or air Cyclone to break out\n- Blaster chip: walk up with shield"
+    },
+    "pokemon-trainer": {
+     "name": "Pok\u00e9mon Trainer",
+     "body": "> {tg:Good} Luigi wins **58%** (205\u2013148 in 353 sets)\n> Best stage: Small Battlefield at {p:73%} (27\u201310 in 37 games)\n\n### Do\n+ Squirtle and Ivysaur are light: Dthrow combos kill\n+ Charizard is big: zero to death works\n+ Edgeguard Ivysaur's tether recovery\n\n### Watch out\n- Each Pok\u00e9mon plays differently: adjust after each switch\n- Squirtle is fast and small: some combos drop"
+    },
+    "sora": {
+     "name": "Sora",
+     "body": "> {tg:Good} Luigi wins **58%** (218\u2013160 in 378 sets)\n> Best stage: Small Battlefield at {p:64%} (49\u201328 in 77 games)\n\n### Do\n+ He is light: Dthrow UpB kills early\n+ Punish his multi-hit specials when they end\n+ Grab him when he lands\n\n### Watch out\n- His recovery is long: edgeguard carefully\n- He floats: some combos drop"
+    },
+    "terry": {
+     "name": "Terry",
+     "body": "> {tg:Good} Luigi wins **58%** (505\u2013363 in 868 sets)\n> Best stage: Smashville at {p:75%} (15\u20135 in 20 games)\n\n### Do\n+ Edgeguard his linear Rising Tackle (UpB)\n+ Grab him: he lands slow\n+ Fireballs make him approach\n\n### Watch out\n- At GO (100%) he kills with Buster Wolf: be careful\n- Power Dunk and Crack Shoot cover the ledge"
+    },
+    "donkey-kong": {
+     "name": "Donkey Kong",
+     "body": "> {tg:Good} Luigi wins **57%** (254\u2013193 in 447 sets)\n> Best stage: Hollow Bastion at {p:62%} (8\u20135 in 13 games) (small sample)\n\n### Do\n+ He is huge: Dthrow -> zero to death works\n+ Edgeguard him: his recovery has poor height, Dair spikes it\n+ Fireballs and Zair from range: he has no projectile\n\n### Watch out\n- Cargo throw kills at the ledge\n- Air Cyclone breaks his Cargo follow-ups"
+    },
+    "ike": {
+     "name": "Ike",
+     "body": "> {tg:Good} Luigi wins **57%** (145\u2013110 in 255 sets)\n> Best stage: Town and City at {p:75%} (6\u20132 in 8 games) (small sample)\n\n### Do\n+ He is heavy and falls fast: combo him\n+ Punish his slow aerials\n+ Edgeguard Aether (UpB)\n\n### Watch out\n- His Fair and Nair have range\n- Don't trade with his Fsmash"
+    },
+    "king-k-rool": {
+     "name": "King K. Rool",
+     "body": "> {tg:Good} Luigi wins **57%** (270\u2013200 in 470 sets)\n> Best stage: Smashville at {p:82%} (9\u20132 in 11 games) (small sample)\n\n### Do\n+ Huge target: combo him\n+ Edgeguard Propellerpack (UpB) from the side\n+ Fireballs: crown is his only projectile\n\n### Watch out\n- Belly armor on Dash attack and Nair: don't trade\n- Gut Check (DB) counters projectiles"
+    },
+    "yoshi": {
+     "name": "Yoshi",
+     "body": "> {tg:Good} Luigi wins **57%** (381\u2013285 in 666 sets)\n> Best stage: Hollow Bastion at {p:77%} (10\u20133 in 13 games) (small sample)\n\n### Do\n+ Dthrow combos work: he is medium-weight\n+ Edgeguard: no UpB, double jump has armor\n+ Fireballs make him approach\n\n### Watch out\n- His double jump armor beats your aerials\n- Egg throw chip: shield it"
+    },
+    "ganondorf": {
+     "name": "Ganondorf",
+     "body": "> {tg:Good} Luigi wins **56%** (148\u2013118 in 266 sets)\n> Best stage: Battlefield at {p:70%} (14\u20136 in 20 games)\n\n### Do\n+ He is slow: get in and stay in\n+ Edgeguard his recovery: easy\n+ Nair out of shield punishes his aerials\n\n### Watch out\n- His moves kill very early: don't get hit\n- Flame Choke (SideB) grabs on the ground"
+    },
+    "mario": {
+     "name": "Mario",
+     "body": "> {tg:Good} Luigi wins **56%** (312\u2013245 in 557 sets)\n> Best stage: Hollow Bastion at {p:67%} (8\u20134 in 12 games) (small sample)\n\n### Do\n+ Edgeguard Mario's short recovery\n+ Dthrow combos work\n+ Fireballs cancel his fireballs\n\n### Watch out\n- Cape (SideB) turns you around offstage\n- His combo game is fast too: respect his Uptilt"
+    },
+    "mega-man": {
+     "name": "Mega Man",
+     "body": "> {tg:Good} Luigi wins **56%** (145\u2013116 in 261 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:56%} (18\u201314 in 32 games)\n\n### Do\n+ Get close: he is weaker in close range\n+ Edgeguard: Rush Coil (UpB) gives height but little sideways distance\n+ Grab him when he lands\n\n### Watch out\n- Lemons (NB) chip you: walk with shield\n- Crash Bomber sticks to you and explodes"
+    },
+    "ness": {
+     "name": "Ness",
+     "body": "> {tg:Good} Luigi wins **56%** (351\u2013281 in 632 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:65%} (51\u201328 in 79 games)\n\n### Do\n+ Edgeguard PK Thunder (UpB): hit Ness or the thunder\n+ Dthrow combos work\n+ Upsmash catches his landings\n\n### Watch out\n- Bthrow kills at the ledge: don't get grabbed there\n- PSI Magnet heals from your fireballs"
+    },
+    "ridley": {
+     "name": "Ridley",
+     "body": "> {tg:Good} Luigi wins **56%** (131\u2013101 in 232 sets)\n> Best stage: Small Battlefield at {p:53%} (21\u201319 in 40 games)\n\n### Do\n+ He is huge: combo and zero to death him\n+ Edgeguard Wing Blitz (UpB): linear\n+ Grab his landings\n\n### Watch out\n- His range is long: don't jump into Fair\n- Skewer (DB) tipper does huge damage"
+    },
+    "young-link": {
+     "name": "Young Link",
+     "body": "> {tg:Good} Luigi wins **56%** (162\u2013127 in 289 sets)\n> Best stage: Hollow Bastion at {p:56%} (5\u20134 in 9 games) (small sample)\n\n### Do\n+ Get close: he camps\n+ Edgeguard Spin Attack (UpB)\n+ Dthrow combos work\n\n### Watch out\n- Projectiles: arrows, bombs, boomerang. Shield, don't jump\n- Bomb plays break your combos"
+    },
+    "cloud": {
+     "name": "Cloud",
+     "body": "> {tg:Good} Luigi wins **55%** (483\u2013398 in 881 sets)\n> Best stage: Battlefield at {p:67%} (29\u201314 in 43 games)\n\n### Do\n+ Edgeguard Climhazzard (UpB) without limit\n+ Grab his landings\n+ Dthrow UpB kills\n\n### Watch out\n- Limit Break: careful, his speed rises\n- His aerials have range: don't jump into them"
+    },
+    "villager": {
+     "name": "Villager",
+     "body": "> {tg:Good} Luigi wins **55%** (66\u201355 in 121 sets)\n> Best stage: Small Battlefield at {p:36%} (4\u20137 in 11 games) (small sample)\n\n### Do\n+ Get close: he is weak up close\n+ Edgeguard his balloon recovery\n+ Grab him when he lands\n\n### Watch out\n- Lloid rocket and slingshot chip you\n- Pocket (NB) steals your fireballs"
+    },
+    "link": {
+     "name": "Link",
+     "body": "> {tg:Good} Luigi wins **55%** (206\u2013166 in 372 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:60%} (24\u201316 in 40 games)\n\n### Do\n+ Get close: Link is slow up close\n+ Edgeguard Spin Attack (UpB)\n+ Dthrow combos work\n\n### Watch out\n- Bombs, arrows and boomerang camp you\n- Bomb hits break your combos"
+    },
+    "olimar": {
+     "name": "Olimar",
+     "body": "> {tg:Good} Luigi wins **55%** (51\u201341 in 92 sets)\n> Best stage: Small Battlefield at {p:71%} (10\u20134 in 14 games) (small sample)\n\n### Do\n+ Kill Pikmin and then him\n+ Edgeguard Winged Pikmin (UpB)\n+ He is light: kill early\n\n### Watch out\n- Purple Pikmin smash kills\n- Pikmin throws chip you"
+    },
+    "wolf": {
+     "name": "Wolf",
+     "body": "> {tg:Good} Luigi wins **55%** (287\u2013237 in 524 sets)\n> Best stage: Hollow Bastion at {p:62%} (8\u20135 in 13 games) (small sample)\n\n### Do\n+ Edgeguard his linear Fire Wolf (UpB)\n+ He falls fast: combos work\n+ Grab his landings\n\n### Watch out\n- Blaster chip: walk with shield\n- Bair kills early"
+    },
+    "banjo": {
+     "name": "Banjo & Kazooie",
+     "body": "> {ty:Even} Luigi wins **54%** (192\u2013166 in 358 sets)\n> Best stage: Hollow Bastion at {p:80%} (12\u20133 in 15 games) (small sample)\n\n### Do\n+ Edgeguard Shock Spring Jump (UpB) - no hitbox\n+ Grab and combo\n+ Fireballs make them approach\n\n### Watch out\n- Wonderwing (SideB) armor\n- Eggs chip: shield"
+    },
+    "bowser-jr": {
+     "name": "Bowser Jr.",
+     "body": "> {ty:Even} Luigi wins **54%** (166\u2013139 in 305 sets)\n> Best stage: Battlefield at {p:70%} (7\u20133 in 10 games) (small sample)\n\n### Do\n+ He is big in the Clown Car: combos work\n+ Hit him offstage after Abandon Ship (UpB)\n+ Grab him when he lands\n\n### Watch out\n- Mechakoopas chip and block your approach\n- Clown Kart Dash (SideB) covers the stage"
+    },
+    "diddy-kong": {
+     "name": "Diddy Kong",
+     "body": "> {ty:Even} Luigi wins **54%** (246\u2013209 in 455 sets)\n> Best stage: Hollow Bastion at {p:64%} (9\u20135 in 14 games) (small sample)\n\n### Do\n+ Edgeguard Rocketbarrel Boost (UpB): any hit knocks the barrels off\n+ Combos work\n+ Grab his landings\n\n### Watch out\n- Bananas trip you: pick them up or shield\n- His combos are fast too: break out with air Cyclone"
+    },
+    "mii-gunner": {
+     "name": "Mii Gunner",
+     "body": "> {ty:Even} Luigi wins **54%** (58\u201349 in 107 sets)\n> Best stage: Small Battlefield at {p:52%} (13\u201312 in 25 games)\n\n### Do\n+ Get close: Gunner is weak up close and slow\n+ Edgeguard: their recovery (Lunar Launch / Cannon Jump Kick) is easy to read\n+ Dthrow combos work on Gunner's weight\n\n### Watch out\n- Charge Blast and missiles fill the screen: walk in with shield, don't jump into them\n- Don't stand at mid range throwing fireballs: they win that trade"
+    },
+    "isabelle": {
+     "name": "Isabelle",
+     "body": "> {ty:Even} Luigi wins **54%** (146\u2013122 in 268 sets)\n> Best stage: Battlefield at {p:64%} (7\u20134 in 11 games) (small sample)\n\n### Do\n+ She is light: Dthrow UpB kills early\n+ Get close: her ground moves are slow\n+ Edgeguard: her recovery is floaty, Fair and Dair beat it\n\n### Watch out\n- Fishing Rod (SideB) grabs you offstage and at the ledge\n- Lloid Rocket chips you: shield it, then punish"
+    },
+    "mii-swordfighter": {
+     "name": "Mii Swordfighter",
+     "body": "> {ty:Even} Luigi wins **54%** (87\u201373 in 160 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:66%} (19\u201310 in 29 games)\n\n### Do\n+ Get inside the sword: jab and Dtilt win close\n+ Edgeguard: their recovery is linear\n+ Grab them when they land\n\n### Watch out\n- Sword outranges your aerials: don't Fair into their Fair\n- Tornado and chakram projectiles: walk with shield"
+    },
+    "pit": {
+     "name": "Pit",
+     "body": "> {ty:Even} Luigi wins **54%** (91\u201376 in 167 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:69%} (11\u20135 in 16 games) (small sample)\n\n### Do\n+ Grab him on landing, Dthrow -> combo\n+ His UpB has no hitbox: hit him with Zair plunger or Bair when he recovers\n+ Fireball forces him to jump, then catch the landing\n\n### Watch out\n- Upperdash Arm (SideB) kills early: don't roll in front of him\n- Arrows chip you: walk forward with shield"
+    },
+    "pyra-mythra": {
+     "name": "Pyra / Mythra",
+     "body": "> {ty:Even} Luigi wins **54%** (389\u2013326 in 715 sets)\n> Best stage: Smashville at {p:64%} (7\u20134 in 11 games) (small sample)\n\n### Do\n+ Pyra is slow with a bad recovery: edgeguard her\n+ Mythra is light: Dthrow UpB kills her early\n+ Nair out of shield punishes Pyra's slow aerials\n\n### Watch out\n- Pyra's sword outranges you and kills early\n- Mythra is fast: Foresight (DB) dodges your attacks, don't commit to slow moves"
+    },
+    "toon-link": {
+     "name": "Toon Link",
+     "body": "> {ty:Even} Luigi wins **54%** (161\u2013136 in 297 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:67%} (18\u20139 in 27 games)\n\n### Do\n+ Get close: he camps but is weak up close\n+ Edgeguard Spin Attack (UpB): it has little height\n+ He falls slow: juggle with Upair\n\n### Watch out\n- Bombs and boomerang camp you: shield, don't jump into them\n- Bomb hits break your combos"
+    },
+    "zelda": {
+     "name": "Zelda",
+     "body": "> {ty:Even} Luigi wins **54%** (167\u2013143 in 310 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:61%} (25\u201316 in 41 games)\n\n### Do\n+ Get close: her moves are slow and she is light\n+ Edgeguard: Farore's Wind (UpB) is easy to read once it ends\n+ Grab her after she whiffs\n\n### Watch out\n- Phantom (DB) covers the stage and ledge: don't run into it\n- Her Lightning Kicks (Fair/Bair) kill early"
+    },
+    "mr-game-and-watch": {
+     "name": "Mr. Game & Watch",
+     "body": "> {ty:Even} Luigi wins **53%** (299\u2013263 in 562 sets)\n> Best stage: Smashville at {p:62%} (8\u20135 in 13 games) (small sample)\n\n### Do\n+ He is light: Dthrow UpB kills early\n+ Rising Upair -> Nair -> UpB catches his landing Nair\n+ Stay at roll distance in Ledge trap: his get-up UpB is strong\n\n### Watch out\n- Oil Panic (DB) eats your fireballs and sends them back\n- His Upair and Dair are hard to challenge: don't stay under him"
+    },
+    "shulk": {
+     "name": "Shulk",
+     "body": "> {ty:Even} Luigi wins **53%** (84\u201374 in 158 sets)\n> Best stage: Small Battlefield at {p:61%} (11\u20137 in 18 games) (small sample)\n\n### Do\n+ Watch his Monado art: Shield = be patient, Smash = he launches you further but deals less damage\n+ Edgeguard Air Slash (UpB): it is linear\n+ Get close: his sword moves are slow\n\n### Watch out\n- Vision (DB) counter: don't throw out slow moves into it\n- Speed and Jump arts make him fast: shield, then Nair out of shield"
+    },
+    "dr-mario": {
+     "name": "Dr. Mario",
+     "body": "> {ty:Even} Luigi wins **52%** (141\u2013128 in 269 sets)\n> Best stage: Final Destination at {p:56%} (5\u20134 in 9 games) (small sample)\n\n### Do\n+ Edgeguard him: his UpB has very little height\n+ He is slow: get in and grab\n+ Dthrow combos work\n\n### Watch out\n- Megavitamins chip you\n- His kill power is high: don't get hit at the ledge"
+    },
+    "greninja": {
+     "name": "Greninja",
+     "body": "> {ty:Even} Luigi wins **52%** (216\u2013197 in 413 sets)\n> Best stage: Hollow Bastion at {p:60%} (6\u20134 in 10 games) (small sample)\n\n### Do\n+ He is light and falls fast: combos work\n+ Edgeguard Hydro Pump (UpB): it pushes but doesn't hit\n+ Grab him when he lands\n\n### Watch out\n- Shadow Sneak (SideB) punishes your landings\n- Water Shuriken chip: walk with shield"
+    },
+    "kazuya": {
+     "name": "Kazuya",
+     "body": "> {ty:Even} Luigi wins **52%** (497\u2013453 in 950 sets)\n> Best stage: Kalos Pok\u00e9mon League at {p:64%} (9\u20135 in 14 games) (small sample)\n\n### Do\n+ He is big: combos and zero to death work\n+ Edgeguard: Devil Wings (UpB) is very linear\n+ Get close and stay patient on shield\n\n### Watch out\n- Crouch armor and huge kill power: don't trade hits\n- Electric Wind God Fist is fast and starts combos: shield it"
+    },
+    "peach": {
+     "name": "Peach",
+     "body": "> {ty:Even} Luigi wins **52%** (128\u2013118 in 246 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:67%} (14\u20137 in 21 games)\n\n### Do\n+ Zair -> dash Uptilt -> UpB: best kill confirm on floaties\n+ Edgeguard: Peach Parasol (UpB) is slow\n+ Grab her landings\n\n### Watch out\n- Float lets her hover and wait: don't jump at her\n- Turnips chip you and break your combos"
+    },
+    "sephiroth": {
+     "name": "Sephiroth",
+     "body": "> {ty:Even} Luigi wins **52%** (197\u2013179 in 376 sets)\n> Best stage: Town and City at {p:77%} (10\u20133 in 13 games) (small sample)\n\n### Do\n+ He is tall: rising Upair -> Nair -> UpB kills early\n+ Uptilt -> Upair -> Nair -> UpB (~36%) after a parry\n+ Get inside his sword: jab and Dtilt\n\n### Watch out\n- His sword outranges you: wait for whiffs\n- Winged form: more power and a third jump"
+    },
+    "wario": {
+     "name": "Wario",
+     "body": "> {ty:Even} Luigi wins **52%** (160\u2013146 in 306 sets)\n> Best stage: Final Destination at {p:63%} (5\u20133 in 8 games) (small sample)\n\n### Do\n+ Combos work: he is heavy\n+ Edgeguard him without his bike\n+ Grab him when he lands\n\n### Watch out\n- Waft (DB) kills anytime it's charged: count it\n- His air speed beats yours: don't chase him in the air"
+    },
+    "dark-samus": {
+     "name": "Dark Samus",
+     "body": "> {ty:Even} Luigi wins **51%** (74\u201372 in 146 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:52%} (15\u201314 in 29 games)\n\n### Do\n+ Get close: she is slow up close\n+ Edgeguard Screw Attack (UpB)\n+ Grab her landings\n\n### Watch out\n- Charge Shot kills: don't jump into it\n- Her Zair walls you out"
+    },
+    "mewtwo": {
+     "name": "Mewtwo",
+     "body": "> {ty:Even} Luigi wins **51%** (99\u201396 in 195 sets)\n> Best stage: Small Battlefield at {p:50%} (15\u201315 in 30 games)\n\n### Do\n+ He is light and tall: combos and UpB kill early\n+ Punish Teleport (UpB) end lag\n+ Get close: he has a big hurtbox\n\n### Watch out\n- Shadow Ball kills: don't jump into it\n- Disable (DB) only works if you face him"
+    },
+    "ryu": {
+     "name": "Ryu",
+     "body": "> {ty:Even} Luigi wins **51%** (187\u2013182 in 369 sets)\n> Best stage: Small Battlefield at {p:65%} (61\u201333 in 94 games)\n\n### Do\n+ Keep some distance: he wins close with Dtilt combos\n+ Fireballs and Zair from mid range\n+ Edgeguard Shoryuken (UpB)\n\n### Watch out\n- Shoryuken out of shield kills: don't land on his shield\n- Focus (DB) armors one hit"
+    },
+    "samus": {
+     "name": "Samus",
+     "body": "> {ty:Even} Luigi wins **51%** (274\u2013260 in 534 sets)\n> Best stage: Battlefield at {p:58%} (14\u201310 in 24 games)\n\n### Do\n+ Get close: she is slow up close\n+ Edgeguard Screw Attack (UpB)\n+ Grab her landings\n\n### Watch out\n- Charge Shot kills: don't jump into it\n- Her Zair walls you out"
+    },
+    "lucas": {
+     "name": "Lucas",
+     "body": "> {ty:Even} Luigi wins **50%** (162\u2013162 in 324 sets)\n> Best stage: Final Destination at {p:69%} (9\u20134 in 13 games) (small sample)\n\n### Do\n+ Edgeguard PK Thunder (UpB)\n+ Combos work\n+ Grab his landings\n\n### Watch out\n- PK Fire traps you\n- PSI Magnet heals from your fireballs"
+    },
+    "sonic": {
+     "name": "Sonic",
+     "body": "> {ty:Even} Luigi wins **50%** (280\u2013281 in 561 sets)\n> Best stage: Final Destination at {p:58%} (11\u20138 in 19 games) (small sample)\n\n### Do\n+ Be patient: let him come in\n+ Dthrow combos when you grab him\n+ Shield his Spin Dash, then punish\n\n### Watch out\n- He is the fastest: don't chase him\n- Don't edgeguard him: Spring (UpB) is too good. Ledge trap instead"
+    },
+    "pac-man": {
+     "name": "Pac-Man",
+     "body": "> {ty:Even} Luigi wins **49%** (193\u2013197 in 390 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:54%} (28\u201324 in 52 games)\n\n### Do\n+ Combos work\n+ Edgeguard: his Trampoline (UpB) can't be 2-framed with Dtilt, use Zair\n+ Grab him when he lands\n\n### Watch out\n- Hydrant blocks your approach\n- Bonus Fruit (NB) items can be thrown at you"
+    },
+    "richter": {
+     "name": "Richter",
+     "body": "> {ty:Even} Luigi wins **49%** (67\u201370 in 137 sets)\n> Best stage: Small Battlefield at {p:73%} (16\u20136 in 22 games)\n\n### Do\n+ Get close: he is weaker up close\n+ Edgeguard Uppercut (UpB)\n+ Grab his landings\n\n### Watch out\n- Holy Water, axe and whip zone you\n- Don't jump into his whip range"
+    },
+    "zero-suit-samus": {
+     "name": "Zero Suit Samus",
+     "body": "> {ty:Even} Luigi wins **49%** (148\u2013154 in 302 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:58%} (14\u201310 in 24 games)\n\n### Do\n+ She is light: combos and UpB kill early\n+ Edgeguard her\n+ Grab her landings\n\n### Watch out\n- She is fast: shield, then Nair out of shield\n- Flip Jump (DB) kick kills"
+    },
+    "bayonetta": {
+     "name": "Bayonetta",
+     "body": "> {ty:Even} Luigi wins **48%** (227\u2013249 in 476 sets)\n> Best stage: Town and City at {p:80%} (8\u20132 in 10 games) (small sample)\n\n### Do\n+ Combos work\n+ Grab her landings\n+ Ledge trap her: don't edgeguard\n\n### Watch out\n- Witch Time (DB) counters slow moves\n- Her combos are long: break out with air Cyclone"
+    },
+    "daisy": {
+     "name": "Daisy",
+     "body": "> {ty:Even} Luigi wins **48%** (28\u201330 in 58 sets)\n> Best stage: Small Battlefield at {p:45%} (5\u20136 in 11 games) (small sample)\n\n### Do\n+ Zair -> dash Uptilt -> UpB on floaties\n+ Edgeguard her UpB\n+ Grab her landings\n\n### Watch out\n- Float lets her wait in the air\n- Turnips chip and break your combos"
+    },
+    "hero": {
+     "name": "Hero",
+     "body": "> {ty:Even} Luigi wins **47%** (209\u2013232 in 441 sets)\n> Best stage: Final Destination at {p:64%} (7\u20134 in 11 games) (small sample)\n\n### Do\n+ Get close: he is slow up close\n+ Edgeguard Woosh (UpB)\n+ Grab him when he lands\n\n### Watch out\n- Spells are random: respect his menu\n- Frizz and Zap zone you"
+    },
+    "palutena": {
+     "name": "Palutena",
+     "body": "> {ty:Even} Luigi wins **47%** (274\u2013314 in 588 sets)\n> Best stage: Hollow Bastion at {p:71%} (12\u20135 in 17 games) (small sample)\n\n### Do\n+ Get close: she is weak in close range\n+ Edgeguard Warp (UpB) end lag\n+ Grab her landings\n\n### Watch out\n- Her Nair and Bair have range\n- Explosive Flame and Autoreticle zone you"
+    },
+    "pichu": {
+     "name": "Pichu",
+     "body": "> {ty:Even} Luigi wins **47%** (91\u2013103 in 194 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:80%} (8\u20132 in 10 games) (small sample)\n\n### Do\n+ He is the lightest: anything kills early\n+ Edgeguard Agility (UpB)\n+ Grab him\n\n### Watch out\n- He is tiny and fast: some combos drop\n- Thunder Jolt chip"
+    },
+    "min-min": {
+     "name": "Min Min",
+     "body": "> {ty:Even} Luigi wins **46%** (261\u2013302 in 563 sets)\n> Best stage: Battlefield at {p:51%} (20\u201319 in 39 games)\n\n### Do\n+ Get close: she is slow up close\n+ Edgeguard her: her UpB is weak\n+ Grab her landings\n\n### Watch out\n- ARMS outrange you at mid range\n- Don't jump into her Upair/Fair arms"
+    },
+    "simon": {
+     "name": "Simon",
+     "body": "> {ty:Even} Luigi wins **46%** (22\u201326 in 48 sets)\n\n### Do\n+ Get close: he is weaker up close\n+ Edgeguard Uppercut (UpB)\n+ Grab his landings\n\n### Watch out\n- Holy Water, axe and whip zone you\n- Don't jump into his whip range"
+    },
+    "snake": {
+     "name": "Snake",
+     "body": "> {tr:Hard} Luigi wins **45%** (296\u2013367 in 663 sets)\n> Best stage: Battlefield at {p:60%} (6\u20134 in 10 games) (small sample)\n\n### Do\n+ Get close and grab him: Dthrow combos work, he is heavy\n+ Edgeguard Cypher (UpB): hit Snake, not the Cypher\n+ Shield his grenades, then dash in\n\n### Watch out\n- Grenades break your combos and block your approach\n- His Uptilt and Ftilt kill early"
+    },
+    "rob": {
+     "name": "R.O.B.",
+     "body": "> {tr:Hard} Luigi wins **45%** (369\u2013460 in 829 sets)\n> Best stage: Town and City at {p:73%} (8\u20133 in 11 games) (small sample)\n\n### Do\n+ He is tall: rising Upair -> Nair -> UpB\n+ Get close and grab him\n+ Edgeguard Robo Burner (UpB) when the fuel is low\n\n### Watch out\n- Gyro and Laser zone you\n- His Nair is safe: parry it, then UpB"
+    },
+    "robin": {
+     "name": "Robin",
+     "body": "> {tr:Hard} Luigi wins **45%** (103\u2013127 in 230 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:59%} (16\u201311 in 27 games)\n\n### Do\n+ Get close: Robin is slow on the ground\n+ Edgeguard Elwind (UpB)\n+ Grab Robin's landings\n\n### Watch out\n- Arcfire and Thunder zone you\n- Levin Sword aerials kill early"
+    },
+    "wii-fit-trainer": {
+     "name": "Wii Fit Trainer",
+     "body": "> {tr:Hard} Luigi wins **45%** (134\u2013161 in 295 sets)\n> Best stage: Town and City at {p:54%} (7\u20136 in 13 games) (small sample)\n\n### Do\n+ Get close: she has to start her projectiles\n+ Edgeguard her: Super Hoop (UpB) has little reach\n+ Grab her landings\n\n### Watch out\n- Sun Salutation and Header zone you\n- Deep Breathing powers her up"
+    },
+    "duck-hunt": {
+     "name": "Duck Hunt",
+     "body": "> {tr:Hard} Luigi wins **44%** (75\u201396 in 171 sets)\n> Best stage: Battlefield at {p:64%} (7\u20134 in 11 games) (small sample)\n\n### Do\n+ Get close: he is weak up close\n+ Edgeguard Duck Jump (UpB): no hitbox\n+ Grab his landings\n\n### Watch out\n- Can, Clay shooting and gunmen zone you\n- Don't jump into his can"
+    },
+    "steve": {
+     "name": "Steve",
+     "body": "> {tr:Hard} Luigi wins **43%** (422\u2013570 in 992 sets)\n> Best stage: Smashville at {p:60%} (6\u20134 in 10 games) (small sample)\n\n### Do\n+ Pressure him so he can't mine materials\n+ Edgeguard: Elytra (UpB) is slow to start\n+ Grab Steve's landings\n\n### Watch out\n- Blocks stop your approach and juggles\n- Minecart (SideB) grabs you"
+    },
+    "ice-climbers": {
+     "name": "Ice Climbers",
+     "body": "> {tr:Hard} Luigi wins **42%** (84\u2013117 in 201 sets)\n> Best stage: Battlefield at {p:56%} (5\u20134 in 9 games) (small sample)\n\n### Do\n+ Split them: hit one away, then fight the other\n+ Edgeguard Nana when she is alone\n+ Get close: they are slow\n\n### Watch out\n- Their grabs lead to huge damage and kills\n- Ice Shot and Blizzard wall you out"
+    }
+   }
+  },
+  {
    "id": "link",
    "name": "Link",
    "pages": [

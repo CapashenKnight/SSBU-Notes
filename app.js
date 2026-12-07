@@ -31,7 +31,7 @@ function showGlossary() {
 }
 
 // Moves get bolded automatically wherever they appear.
-const MOVES = ["Nair1","Nair2","Nair","Fair2","Fair","Bair1","Bair","Upair","Dair","Uptilt","Dtilt","Ftilt","Dash attack","Upsmash","Dsmash","Fsmash",
+const MOVES = ["Nair1","Nair2","Nair","Fair2","Fair","Bair1","Bair","Upair","Dair","Uptilt","Dtilt","Ftilt","Zair","Dash attack","Upsmash","Dsmash","Fsmash",
   "jab","NB","SideB","UpB","DB","grab","Fthrow","Bthrow","Upthrow","Dthrow"];
 const MOVE_RE = new RegExp(`\\b(${MOVES.join("|")})\\b`, "g");
 const COLORS = { g: "g", r: "r", k: "k", p: "pct", tg: "tag tg", tr: "tag tr", ty: "tag ty", tk: "tag tk", tp: "tag tp" };
