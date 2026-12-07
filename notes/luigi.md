@@ -76,7 +76,7 @@
 | Bair | quick punish, {k:kills}, safe if spaced low | 6 | {g:-5} |
 | Upair | juggles, combos, {k:kill confirms} | 5 | {g:-2} |
 | Dair | spike (early hit), zero to death starter | 10 | -8 |
-| Zair | [his best move](#luigi/3): safe plunger, combo starter | 14 (6 on landing) | {g:-2} |
+| Zair | [his best move](#luigi/4): safe plunger, combo starter | 14 (6 on landing) | {g:-2} |
 | NB | Fireball: bait, wall, combo from the ledge | 17 | -17 |
 | SideB | Green Missile: recovery, misfire {k:kills} | 22 | {r:-23 to -10} |
 | UpB | Super Jump Punch: {k:kill} finisher, sweetspot 25% on the ground | 8 | {r:-79} |
@@ -109,7 +109,7 @@
 | Bair | frame 33 (or before frame 3) |
 | Nair | frame 36 (or before frame 3) |
 
-## Neutral and Zair
+## Neutral
 > Fish for fireballs and grabs, space Fair -> Zair, Dtilt up close. Build habits in their play, then punish them.
 
 ### Fireball
@@ -128,10 +128,10 @@
 - {r:Relying on grab}: people respect it and jump around it. Use it as a mix-up or to catch landings
 * Close up: Fair or Dair -> Nair, Upair, Bair or Cyclone are mix-ups, but the first hit is often punished before the second
 
-### Zair
+## Zair
 > Press grab in the air: Luigi shoots the plunger. If you **land before it comes out** (frame 14), it turns into the ground version: it fires 6 frames after you land and you can act much sooner.
 
-### Zair: Air vs landing
+### Air vs landing
 | | In the air | Landing |
 |---|---|---|
 | Fires | frame 14 | 6 frames after landing |
@@ -140,14 +140,14 @@
 * The plunger falls off and drops down: it keeps hitting for a while and hits people hanging on the ledge
 * It can't be reflected (counters still work)
 
-### Zair: Why it's his best move
+### Why it's his best move
 + Safe and spammable: you can throw out a lot of them
 + Good landing option: protects you from dash attacks and many projectiles
 + Clanks with weak, fast attacks: a clank gives you so much time you can punish
 - Doesn't beat strong moves, and some characters just outrange it
 - {r:No good if they're right under you}: Air dodge instead
 
-### Zair: Combos
+### Combos
 | Zair -> | When |
 |---|---|
 | dash Uptilt -> UpB | {g:works on everyone}, best on floaties (Peach, Rosalina, Ness) |
@@ -163,10 +163,10 @@ Short hop fireball -> Zair, over and over. Mix in Fair instead of the fireball, 
 
 | % | Dthrow -> |
 |---|---|
-| {p:0%} | [zero to death](#luigi/5) |
+| {p:0%} | [zero to death](#luigi/6) |
 | {p:7–18%} | PCF (below) |
 | {p:~30%} | wait, then react to their DI: about 42% damage |
-| {p:~60–110%} | UpB (by DI, see [Kill confirms](#luigi/6)) |
+| {p:~60–110%} | UpB (by DI, see [Kill confirms](#luigi/7)) |
 | {p:120%+} | Cyclone (DI in or none), Bair (DI out) |
 
 ### PCF combo
@@ -256,7 +256,7 @@ Named by the Luigi Discord. When they're not in tumble yet ({p:~12%} on Corrin, 
 * DI out: jump back Bair (more reliable than Cyclone, even at {p:135%})
 * On a platform, or low-ceiling stages (Smashville, Pokémon Stadium 2, Final Destination), Dthrow Cyclone kills earlier
 
-## Recovery and Cyclone
+## Recovery
 > His recovery is bad. Make it back without SideB if you can.
 
 ### Plan
@@ -282,21 +282,21 @@ Named by the Luigi Discord. When they're not in tumble yet ({p:~12%} on Corrin, 
 * From the ledge: normal options, Double jump aerial, Double jump Cyclone, Double jump fireball, Zair drift in
 - {r:Get hit before landing = you're probably dead}
 
-### Cyclone
+## Cyclone
 | | Ground | Air |
 |---|---|---|
 | Invincible | frames 4–8 | {g:frames 1–7} |
 | Hits from | frame 10 | frame 10 |
 | On shield | {r:-40} | |
 
-### Cyclone: Combo breaker (air)
+### Combo breaker (air)
 Many "true" combos are 1 frame off, so air Cyclone gets you out. It also sucks them in.
 * **Time it:** press it when you see them jump at you (Pikachu double jumps for Fair -> Cyclone right then)
 * Common mistake: {r:pressing it in a panic} when they fastfall away: easy to punish
 - Loses or trades with multi-hit moves: you are hittable on frames 8–9
 - Mashing adds little height. Under- or over-mashing near the ledge can get you killed
 
-### Cyclone: On the ground
+### On the ground
 * A desperate kill mix-up, not a combo breaker
 * At high % in ledge trap: drift-back aerial, then Cyclone on reaction. Beats getup, getup attack and roll, {r:not ledge jump}
 
