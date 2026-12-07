@@ -158,15 +158,33 @@
 ### Neutral loop
 Short hop fireball -> Zair, over and over. Mix in Fair instead of the fireball, and a surprise Dash attack. That's the neutral of a top Luigi.
 
+## Cyclone
+| | Ground | Air |
+|---|---|---|
+| Invincible | frames 4–8 | {g:frames 1–7} |
+| Hits from | frame 10 | frame 10 |
+| On shield | {r:-40} | |
+
+### Combo breaker (air)
+Many "true" combos are 1 frame off, so air Cyclone gets you out. It also sucks them in.
+* **Time it:** press it when you see them jump at you (Pikachu double jumps for Fair -> Cyclone right then)
+* Common mistake: {r:pressing it in a panic} when they fastfall away: easy to punish
+- Loses or trades with multi-hit moves: you are hittable on frames 8–9
+- Mashing adds little height. Under- or over-mashing near the ledge can get you killed
+
+### On the ground
+* A desperate kill mix-up, not a combo breaker
+* At high % in ledge trap: drift-back aerial, then Cyclone on reaction. Beats getup, getup attack and roll, {r:not ledge jump}
+
 ## Grab and Dthrow
 > Tether grab: frame 14, dash 16, pivot 17. Dthrow (about 3% + 3%) sends them up and you can act as soon as you land. Best Dthrow in the game.
 
 | % | Dthrow -> |
 |---|---|
-| {p:0%} | [zero to death](#luigi/6) |
+| {p:0%} | [zero to death](#luigi/7) |
 | {p:7–18%} | PCF (below) |
 | {p:~30%} | wait, then react to their DI: about 42% damage |
-| {p:~60–110%} | UpB (by DI, see [Kill confirms](#luigi/7)) |
+| {p:~60–110%} | UpB (by DI, see [Kill confirms](#luigi/8)) |
 | {p:120%+} | Cyclone (DI in or none), Bair (DI out) |
 
 ### PCF combo
@@ -281,24 +299,6 @@ Named by the Luigi Discord. When they're not in tumble yet ({p:~12%} on Corrin, 
 * If those stop working: go to the ledge, don't keep trying to land
 * From the ledge: normal options, Double jump aerial, Double jump Cyclone, Double jump fireball, Zair drift in
 - {r:Get hit before landing = you're probably dead}
-
-## Cyclone
-| | Ground | Air |
-|---|---|---|
-| Invincible | frames 4–8 | {g:frames 1–7} |
-| Hits from | frame 10 | frame 10 |
-| On shield | {r:-40} | |
-
-### Combo breaker (air)
-Many "true" combos are 1 frame off, so air Cyclone gets you out. It also sucks them in.
-* **Time it:** press it when you see them jump at you (Pikachu double jumps for Fair -> Cyclone right then)
-* Common mistake: {r:pressing it in a panic} when they fastfall away: easy to punish
-- Loses or trades with multi-hit moves: you are hittable on frames 8–9
-- Mashing adds little height. Under- or over-mashing near the ledge can get you killed
-
-### On the ground
-* A desperate kill mix-up, not a combo breaker
-* At high % in ledge trap: drift-back aerial, then Cyclone on reaction. Beats getup, getup attack and roll, {r:not ledge jump}
 
 ## Ledge trap
 > Three rules: **condition** them (make them move), stay **safe**, **react** to what they pick.
