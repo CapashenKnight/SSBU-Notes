@@ -13,7 +13,7 @@
 ### Quick stats
 | | |
 |---|---|
-| Weight | 104 (middleweight) |
+| Weight | 104 (heavy, same as Link) |
 | Run speed | 2.552 (2nd fastest, after Sonic 3.85) |
 | Jump squat | 3 frames |
 | Short hop | 34 frames in the air (24 with fastfall) |
@@ -157,7 +157,7 @@ Land a spaced Bair low on their shield, then:
 * Nair2 alone can {k:kill} offstage when a Dair read is too risky
 
 ## Raptor Boost
-> SideB. Falcon runs forward; when he touches their hurtbox he stops and punches. **Heavy armor** on frames 1–5 of the punch.
+> SideB. Falcon runs forward; when he touches their hurtbox he stops and punches. **Armor** on frames 1–5 of the punch: any hit over {p:12%} (1v1) breaks through it.
 
 ### On the ground
 + Beats jabs, tilts and button mashing in your face: armor through them

@@ -1088,5 +1088,5 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Watch out
 - Don't get grabbed: Dthrow -> UpB combos kill
-- His UpB out of shield is frame 3: don't land on his shield
+- His Nair out of shield is 6 frames, UpB 8: don't land on his shield
 - He punishes everything hard: commit carefully

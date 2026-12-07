@@ -368,7 +368,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 + Bomb helps ledge trap and can aid recovery
 
 ### Watch out
-- Predictable projectiles get reflected by Wolf's Reflector from frame 6
+- Predictable projectiles get reflected by Wolf's Reflector from frame 9
 
 ## king-dedede: King Dedede
 > {ty:Even} Link wins **50%** (124–125 in 249 sets)
