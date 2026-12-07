@@ -43,19 +43,6 @@
 | {p:60–110%} | Dthrow UpB, Nair -> UpB, Zair -> Uptilt -> UpB |
 | {p:120%+} | Dthrow Cyclone or Dthrow Bair, Fsmash, Upsmash |
 
-### Out of shield
-| Option | Frames | Use |
-|---|---|---|
-| Nair | {g:6} | {g:fastest}, more range. Use it more than UpB |
-| Upair | 8 | juggle start |
-| UpB | 8 | hard read, {k:kills}. {r:Miss = sourspot, hard punished} |
-| Bair | 9 | {k:kills} vs ledge jumps |
-| Upsmash | 9 | catch landings, {k:kills} |
-| Drop shield | 11 | |
-| grab | {r:18} | {r:too slow} for most shield grabs |
-* Common mistake: UpB or grab out of shield when Nair is faster and reaches further
-* **Parry** more: it lets you punish moves that are safe on shield (Dash attack after a parry, UpB on a parried R.O.B. Nair)
-
 > Expect people to camp you. Don't approach every time: wait for your turn with fireball and Zair.
 
 ## Move cheat sheet
@@ -90,6 +77,19 @@
 * Upsmash backwards: the back hit is very hard to punish
 * Upair is frame 5: use it in neutral like Mario's
 * Crawl ducks under some projectiles
+
+### Out of shield
+| Option | Frames | Use |
+|---|---|---|
+| Nair | {g:6} | {g:fastest}, more range. Use it more than UpB |
+| Upair | 8 | juggle start |
+| UpB | 8 | hard read, {k:kills}. {r:Miss = sourspot, hard punished} |
+| Bair | 9 | {k:kills} vs ledge jumps |
+| Upsmash | 9 | catch landings, {k:kills} |
+| Drop shield | 11 | |
+| grab | {r:18} | {r:too slow} for most shield grabs |
+* Common mistake: UpB or grab out of shield when Nair is faster and reaches further
+* **Parry** more: it lets you punish moves that are safe on shield (Dash attack after a parry, UpB on a parried R.O.B. Nair)
 
 ### Landing lag
 | Move | Landing lag |
