@@ -34,7 +34,7 @@ files = ["index.html", "app.js", "style.css", "notes.json"]
 h = hashlib.sha1("".join((root / p).read_text() for p in files).encode()).hexdigest()[:8]
 sw = (root / "sw.js").read_text()
 # Precache fighter images so portraits work offline from the first launch.
-imgs = sorted(f"img/fighters/{p.name}" for p in (root / "img" / "fighters").glob("*.webp"))
+imgs = sorted(f"img/{d}/{p.name}" for d in ("fighters", "home") for p in (root / "img" / d).glob("*.webp"))
 sw = re.sub(r"const IMAGES = \[[^\]]*\];", "const IMAGES = " + json.dumps(imgs) + ";", sw)
 (root / "sw.js").write_text(re.sub(r'const VERSION = "[^"]*"', f'const VERSION = "{h}"', sw))
 print(len(chars), "characters,", sum(len(c["pages"]) for c in chars), "pages,", sum(len(c["matchups"]) for c in chars), "matchups, cache", h)

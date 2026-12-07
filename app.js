@@ -17,7 +17,7 @@ function setBar(title, showBack, back = "") {
 function showHome() {
   setBar("SSBU Notes", false);
   const items = data.characters.map((c) =>
-    `<li><button data-go="${c.id}"><img class="av" src="img/fighters/${c.id}.webp" alt="" onerror="this.remove()">` +
+    `<li><button data-go="${c.id}"><img class="av" src="img/home/${c.id}.webp" alt="" onerror="this.onerror=()=>this.remove();this.src='img/fighters/${c.id}.webp'">` +
     `<span>${esc(c.name)}</span><small>${c.pages.length} pages</small></button></li>`);
   for (const x of data.extras || []) items.push(`<li><button data-go="${x.id}"><span>${esc(x.name)}</span><small>${x.pages.length} pages</small></button></li>`);
   items.push(`<li><button data-go="glossary">Glossary<small>${data.glossary.length} terms</small></button></li>`);
