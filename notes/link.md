@@ -286,11 +286,6 @@ Frames stuck on the ground if you land during the move.
 * Falling fast (fastfall) = the Bomb can't keep up. Use IZAC (rising) instead
 * Z-drop **before** stick or attack, or you toss the Bomb
 
-### Pick up Bombs safely
-* **Dash attack cancel grab:** Dash attack over the Bomb, Jump in its first 3 frames, grab it in the air. {g:Fast pickup}, and it stops or reverses your momentum
-* grab during the jump squat = Z-drop instead, then catch it with an aerial
-* {r:Hard input}. See [Techniques: Item tech](#techniques/10)
-
 ### Throw distance
 | Distance | How |
 |---|---|
