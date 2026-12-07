@@ -60,7 +60,7 @@ Land a spaced Bair low on their shield, then:
 | {p:30–60%} | IDJ Upair -> Upair -> knee, Nair1 -> delayed aerial -> knee |
 | {p:60%+} | knee, Bair, Upsmash, Nair1 -> knee / Dair, Bthrow at the ledge |
 
-> **Falcon Punch (NB):** worst neutral special in the game. Use it on shield breaks. You can turn it around during the punch for more power
+> **Falcon Punch (NB):** strong but situational. Use it on shield breaks. You can turn it around during the punch for more power
 
 ## Move cheat sheet
 > **Startup** = frames until the move hits. **On shield** = frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish.
@@ -186,7 +186,7 @@ Land a spaced Bair low on their shield, then:
 | Throw | Use |
 |---|---|
 | Dthrow | {g:main combo throw}: -> Nair, Upair, Bair, Dash attack, Ftilt. Guaranteed stuff stops around {p:40–50%} |
-| Upthrow | combo throw {p:0–30%}, forces an Air dodge: Short hop Upair covers it. {k:Kills} ~{p:150–160%} with rage |
+| Upthrow | combo throw {p:0–30%}, forces an Air dodge: Short hop Upair covers it. {k:Kills} ~{p:160–180%} |
 | Fthrow | tech chase at low % (if they DI down and away), positioning, {k:kill} at the ledge with rage |
 | Bthrow | {k:best kill throw}: kills ~{p:20–30%} earlier than the others |
 

@@ -1,7 +1,7 @@
 # Link
 
 ## Game plan
-+ Fast, strong, lives long
++ Fast moves, strong, lives long
 + Edgeguard and ledge trap are his best tools
 + Fastfall at {p:90%+} lands well
 - Weak to fast close-up pressure
