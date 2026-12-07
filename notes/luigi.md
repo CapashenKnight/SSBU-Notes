@@ -43,6 +43,19 @@
 | {p:60–110%} | Dthrow UpB, Nair -> UpB, Zair -> Uptilt -> UpB |
 | {p:120%+} | Dthrow Cyclone or Dthrow Bair, Fsmash, Upsmash |
 
+### Out of shield
+| Option | Frames | Use |
+|---|---|---|
+| Nair | {g:6} | {g:fastest}, more range. Use it more than UpB |
+| Upair | 8 | juggle start |
+| UpB | 8 | hard read, {k:kills}. {r:Miss = sourspot, hard punished} |
+| Bair | 9 | {k:kills} vs ledge jumps |
+| Upsmash | 9 | catch landings, {k:kills} |
+| Drop shield | 11 | |
+| grab | {r:18} | {r:too slow} for most shield grabs |
+* Common mistake: UpB or grab out of shield when Nair is faster and reaches further
+* **Parry** more: it lets you punish moves that are safe on shield (Dash attack after a parry, UpB on a parried R.O.B. Nair)
+
 > Expect people to camp you. Don't approach every time: wait for your turn with fireball and Zair.
 
 ## Move cheat sheet
@@ -78,17 +91,6 @@
 * Upair is frame 5: use it in neutral like Mario's
 * Crawl ducks under some projectiles
 
-### Out of shield
-| Option | Frames |
-|---|---|
-| Nair | {g:6} |
-| Upair | 8 |
-| UpB | 8 |
-| Bair | 9 |
-| Upsmash | 9 |
-| Drop shield | 11 |
-| grab | {r:18} |
-
 ### Landing lag
 | Move | Landing lag |
 |---|---|
@@ -107,37 +109,7 @@
 | Bair | frame 33 (or before frame 3) |
 | Nair | frame 36 (or before frame 3) |
 
-## Zair
-> Press grab in the air: Luigi shoots the plunger. If you **land before it comes out** (frame 14), it turns into the ground version: it fires 6 frames after you land and you can act much sooner.
-
-### Air vs landing
-| | In the air | Landing |
-|---|---|---|
-| Fires | frame 14 | 6 frames after landing |
-| Can act again | frame 53 | {g:~frame 22} |
-* So: Short hop and Zair right before you land
-* The plunger falls off and drops down: it keeps hitting for a while and hits people hanging on the ledge
-* It can't be reflected (counters still work)
-
-### Why it's his best move
-+ Safe and spammable: you can throw out a lot of them
-+ Good landing option: protects you from dash attacks and many projectiles
-+ Clanks with weak, fast attacks: a clank gives you so much time you can punish
-- Doesn't beat strong moves, and some characters just outrange it
-- {r:No good if they're right under you}: Air dodge instead
-
-### Combos
-| Zair -> | When |
-|---|---|
-| dash Uptilt -> UpB | {g:works on everyone}, best on floaties (Peach, Rosalina, Ness) |
-| dash grab -> Dthrow UpB | fast fallers. {r:Floaties can Air dodge out} |
-| Dash attack | anytime it hits close |
-| Fair / Dair / Bair | offstage: two hitboxes at once |
-
-### Neutral loop
-Short hop fireball -> Zair, over and over. Mix in Fair instead of the fireball, and a surprise Dash attack. That's the neutral of a top Luigi.
-
-## Neutral
+## Neutral and Zair
 > Fish for fireballs and grabs, space Fair -> Zair, Dtilt up close. Build habits in their play, then punish them.
 
 ### Fireball
@@ -150,23 +122,51 @@ Short hop fireball -> Zair, over and over. Mix in Fair instead of the fireball, 
 * From the ledge, fireball that hits -> Nair, Zair, tilts, jab, UpB at high %
 * It bounces off walls
 
-### Don't
-- {r:Approach every time}: if they camp, you don't have to go in. Fireball and Zair until it's your turn
-- {r:Rely on grab}: people respect it and jump around it. Use it as a mix-up or to catch landings
+### Common mistakes
+- {r:Approaching every time}: if they camp, you don't have to go in. Fireball and Zair until it's your turn
+- {r:Not using fireball and Zair enough}: they find your openings
+- {r:Relying on grab}: people respect it and jump around it. Use it as a mix-up or to catch landings
 * Close up: Fair or Dair -> Nair, Upair, Bair or Cyclone are mix-ups, but the first hit is often punished before the second
 
-### Parry
-* Parry lets you punish moves that are safe on shield: Dash attack after a parry, UpB on a parried R.O.B. Nair
+### Zair
+> Press grab in the air: Luigi shoots the plunger. If you **land before it comes out** (frame 14), it turns into the ground version: it fires 6 frames after you land and you can act much sooner.
+
+### Zair: Air vs landing
+| | In the air | Landing |
+|---|---|---|
+| Fires | frame 14 | 6 frames after landing |
+| Can act again | frame 53 | {g:~frame 22} |
+* So: Short hop and Zair right before you land
+* The plunger falls off and drops down: it keeps hitting for a while and hits people hanging on the ledge
+* It can't be reflected (counters still work)
+
+### Zair: Why it's his best move
++ Safe and spammable: you can throw out a lot of them
++ Good landing option: protects you from dash attacks and many projectiles
++ Clanks with weak, fast attacks: a clank gives you so much time you can punish
+- Doesn't beat strong moves, and some characters just outrange it
+- {r:No good if they're right under you}: Air dodge instead
+
+### Zair: Combos
+| Zair -> | When |
+|---|---|
+| dash Uptilt -> UpB | {g:works on everyone}, best on floaties (Peach, Rosalina, Ness) |
+| dash grab -> Dthrow UpB | fast fallers. {r:Floaties can Air dodge out} |
+| Dash attack | anytime it hits close |
+| Fair / Dair / Bair | offstage: two hitboxes at once |
+
+### Neutral loop
+Short hop fireball -> Zair, over and over. Mix in Fair instead of the fireball, and a surprise Dash attack. That's the neutral of a top Luigi.
 
 ## Grab and Dthrow
 > Tether grab: frame 14, dash 16, pivot 17. Dthrow (about 3% + 3%) sends them up and you can act as soon as you land. Best Dthrow in the game.
 
 | % | Dthrow -> |
 |---|---|
-| {p:0%} | [zero to death](#luigi/6) |
+| {p:0%} | [zero to death](#luigi/5) |
 | {p:7–18%} | PCF (below) |
 | {p:~30%} | wait, then react to their DI: about 42% damage |
-| {p:~60–110%} | UpB (by DI, see [Kill confirms](#luigi/8)) |
+| {p:~60–110%} | UpB (by DI, see [Kill confirms](#luigi/6)) |
 | {p:120%+} | Cyclone (DI in or none), Bair (DI out) |
 
 ### PCF combo
@@ -206,7 +206,8 @@ Named by the Luigi Discord. When they're not in tumble yet ({p:~12%} on Corrin, 
 | has rage, or SDI is strong | take the safe 60–80% instead |
 * Mess up? Change plans and take the damage
 
-## Combos by %
+## Combos and kill confirms
+### Combos by %
 | % | Combo |
 |---|---|
 | {p:0%} | Dtilt -> Dsmash (25%) |
@@ -219,7 +220,7 @@ Named by the Luigi Discord. When they're not in tumble yet ({p:~12%} on Corrin, 
 * Rising Upair hits tall characters (R.O.B., Sephiroth) easily: Upair -> Upair or Upair -> Nair
 * Stale moves: the same kill confirm twice in a row may not work
 
-## Kill confirms
+### Kill confirms
 > Luigi can kill from almost any hit. Numbers are on mid-weights like Corrin; heavier = later.
 
 | Confirm | % |
@@ -255,33 +256,49 @@ Named by the Luigi Discord. When they're not in tumble yet ({p:~12%} on Corrin, 
 * DI out: jump back Bair (more reliable than Cyclone, even at {p:135%})
 * On a platform, or low-ceiling stages (Smashville, Pokémon Stadium 2, Final Destination), Dthrow Cyclone kills earlier
 
-## Cyclone
+## Recovery and Cyclone
+> His recovery is bad. Make it back without SideB if you can.
+
+### Plan
+* Save your Double jump: recover low and Double jump late as a mix-up
+* Low: drift in, Double jump, UpB
+* Common mistake: never going high. {g:Sometimes go high}: burn the Double jump early, fireball, grab the ledge. Few characters can reach you up there
+* Double jump while charging SideB: big boost upward
+
+### Green Missile (SideB)
+* Smash the stick sideways and press special: goes further than holding sideways first
+* Common mistake: {r:SideB next to the stage}: drift in and UpB instead. SideB close is slow and predictable
+* SideB far away is fine, and a mix-up
+* Too far into the wall = you get stuck. 50/50 to tech
+* Misfire: about 1 in 10. Goes much further (and {k:kills} in neutral), but can send you under the stage
+
+### Fireballs offstage
+* One fireball while recovering is fine
+* Common mistake: {r:fireball after fireball} = they catch on and come out to kill you
+
+### Landing
+* Bad air speed = few ways to land: Cyclone, fastfall Air dodge, B-reverse fireball, Zair
+* If those stop working: go to the ledge, don't keep trying to land
+* From the ledge: normal options, Double jump aerial, Double jump Cyclone, Double jump fireball, Zair drift in
+- {r:Get hit before landing = you're probably dead}
+
+### Cyclone
 | | Ground | Air |
 |---|---|---|
 | Invincible | frames 4–8 | {g:frames 1–7} |
 | Hits from | frame 10 | frame 10 |
 | On shield | {r:-40} | |
 
-### Combo breaker (air)
+### Cyclone: Combo breaker (air)
 Many "true" combos are 1 frame off, so air Cyclone gets you out. It also sucks them in.
 * **Time it:** press it when you see them jump at you (Pikachu double jumps for Fair -> Cyclone right then)
-* {r:Don't press it in a panic} when they fastfall away: easy to punish
+* Common mistake: {r:pressing it in a panic} when they fastfall away: easy to punish
 - Loses or trades with multi-hit moves: you are hittable on frames 8–9
 - Mashing adds little height. Under- or over-mashing near the ledge can get you killed
 
-### On the ground
+### Cyclone: On the ground
 * A desperate kill mix-up, not a combo breaker
 * At high % in ledge trap: drift-back aerial, then Cyclone on reaction. Beats getup, getup attack and roll, {r:not ledge jump}
-
-## Out of shield
-| Option | Use |
-|---|---|
-| Nair (6) | {g:fastest}, more range. Use it more than UpB |
-| UpB (8) | hard read, {k:kills}. {r:Miss = sourspot, hard punished} |
-| Upsmash (9) | catch landings, {k:kills} |
-| Bair (9) | {k:kills} vs ledge jumps |
-| grab (18) | {r:too slow} for most shield grabs |
-* Against safe, spaced moves: Parry, then Dash attack or UpB
 
 ## Ledge trap
 > Three rules: **condition** them (make them move), stay **safe**, **react** to what they pick.
@@ -300,6 +317,7 @@ Many "true" combos are 1 frame off, so air Cyclone gets you out. It also sucks t
 * {r:Don't run up and charge Upsmash}, don't spam the same option
 
 ### Mix it up
+* Common mistake: the same ledge trap every time. Change it up
 | Instead of | Try |
 |---|---|
 | Dtilt Dtilt Dtilt | Dtilt -> back off -> react |
@@ -327,53 +345,6 @@ Many "true" combos are 1 frame off, so air Cyclone gets you out. It also sucks t
 * Meet them where they will be when the special ends
 * UpBs with no hitbox (Rosalina, Pit, Duck Hunt): go out and hit them
 * Missed? Go back to ledge trap
-
-## Recovery
-> His recovery is bad. Make it back without SideB if you can.
-
-### Plan
-* Save your Double jump: recover low and Double jump late as a mix-up
-* Low: drift in, Double jump, UpB
-* {g:Sometimes go high}: burn the Double jump early, fireball, grab the ledge. Few characters can reach you up there
-* Double jump while charging SideB: big boost upward
-
-### Green Missile (SideB)
-* Smash the stick sideways and press special: goes further than holding sideways first
-* {r:Don't SideB next to the stage}: drift in and UpB instead. SideB close is slow and predictable
-* SideB far away is fine, and a mix-up
-* Too far into the wall = you get stuck. 50/50 to tech
-* Misfire: about 1 in 10. Goes much further (and {k:kills} in neutral), but can send you under the stage
-
-### Fireballs offstage
-* One fireball while recovering is fine
-* {r:Fireball after fireball} = they catch on and come out to kill you
-
-### Landing
-* Bad air speed = few ways to land: Cyclone, fastfall Air dodge, B-reverse fireball, Zair
-* If those stop working: go to the ledge, don't keep trying to land
-* From the ledge: normal options, Double jump aerial, Double jump Cyclone, Double jump fireball, Zair drift in
-- {r:Get hit before landing = you're probably dead}
-
-## Common mistakes
-From "Top 10 Mistakes that Luigi Players Make".
-
-### Disadvantage
-1. {r:SideB when you don't need it}: close to the stage, drift in and UpB
-2. Never recovering high: go high when the low path is dangerous (Mr. Game & Watch, Pikachu)
-3. {r:Panic Cyclone}: time it when they jump at you
-4. Too many fireballs offstage: one or none
-
-### Neutral
-5. Relying on grab: it should be a mix-up or a landing catch
-6. Approaching every time: camp them back with fireball and Zair
-7. Not using fireball and Zair enough
-
-### Defense
-8. UpB or grab out of shield: Nair is faster (frame 6) and has more range
-9. Not parrying: Parry opens up safe moves
-
-### Ledge trap
-10. Same ledge trap every time: see [Ledge trap](#luigi/11)
 
 ## Terms
 | Term | Meaning |
