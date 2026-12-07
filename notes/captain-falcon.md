@@ -13,7 +13,7 @@
 ### Quick stats
 | | |
 |---|---|
-| Weight | 104 (middleweight) |
+| Weight | 104 (heavy, same as Link) |
 | Run speed | 2.552 (2nd fastest, after Sonic 3.85) |
 | Jump squat | 3 frames |
 | Short hop | 34 frames in the air (24 with fastfall) |
@@ -60,7 +60,7 @@ Land a spaced Bair low on their shield, then:
 | {p:30–60%} | IDJ Upair -> Upair -> knee, Nair1 -> delayed aerial -> knee |
 | {p:60%+} | knee, Bair, Upsmash, Nair1 -> knee / Dair, Bthrow at the ledge |
 
-> **Falcon Punch (NB):** worst neutral special in the game. Use it on shield breaks. You can turn it around during the punch for more power
+> **Falcon Punch (NB):** strong but situational. Use it on shield breaks. You can turn it around during the punch for more power
 
 ## Move cheat sheet
 > **Startup** = frames until the move hits. **On shield** = frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish.
@@ -157,7 +157,7 @@ Land a spaced Bair low on their shield, then:
 * Nair2 alone can {k:kill} offstage when a Dair read is too risky
 
 ## Raptor Boost
-> SideB. Falcon runs forward; when he touches their hurtbox he stops and punches. **Heavy armor** on frames 1–5 of the punch.
+> SideB. Falcon runs forward; when he touches their hurtbox he stops and punches. **Armor** on frames 1–5 of the punch: any hit over {p:12%} (1v1) breaks through it.
 
 ### On the ground
 + Beats jabs, tilts and button mashing in your face: armor through them
@@ -186,7 +186,7 @@ Land a spaced Bair low on their shield, then:
 | Throw | Use |
 |---|---|
 | Dthrow | {g:main combo throw}: -> Nair, Upair, Bair, Dash attack, Ftilt. Guaranteed stuff stops around {p:40–50%} |
-| Upthrow | combo throw {p:0–30%}, forces an Air dodge: Short hop Upair covers it. {k:Kills} ~{p:150–160%} with rage |
+| Upthrow | combo throw {p:0–30%}, forces an Air dodge: Short hop Upair covers it. {k:Kills} ~{p:160–180%} |
 | Fthrow | tech chase at low % (if they DI down and away), positioning, {k:kill} at the ledge with rage |
 | Bthrow | {k:best kill throw}: kills ~{p:20–30%} earlier than the others |
 
