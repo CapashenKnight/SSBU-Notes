@@ -19,6 +19,7 @@ function showHome() {
   const items = data.characters.map((c) =>
     `<li><button data-go="${c.id}"><img class="av" src="img/fighters/${c.id}.webp" alt="" onerror="this.remove()">` +
     `<span>${esc(c.name)}</span><small>${c.pages.length} pages</small></button></li>`);
+  for (const x of data.extras || []) items.push(`<li><button data-go="${x.id}"><span>${esc(x.name)}</span><small>${x.pages.length} pages</small></button></li>`);
   items.push(`<li><button data-go="glossary">Glossary<small>${data.glossary.length} terms</small></button></li>`);
   $("view").innerHTML = `<ul class="list">${items.join("")}</ul>`;
 }
@@ -130,7 +131,7 @@ function showMatchup(c, slug) {
 
 function route() {
   const [id, page, slug] = location.hash.slice(1).split("/");
-  const c = data.characters.find((x) => x.id === id);
+  const c = data.characters.concat(data.extras || []).find((x) => x.id === id);
   if (c && page === "vs") showMatchup(c, slug);
   else if (c) showCharacter(c, (parseInt(page) || 1) - 1);
   else if (id === "glossary") showGlossary();

@@ -20,8 +20,15 @@ for f in files:
             slug, mname = [x.strip() for x in head.split(":", 1)]
             matchups[slug] = {"name": mname, "body": body.strip("\n")}
     chars.append({"id": f.stem, "name": name, "pages": pages, "matchups": matchups})
+# Extra page sets on the home screen next to the Glossary (e.g. Techniques): notes/extra/<id>.md, same format as a character.
+extras = []
+for f in sorted((root / "notes" / "extra").glob("*.md")):
+    text = f.read_text()
+    parts = re.split(r"^## (.+)$", text, flags=re.M)[1:]
+    extras.append({"id": f.stem, "name": re.search(r"^# (.+)$", text, re.M).group(1).strip(),
+                   "pages": [{"title": t.strip(), "body": b.strip("\n")} for t, b in zip(parts[::2], parts[1::2])], "matchups": {}})
 gloss = [l.split(" = ", 1) for l in (root / "notes" / "glossary.txt").read_text().splitlines() if " = " in l]
-out = json.dumps({"characters": chars, "glossary": gloss}, indent=1)
+out = json.dumps({"characters": chars, "extras": extras, "glossary": gloss}, indent=1)
 (root / "notes.json").write_text(out)
 files = ["index.html", "app.js", "style.css", "notes.json"]
 h = hashlib.sha1("".join((root / p).read_text() for p in files).encode()).hexdigest()[:8]
