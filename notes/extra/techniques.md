@@ -213,3 +213,75 @@ Source: [Turnaround + B-Reverse = Wavebounce (Sillintor)](https://www.youtube.co
 * Add dashes for distance and RAR for momentum. Build it one layer at a time
 
 Source: [Tapless IDJ](https://www.youtube.com/watch?v=MRCySeza-Zw)
+
+## ZAC
+> **Z-drop Aerial Catch.** Z-drop your item, then do an aerial that catches it again. You get to use aerials **and** keep the item. The most important item tech.
+
+### Why
+* Holding an item, attack = item toss. Z-drop is lagless (1 frame), and aerials can catch items during startup
+* Keep your own item (Link bombs, Diddy banana) while still fighting in the air
+* Hold their item to deny it without becoming predictable
+
+### Inputs
+1. In the air: grab to Z-drop, **let go of grab quickly**
+2. Aerial right away -> it catches the item
+| When | Works? |
+|---|---|
+| Peak of jump | {g:good, sets up falling aerials} |
+| Falling | {r:depends on character: falling fast = item can't keep up} |
+| Rising | {g:always, see IZAC} |
+* Floaty characters have it easier. Where the item drops depends on the animation
+
+### Mistakes
+| | |
+|---|---|
+| Stick or attack before the Z-drop | {r:item toss} |
+| Aerial before letting go of grab | {r:Zair (on characters that have one)} |
+
+### Tips
+* Aerial as soon as possible after the Z-drop always works, unless you fall too fast
+* You don't always need the aerial right away: catch window is often big, use it for spacing
+* You can skip the catch: Z-drop, falling aerial, grounded move, then catch it as it falls
+
+Source: [Purah's Items Part 2: ZAC, IZAC](https://www.youtube.com/watch?v=ifCJlUL9DC4)
+
+## IZAC
+> **Instant ZAC.** A ZAC done while rising, right after you jump. The most consistent version, because the item drops slightly above you.
+
+### Inputs
+1. Jump
+2. grab to Z-drop right away, let go of grab quickly
+3. Aerial right away -> catches the item on the way up
+* Same mistakes as ZAC: Z-drop **before** stick or attack, and let go of grab before the aerial
+
+### IZAC vs ZAC
+| | IZAC | ZAC |
+|---|---|---|
+| Done when | rising, right after Jump | peak of jump or falling |
+| Consistency | {g:always works} | {r:depends on character and fall speed} |
+| Good for | rising aerials, ledge | falling aerials, spacing |
+| Catch | right away | window often big: delay for spacing, or skip it |
+
+### Ledge IZAC
+1. Drop down + Jump
+2. Z-drop + aerial
+* Think of it as these 2 pairs, not "Jump -> aerial"
+* Get it consistent first, then shorten the gap between Jump and Z-drop
+
+Source: [Purah's Items Part 2: ZAC, IZAC](https://www.youtube.com/watch?v=ifCJlUL9DC4)
+
+## Item tech
+> Other item tricks that work for every character and item.
+### Tricks
+| Tech | How | Use |
+|---|---|---|
+| Instant item toss | grab an item (ground or air), throw it right away | surprise throw, grab has almost no lag |
+| Jump cancel toss | toss during the 3 frames of jump squat | slide + toss for extra momentum |
+| Dash attack cancel grab | Dash attack over the item, Jump in its first 3 frames, toss in the air | {g:pick up lingering items (banana, gyro) fast}. Stops or reverses momentum. {r:Hardest one} |
+* Dash attack cancel + grab during jump squat = Z-drop instead of a toss, then catch with an aerial
+* Very fast aerials (4 frame startup or less): catch window can extend 1 to 2 frames after hitting someone
+* Backwards toss turns you around in the air (other aerials, tether to ledge)
+* Bounce items off the ground and stage side for Ledge trap and Edgeguard
+* Mix with IRAR and other movement
+
+Source: [Purah's Items Part 2: ZAC, IZAC](https://www.youtube.com/watch?v=ifCJlUL9DC4)
