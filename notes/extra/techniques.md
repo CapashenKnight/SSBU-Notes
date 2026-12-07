@@ -254,6 +254,14 @@ Source: [Purah's Items Part 2: ZAC, IZAC](https://www.youtube.com/watch?v=ifCJlU
 3. Aerial right away -> catches the item on the way up
 * Same mistakes as ZAC: Z-drop **before** stick or attack, and let go of grab before the aerial
 
+### IZAC vs ZAC
+| | IZAC | ZAC |
+|---|---|---|
+| Done when | rising, right after Jump | peak of jump or falling |
+| Consistency | {g:always works} | {r:depends on character and fall speed} |
+| Good for | rising aerials, ledge | falling aerials, spacing |
+| Catch | right away | window often big: delay for spacing, or skip it |
+
 ### Ledge IZAC
 1. Drop down + Jump
 2. Z-drop + aerial
