@@ -409,6 +409,410 @@
    }
   },
   {
+   "id": "captain-falcon",
+   "name": "Captain Falcon",
+   "pages": [
+    {
+     "title": "Game plan",
+     "body": "+ Fastest runner in the game: you threaten from further away than almost anyone\n+ Explosive combos from Nair1, Upair, Dthrow and Raptor Boost (SideB), finished with the knee\n+ Strong kill moves: knee (Fair sweetspot), Bair, Upsmash, Dair spike\n+ Great Edgeguard: weak knee, Bair, Dair, footstool, reverse UpB\n- Easy to combo: big, falls fast\n- Bad Disadvantage: linear UpB recovery, you need mix-ups to make it back\n- Few safe moves on shield: Dash attack, Raptor Boost and Falcon Kick (DB) all lose to shield\n* **Rush down:** make them feel rushed so they commit early, then change your pace and punish the panic\n\n### Quick stats\n| | |\n|---|---|\n| Weight | 104 (middleweight) |\n| Run speed | 2.552 (fastest) |\n| Jump squat | 3 frames |\n| Short hop | 34 frames in the air (24 with fastfall) |\n| Full hop | 48 frames in the air (34 with fastfall) |\n| Fall speed | 1.865 (2.984 fastfall): very fast faller |\n\n### Specials\n| | | | |\n|---|---|---|---|\n| NB | Falcon Punch | SideB | Raptor Boost |\n| UpB | Falcon Dive | DB | Falcon Kick |\n\n### Burst range\nStand at the distance where Dash attack, Raptor Boost or Nair can reach them, then weave in and out of it.\n| They do | You do |\n|---|---|\n| shield | dash grab |\n| Short hop | Nair or Bair |\n| Full hop | Full hop Nair (low %), Short hop Upair (mid %), Bair (kill) |\n| land | catch the landing: Dash attack, Raptor Boost, grab |\n| roll away | Falcon Kick (only the start of the kick is strong) |\n* Lower-commitment options: dash jab or dash Ftilt\n* Dash Upsmash only beats Short hops and shields that drop. On a standing shield only hit 1 connects: {r:unsafe}\n\n### Spaced Bair on shield\nLand a spaced Bair low on their shield, then:\n1. shield and punish what they do\n2. dash away and whiff punish\n3. Full hop to dodge their ground answer\n4. another attack to stuff their option\n* Same idea with landing Dair, landing Upair, Nair1 or Nair2 low on shield (then jab1, jab2 as a mix-up)\n\n### By game phase\n| | |\n|---|---|\n| {ty:Neutral} | burst range, spaced Bair, Nair1 on shield, whiff punish with Dash attack and Raptor Boost |\n| {tg:Advantage} | Nair1 / Dthrow / Raptor Boost combos -> knee. Offstage: weak knee, Bair, Dair, footstool |\n| {tr:Disadvantage} | accept some hits, recover low, mix up UpB timing and drift |\n\n### Game plan by %\n| % | Go for |\n|---|---|\n| {p:0\u201330%} | Dthrow -> Nair or Upair, Nair1 -> anything, Raptor Boost -> aerials |\n| {p:30\u201360%} | IDJ Upair -> Upair -> knee, Nair1 -> delayed aerial -> knee |\n| {p:60%+} | knee, Bair, Upsmash, Nair1 -> knee / Dair, Bthrow at the ledge |\n\n> **Falcon Punch (NB):** worst neutral special in the game. Use it on shield breaks. You can turn it around during the punch for more power"
+    },
+    {
+     "title": "Move cheat sheet",
+     "body": "> **Startup** = frames until the move hits. **On shield** = frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish.\n\n| Move | Use | Startup | On shield |\n|---|---|---|---|\n| jab | fast get-off-me, run-up jab is a low-risk approach, jab3 {k:kills} late | 3 | jab1 -11, {r:jab3 -20} |\n| Ftilt | {g:favorite poke}: good range, angle up (anti-air) or down (vs crouching) | 7 | -14 / -13 |\n| Uptilt | anti-air into combos, tech chase. Foot intangible frames 14\u201317 | 14 | -11 |\n| Dtilt | ranged poke with power: high % only | 11 | -13 |\n| Dash attack | burst option, forces an Air dodge, late hit combos into aerials | 7 | -13 |\n| Fsmash | one of his worst moves: slow, use after a jab is blocked | 19 | {r:-27} |\n| Upsmash | {g:best smash}: huge hitbox, combos low %, {k:kills} with both hits | 22 | -17 / {g:-7 hit 2} |\n| Dsmash | covers both sides, rolls, tech chase, ledge | 19 / 29 | -19 / {g:-7 hit 2} |\n| Nair | {g:best move}: combo starter, Nair1 combos into everything | 7 | {g:-4} |\n| Fair (knee) | {k:main kill move}. Weak knee = Edgeguard tool | 14 | -10 / {r:-15 weak} |\n| Bair | spacing, {k:kills}, get-off-me, weak Bair -> Raptor Boost | 10 | {g:-5} |\n| Upair | combo and juggle tool, combos into itself and into knee | 7 | -6 |\n| Dair | {k:spike}, combo starter at mid %, beats low ground options | 16 | -7 |\n| NB | Falcon Punch: shield breaks only | 53 | {r:-28} |\n| SideB | Raptor Boost: {g:armor on the punch}, combos at every % | 5 (+armor punch) | {r:-12} |\n| UpB | Falcon Dive: out of shield, recovery, kill grab | 14 | \u2013 |\n| DB | Falcon Kick: burst read, {k:kills} with the first hit | 13 | {r:-41} |\n| grab | dash grab 9, pivot grab 10 (more range) | 6 | \u2013 |\n\n### Move tips\n* jab trick: press attack twice, then hold it. If jab2 hits, jab3 comes out by itself. If not, you stop after jab2 and can move\n* Don't hold jab into rapid jab: you stand still and get punished\n* Ftilt is good when you're not sure where they will be but want to cover space\n* Dtilt pushes an opponent who came back too high off the stage\n* Uptilt -> Dair -> Uptilt at the ledge can {k:kill}\n* Dash attack: they must Air dodge it, so read the Air dodge\n* Upsmash: low end lag, hard to whiff punish. Use it often\n* Dsmash after losing a stock: run at them and Dsmash, it covers standing, running and rolling behind you\n* Weak knee nudges people further offstage: {k:kills} recoveries like Mario, Marth, Lucina\n* Weak knee -> Nair as an Edgeguard\n* Dair sourspot sends to the side: rare, but an \"oops I win\"\n* Falcon Kick in the air is a landing mix-up. Offstage it is a suicide kill\n\n### Out of shield\n| Option | Frames |\n|---|---|\n| Nair | 10 |\n| Upair | 10 |\n| grab | 10 |\n| Drop shield | 11 |\n| Bair | 13 |\n| UpB | 14 |\n| jab | 14 |\n\n### Landing lag\n| Move | Landing lag |\n|---|---|\n| Nair | {g:7} |\n| Bair | 10 |\n| Upair | 10 |\n| Dair | 12 |\n| Fair | {r:18} |\n\n### Landing with no lag\n| Move | No landing lag from |\n|---|---|\n| Bair | frame 19 |\n| Upair | frame 24 |\n| Nair | frame 32 (or before frame 4) |\n| Dair | frame 39 |\n| Fair | frame 42 |"
+    },
+    {
+     "title": "Nair",
+     "body": "> Nair1 comes out on frame 7 and is {g:-4 on shield}. Your most common way to approach and start combos.\n\n### 4 ways to use it\n| How | Does |\n|---|---|\n| Short hop, Nair right away | catches their Short hops. {r:Unsafe on shield} |\n| Full hop Nair | catches their Full hops. Combos {p:20\u201340%}, then switch to Full hop Upair |\n| Short hop, delay Nair, fastfall | Nair2 hits low: {g:safe on shield}. Combos into dash grab, Dash attack, Raptor Boost; tech chase at mid % |\n| Jump, land with Nair1 only | {g:safe if low on shield}. Combos into anything |\n\n### Nair1 on shield, then\n* back away -> Nair1 again or anti-air\n* jab to beat fast defensive options\n* grab or UpB if they keep shielding\n* Shield break try: Nair1, Uptilt or jab1 + jab2, then drop with the knee\n\n### Nair1 follow-ups by %\n| % | Go for |\n|---|---|\n| {p:0%} | Nair1 combos into every aerial and smash: more Nair, Fair, Bair, Upsmash -> aerials |\n| {p:25%+} | Short hop, wait a moment, Nair1 or Upair -> IDJ aerials -> knee. **Delay your aerials** |\n| {p:50%} | {k:kill %}: Nair1 -> delayed aerial -> more aerials -> knee. Reverse Upair -> Bair |\n| {p:75%} | Nair1 -> knee, UpB or Dair: 2\u20133 hit {k:kill confirms} |\n| {p:100%} | Nair1 -> knee, Bair, UpB, Dair still work depending on rage and their DI |\n* Nair2 alone can {k:kill} offstage when a Dair read is too risky"
+    },
+    {
+     "title": "Raptor Boost",
+     "body": "> SideB. Falcon runs forward; when he touches their hurtbox he stops and punches. **Heavy armor** on frames 1\u20135 of the punch.\n\n### On the ground\n+ Beats jabs, tilts and button mashing in your face: armor through them\n+ Catch landings and movement: one of the best landing punishes in the game\n+ Combo starter at almost every %\n- {r:Whiff = big punish} (71 frames). On shield it is -12, but characters with short grabs or slow out of shield struggle to punish it\n* They can sometimes jump or dash out at the exact moment, but it is rare and not very punishable\n\n### Raptor Boost combos\n| They DI | You get |\n|---|---|\n| away | Dash Nair, send them offstage |\n| in / no DI | Short hop, slightly delayed aerial: the 2nd hit is always true |\n| any, mid % | IDJ Nair -> land Upair, or jump + IDJ + knee ({p:specific %}, easier vs slow Air dodges) |\n* Raptor Boost -> knee is not a true combo, but most characters have no option fast enough to escape it\n* At very high % it still sets up juggles and kills\n\n### In the air\n* {k:Strong spike} with the sweetspot: can kill at {p:0%} far offstage\n* Sourspot sends diagonally up instead\n* You can act soon after a hit. {r:If it misses offstage, you fall to your death}"
+    },
+    {
+     "title": "Grab and throws",
+     "body": "> grab 6, dash grab 9, pivot grab 10 (more range). Pummel 1.3%. One of the better grab games in the game.\n\n| Throw | Use |\n|---|---|\n| Dthrow | {g:main combo throw}: -> Nair, Upair, Bair, Dash attack, Ftilt. Guaranteed stuff stops around {p:40\u201350%} |\n| Upthrow | combo throw {p:0\u201330%}, forces an Air dodge: Short hop Upair covers it. {k:Kills} ~{p:150\u2013160%} with rage |\n| Fthrow | tech chase at low % (if they DI down and away), positioning, {k:kill} at the ledge with rage |\n| Bthrow | {k:best kill throw}: kills ~{p:20\u201330%} earlier than the others |\n\n### Dthrow by DI\n| They DI | You get |\n|---|---|\n| down and away | Dash attack |\n| anything else, under {p:30%} | Upair or Nair |\n| in (scared of Fthrow) | Upair or Bair |\n| away, {p:30%+} | dash Upair: may catch a Double jump, frame trap the Air dodge |\n* Upair catches their Double jump -> threaten UpB: a 50/50 for them. Sometimes they just accept the hit\n* Against characters where Dthrow follow-ups fall off early, use Upthrow"
+    },
+    {
+     "title": "IDJ Upair combo",
+     "body": "> The core: **IDJ Upair -> falling Upair -> knee**. Starters: Dthrow, Raptor Boost, Nair1, Short hop Upair + fastfall. How to IDJ: see [Techniques: IDJ](#techniques/7).\n\n### Two fastfall windows\n1. Before the 2nd Upair: fastfall, but not too low or you miss Upair's first frames (it starts sideways and swings up)\n2. After the 2nd Upair: fastfall **during the hitlag** of the 2nd Upair, not during its startup\n* Aerials stop a fastfall, so you may need both windows\n* The sooner you land after the 2nd Upair, the more time you have to start the knee\n\n### Height check\n* {r:Never launch them higher than your IDJ height} until the knee\n* After the first IDJ Upair, if they are at your height or higher: drop the knee, go to the backup\n* DI away mid-combo trades height for distance: good for you, you can cover the distance\n* Watch for Double jump rings: they gain height and break the knee. Send them offstage instead\n\n### Backup plan\n* Reverse UpB or Bair\n* Send them offstage and Edgeguard\n* At low % the two Upairs aren't true: expect them to press a button. An early 2nd fastfall keeps you safe from their mash"
+    },
+    {
+     "title": "Knee finishers",
+     "body": "> If they DI well, the usual Short hop or Full hop knee misses or gets the weak knee, and you get punished. Pick the finisher for their DI.\n\n| They DI | Finisher |\n|---|---|\n| none | Short hop or Full hop knee, moving forward or standing still |\n| down (low %) | wait a few % for a more vertical launch, or IDJ knee |\n| down (heavies, fast fallers) | Dthrow -> Nair1 -> SideB -> IDJ Upair -> Nair1 -> SideB -> knee |\n| down, near a platform | reverse IDJ combos, or Upair x3 if IDJ lands you too early |\n| away | **run-off platform knee**: counts as a full knee, more damage and knockback |\n| up or in at the last moment | drop-down platform knee: kills a bit earlier |\n| away, perfect DI | Short hop / Full hop knee usually miss: use IDJ knee |\n* Light characters can SDI out of the run-off knee: delay the falling Upair a little\n* Missed the platform: Nair1, run-off Upair -> knee"
+    },
+    {
+     "title": "Out of shield",
+     "body": "| Situation | Answer |\n|---|---|\n| they land right on your shield | footstool or Falcon Kick out of shield |\n| spaced aerial on shield, then they shield or Full hop | UpB: its huge hitbox beats both |\n| they land with an attack or spot dodge | {r:UpB misses and gets punished} |\n* UpB has more range if you start it slightly in the air: covers options from far away\n* UpB {k:kills}, and you can act out of it fast enough to keep chasing"
+    },
+    {
+     "title": "Ledge trap",
+     "body": "* Bair, dash away: beats every out of shield option\n* Bair, dash away, read their roll in or Full hop to center stage -> Full hop Bair\n* They stay put: jump in with Bair, or UpB (beats shield and jump, {r:loses to roll and spot dodge})\n* 2-frame: Dair or Dtilt, sends them low offstage for an Edgeguard\n* Dsmash at the ledge: covers predictable getups. Slightly charged, hit 2 is {g:safe on shield}\n* Fsmash: mostly after jab gets blocked\n* Falcon Kick after their regular getup: your hurtbox moves back before the kick"
+    },
+    {
+     "title": "Edgeguard",
+     "body": "| They recover | Use |\n|---|---|\n| high | Double jump Bair, Upair, Falcon Dive |\n| middle | Bair, knee, Raptor Boost (spike) |\n| low | Bair or Dair: makes them Air dodge or Double jump early |\n| no hitbox (e.g. Bowser Jr.) | ledge slip knee or Dair |\n\n### Tools\n* **Weak knee:** nudges them further out. Godlike vs average recoveries\n* **Footstool:** frame 1, unreactable because you fall so fast. Forces them into options you can punish\n* **Reverse UpB:** after your aerials miss, UpB back toward the stage to catch them coming in\n* **2-frame:** crouch ledge slip -> knee or Dair. On reaction you can 2-frame Palutena's teleport with the knee\n* Ledge slip also works for ledge jumps. See [Techniques](#techniques)\n* Great recoveries (Jigglypuff): don't chase. Ledge trap with Dtilt, 2-frame Dair, safe Bair offstage then Double jump back\n\n> It's not about hitting them, it's about showing them they'll get hit if they go there. Watch where they go instead, and punish it next time."
+    },
+    {
+     "title": "Recovery",
+     "body": "> Bad UpB, but lots of mix-ups. If you read how they edgeguard, you can almost always get back.\n\n### Mix-ups\n* Delay UpB a little, or a lot\n* Recover high, then drift into the ledge\n* Hold down to not grab the ledge, then grab it later\n* Read their aerial timing: Raptor Boost them\n* Throw out an aerial on purpose, then fastfall past them to the ledge\n* Wall jump on walled stages\n* Recover extra low, then reverse UpB\n* UpB can grab them for a kill\n\n### Disadvantage\n- {r:Predictable UpB gets stuffed out, or they let you grab them and punish}\n* Falcon Kick in the air stalls you and lifts you a little. {r:Very punishable if shielded or missed}\n* Accept that juggles will hurt. Focus on getting back, not escaping every hit"
+    },
+    {
+     "title": "Terms",
+     "body": "| Term | Meaning |\n|---|---|\n| Knee | Fair sweetspot (the {k:kill} hit). Weak knee = the sourspot |\n| IDJ | instant double jump: jump, then jump again right away. See [Techniques](#techniques/7) |\n| Attack cancel | fastest way to buffer aerials. See [Techniques](#techniques/3) |\n| Gentleman | jab1, jab2, jab3 without going into rapid jab |\n| Burst option | fast long-range move from a run: Dash attack, Raptor Boost, Nair |\n| 2-frame | hitting them in the 2 frames after they grab the ledge, before invincibility |\n| Footstool | jump on their head: Jump while touching them in the air |\n| DI | holding a direction when hit to change where you fly |\n| SDI | tapping a direction during a multi-hit to slide out of it |\n| Ledge slip | crouch off the ledge to drop down fast |"
+    },
+    {
+     "title": "Matchup tierlist",
+     "body": "> Captain Falcon's win rate vs each character (start.gg tournament sets, last 12 months, updated Dec 5, 2026). Overall: **47%**.\n> Tap a portrait for that matchup's tips.\n\n### {tg:Good} 55%+ (10)\n@ Dark Pit | {g:61%} | img/fighters/dark-pit.webp | #captain-falcon/vs/dark-pit\n@ Little Mac | {g:59%} | img/fighters/little-mac.webp | #captain-falcon/vs/little-mac\n@ Piranha Plant | {g:58%} | img/fighters/piranha-plant.webp | #captain-falcon/vs/piranha-plant\n@ Incineroar | {g:57%} | img/fighters/incineroar.webp | #captain-falcon/vs/incineroar\n@ Bowser | {g:57%} | img/fighters/bowser.webp | #captain-falcon/vs/bowser\n@ Lucario | {g:57%} | img/fighters/lucario.webp | #captain-falcon/vs/lucario\n@ Lucina | {g:56%} | img/fighters/lucina.webp | #captain-falcon/vs/lucina\n@ Villager | {g:56%} | img/fighters/villager.webp | #captain-falcon/vs/villager\n@ Pyra / Mythra | {g:55%} | img/fighters/pyra-mythra.webp | #captain-falcon/vs/pyra-mythra\n@ Corrin | {g:55%} | img/fighters/corrin.webp | #captain-falcon/vs/corrin\n\n### {ty:Even} 46\u201354% (40)\n@ Joker | 54% | img/fighters/joker.webp | #captain-falcon/vs/joker\n@ King K. Rool | 54% | img/fighters/king-k-rool.webp | #captain-falcon/vs/king-k-rool\n@ Sora | 54% | img/fighters/sora.webp | #captain-falcon/vs/sora\n@ Marth | 54% | img/fighters/marth.webp | #captain-falcon/vs/marth\n@ Kirby | 53% | img/fighters/kirby.webp | #captain-falcon/vs/kirby\n@ Cloud | 52% | img/fighters/cloud.webp | #captain-falcon/vs/cloud\n@ Terry | 52% | img/fighters/terry.webp | #captain-falcon/vs/terry\n@ Link | 52% | img/fighters/link.webp | #captain-falcon/vs/link\n@ Mewtwo | 52% | img/fighters/mewtwo.webp | #captain-falcon/vs/mewtwo\n@ Chrom | 52% | img/fighters/chrom.webp | #captain-falcon/vs/chrom\n@ Richter | 51% | img/fighters/richter.webp | #captain-falcon/vs/richter\n@ Daisy | 51% | img/fighters/daisy.webp | #captain-falcon/vs/daisy\n@ Bayonetta | 50% | img/fighters/bayonetta.webp | #captain-falcon/vs/bayonetta\n@ Ganondorf | 50% | img/fighters/ganondorf.webp | #captain-falcon/vs/ganondorf\n@ Byleth | 50% | img/fighters/byleth.webp | #captain-falcon/vs/byleth\n@ Zero Suit Samus | 50% | img/fighters/zero-suit-samus.webp | #captain-falcon/vs/zero-suit-samus\n@ Pikachu | 50% | img/fighters/pikachu.webp | #captain-falcon/vs/pikachu\n@ Dr. Mario | 50% | img/fighters/dr-mario.webp | #captain-falcon/vs/dr-mario\n@ Pit | 50% | img/fighters/pit.webp | #captain-falcon/vs/pit\n@ Duck Hunt | 50% | img/fighters/duck-hunt.webp | #captain-falcon/vs/duck-hunt\n@ Sephiroth | 49% | img/fighters/sephiroth.webp | #captain-falcon/vs/sephiroth\n@ Zelda | 49% | img/fighters/zelda.webp | #captain-falcon/vs/zelda\n@ Young Link | 49% | img/fighters/young-link.webp | #captain-falcon/vs/young-link\n@ Shulk | 49% | img/fighters/shulk.webp | #captain-falcon/vs/shulk\n@ Wolf | 48% | img/fighters/wolf.webp | #captain-falcon/vs/wolf\n@ Mr. Game & Watch | 48% | img/fighters/mr-game-and-watch.webp | #captain-falcon/vs/mr-game-and-watch\n@ Hero | 48% | img/fighters/hero.webp | #captain-falcon/vs/hero\n@ Inkling | 48% | img/fighters/inkling.webp | #captain-falcon/vs/inkling\n@ Wii Fit Trainer | 48% | img/fighters/wii-fit-trainer.webp | #captain-falcon/vs/wii-fit-trainer\n@ Toon Link | 48% | img/fighters/toon-link.webp | #captain-falcon/vs/toon-link\n@ Ike | 48% | img/fighters/ike.webp | #captain-falcon/vs/ike\n@ Mii Swordfighter | 48% | img/fighters/mii-swordfighter.webp | #captain-falcon/vs/mii-swordfighter\n@ Roy | 47% | img/fighters/roy.webp | #captain-falcon/vs/roy\n@ Ken | 47% | img/fighters/ken.webp | #captain-falcon/vs/ken\n@ Isabelle | 47% | img/fighters/isabelle.webp | #captain-falcon/vs/isabelle\n@ Meta Knight | 47% | img/fighters/meta-knight.webp | #captain-falcon/vs/meta-knight\n@ Sheik | 47% | img/fighters/sheik.webp | #captain-falcon/vs/sheik\n@ Dark Samus | 47% | img/fighters/dark-samus.webp | #captain-falcon/vs/dark-samus\n@ Palutena | 46% | img/fighters/palutena.webp | #captain-falcon/vs/palutena\n@ Fox | 46% | img/fighters/fox.webp | #captain-falcon/vs/fox\n\n### {tr:Hard} 45% or less (35)\n@ Yoshi | {r:45%} | img/fighters/yoshi.webp | #captain-falcon/vs/yoshi\n@ Samus | {r:45%} | img/fighters/samus.webp | #captain-falcon/vs/samus\n@ Bowser Jr. | {r:45%} | img/fighters/bowser-jr.webp | #captain-falcon/vs/bowser-jr\n@ Jigglypuff | {r:45%} | img/fighters/jigglypuff.webp | #captain-falcon/vs/jigglypuff\n@ Robin | {r:45%} | img/fighters/robin.webp | #captain-falcon/vs/robin\n@ Ryu | {r:45%} | img/fighters/ryu.webp | #captain-falcon/vs/ryu\n@ Pichu | {r:45%} | img/fighters/pichu.webp | #captain-falcon/vs/pichu\n@ Simon | {r:45%} | img/fighters/simon.webp | #captain-falcon/vs/simon\n@ Kazuya | {r:44%} | img/fighters/kazuya.webp | #captain-falcon/vs/kazuya\n@ Ness | {r:44%} | img/fighters/ness.webp | #captain-falcon/vs/ness\n@ Falco | {r:44%} | img/fighters/falco.webp | #captain-falcon/vs/falco\n@ Mario | {r:44%} | img/fighters/mario.webp | #captain-falcon/vs/mario\n@ Greninja | {r:44%} | img/fighters/greninja.webp | #captain-falcon/vs/greninja\n@ Banjo & Kazooie | {r:44%} | img/fighters/banjo.webp | #captain-falcon/vs/banjo\n@ Ridley | {r:44%} | img/fighters/ridley.webp | #captain-falcon/vs/ridley\n@ King Dedede | {r:43%} | img/fighters/king-dedede.webp | #captain-falcon/vs/king-dedede\n@ Mega Man | {r:43%} | img/fighters/mega-man.webp | #captain-falcon/vs/mega-man\n@ Ice Climbers | {r:43%} | img/fighters/ice-climbers.webp | #captain-falcon/vs/ice-climbers\n@ Rosalina | {r:43%} | img/fighters/rosalina.webp | #captain-falcon/vs/rosalina\n@ Donkey Kong | {r:42%} | img/fighters/donkey-kong.webp | #captain-falcon/vs/donkey-kong\n@ Diddy Kong | {r:42%} | img/fighters/diddy-kong.webp | #captain-falcon/vs/diddy-kong\n@ Mii Brawler | {r:42%} | img/fighters/mii-brawler.webp | #captain-falcon/vs/mii-brawler\n@ Pac-Man | {r:42%} | img/fighters/pac-man.webp | #captain-falcon/vs/pac-man\n@ Olimar | {r:42%} | img/fighters/olimar.webp | #captain-falcon/vs/olimar\n@ R.O.B. | {r:41%} | img/fighters/rob.webp | #captain-falcon/vs/rob\n@ Steve | {r:41%} | img/fighters/steve.webp | #captain-falcon/vs/steve\n@ Sonic | {r:41%} | img/fighters/sonic.webp | #captain-falcon/vs/sonic\n@ Wario | {r:41%} | img/fighters/wario.webp | #captain-falcon/vs/wario\n@ Peach | {r:41%} | img/fighters/peach.webp | #captain-falcon/vs/peach\n@ Snake | {r:40%} | img/fighters/snake.webp | #captain-falcon/vs/snake\n@ Min Min | {r:40%} | img/fighters/min-min.webp | #captain-falcon/vs/min-min\n@ Pok\u00e9mon Trainer | {r:40%} | img/fighters/pokemon-trainer.webp | #captain-falcon/vs/pokemon-trainer\n@ Lucas | {r:40%} | img/fighters/lucas.webp | #captain-falcon/vs/lucas\n@ Mii Gunner | {r:38%} | img/fighters/mii-gunner.webp | #captain-falcon/vs/mii-gunner\n@ Luigi | {r:37%} | img/fighters/luigi.webp | #captain-falcon/vs/luigi"
+    },
+    {
+     "title": "Sources",
+     "body": "1. [Fatality's Buffed Falcon Guide](https://www.youtube.com/watch?v=NbAATz22f0k)\n2. [Smash Ultimate: Art of Falcon](https://www.youtube.com/watch?v=xzE8m7gAs7E)\n3. [Dart Feld's Captain Falcon Knee Finisher Guide](https://www.youtube.com/watch?v=T9hAIHSYyAs)\n4. [Week of Falcon Buffs Day 1: Flat IDJ Combo Guide](https://www.youtube.com/watch?v=dZ6PB0rXSuc)\n5. [In Depth Guide for Captain Falcon's Nair 1](https://www.youtube.com/watch?v=kf2n5ImjuVQ)\n6. [Captain Falcon matchup chart and tips (smashmatchup.com)](https://smashmatchup.com/m/captain_falcon)\n7. [Captain Falcon frame data (ultimateframedata.com)](https://ultimateframedata.com/captain_falcon)\n8. Home screen sprite: costume 2 render (red helmet, black suit) from smashbros.com\n\n### Color key\n{tg:safe / good} {tr:unsafe / risky} {tk:kill} {tp:percent}"
+    }
+   ],
+   "matchups": {
+    "dark-pit": {
+     "name": "Dark Pit",
+     "body": "> {tg:Good} Falcon wins **61%** (71\u201346 in 117 sets)\n> Best stage: Small Battlefield at {p:73%} (8\u20133 in 11 games) (small sample)\n\n### Do\n+ His recovery is slow and easy to read: go out and hit him with Bair or Dair\n+ Run speed beats his arrows: close the gap and Nair his shield\n+ Upair juggles him: he has no fast way down\n\n### Watch out\n- His Electroshock Arm (SideB) kills early at the ledge: don't roll in front of him"
+    },
+    "little-mac": {
+     "name": "Little Mac",
+     "body": "> {tg:Good} Falcon wins **59%** (260\u2013179 in 439 sets)\n> Best stage: Small Battlefield at {p:67%} (35\u201317 in 52 games)\n\n### Do\n+ Get him off stage: his recovery is terrible and any Nair or Bair can take the stock\n+ Fight him in the air: Upair and Nair under him, he can't contest\n+ Wait for his ground moves to whiff, then Dash attack\n\n### Watch out\n- His ground moves are fast (Dtilt frame 3): don't dash around in front of him\n- Full KO Punch beats everything: jump or shield, never trade"
+    },
+    "piranha-plant": {
+     "name": "Piranha Plant",
+     "body": "> {tg:Good} Falcon wins **58%** (129\u201395 in 224 sets)\n> Best stage: Small Battlefield at {p:77%} (10\u20133 in 13 games) (small sample)\n\n### Do\n+ Plant is slow: run in and out and punish its spiky moves\n+ Edgeguard: its UpB is slow and goes straight up, hit it from the side\n+ Grab it when it hides behind Ptooie or Long-Stem Strike\n\n### Watch out\n- Ptooie (NB) ball covers the air above: don't jump into it\n- Its Dsmash and Fsmash hit hard: don't roll into them"
+    },
+    "incineroar": {
+     "name": "Incineroar",
+     "body": "> {tg:Good} Falcon wins **57%** (320\u2013240 in 560 sets)\n> Best stage: Small Battlefield at {p:74%} (23\u20138 in 31 games)\n\n### Do\n+ Edgeguard: Cross Chop (UpB) goes almost straight up and has big ending lag\n+ He is slow: dash dance outside his range, punish whiffs with Dash attack or grab\n+ Juggle with Upair: his landing options are weak\n\n### Watch out\n- His command grab (SideB) and Revenge (DB) punish predictable approaches\n- Don't get grabbed at the ledge: his throws kill early"
+    },
+    "bowser": {
+     "name": "Bowser",
+     "body": "> {tg:Good} Falcon wins **57%** (269\u2013205 in 474 sets)\n> Best stage: Kalos at {p:75%} (6\u20132 in 8 games) (small sample)\n\n### Do\n+ Bowser is big: every combo and Nair string hits him\n+ Upair juggles: few safe ways down for him\n+ The knee is the finisher: he is heavy, so wait for a clean sweetspot\n\n### Watch out\n- His UpB out of shield is fast: don't land on his shield\n- Flying Slam (SideB) command grab near the ledge kills: keep space"
+    },
+    "lucario": {
+     "name": "Lucario",
+     "body": "> {tg:Good} Falcon wins **57%** (85\u201364 in 149 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:50%} (5\u20135 in 10 games) (small sample)\n\n### Do\n+ Take stocks early: Aura makes him stronger the more damage he has\n+ Edgeguard Extreme Speed: it is slow to start and easy to read\n+ Pressure his landing: he falls slowly\n\n### Watch out\n- Don't give him free {p:%}: a high-% Lucario kills you very early\n- Respect his Dtilt and Fsmash range"
+    },
+    "lucina": {
+     "name": "Lucina",
+     "body": "> {tg:Good} Falcon wins **56%** (129\u2013100 in 229 sets)\n> Best stage: Small Battlefield at {p:54%} (7\u20136 in 13 games) (small sample)\n\n### Do\n+ Run speed lets you whiff punish her: stay just outside sword range\n+ Upair juggles her, she has no great way down\n+ Edgeguard her UpB from the side\n\n### Watch out\n- Her sword clips you if you turn around in her range\n- Her Dolphin Slash (UpB) out of shield is fast: space your aerials on shield"
+    },
+    "villager": {
+     "name": "Villager",
+     "body": "> {tg:Good} Falcon wins **56%** (48\u201338 in 86 sets)\n> Best stage: Small Battlefield at {p:60%} (6\u20134 in 10 games) (small sample)\n\n### Do\n+ Run past Lloid Rocket and slingshot shots, then go in\n+ Her grab is slow: shield her moves and punish with Nair or grab\n+ Hit her off stage: the balloons (UpB) are easy to pop and juggle\n\n### Watch out\n- Don't SideB or DB near the ledge: Fsmash (bowling ball) catches you\n- Pocket (NB) can steal Falcon Punch"
+    },
+    "pyra-mythra": {
+     "name": "Pyra / Mythra",
+     "body": "> {tg:Good} Falcon wins **55%** (303\u2013246 in 549 sets)\n> Best stage: Battlefield at {p:57%} (8\u20136 in 14 games) (small sample)\n\n### Do\n+ Pyra is slow: rush her down and get grabs\n+ Edgeguard Pyra: her UpB is linear, Dair or Bair it\n+ Mythra is light: knee and Upsmash kill early\n\n### Watch out\n- Mythra is fast and her Foresight (DB) punishes reads: don't just guess dodges\n- Pyra's sword moves kill early at the ledge"
+    },
+    "corrin": {
+     "name": "Corrin",
+     "body": "> {tg:Good} Falcon wins **55%** (133\u2013107 in 240 sets)\n> Best stage: Hollow Bastion at {p:67%} (6\u20133 in 9 games) (small sample)\n\n### Do\n+ Edgeguard: Dragon Ascent (UpB) is linear, Dair hits it after the start\n+ Get under her: Upair juggles\n+ Punish badly spaced Fair on shield with Nair out of shield\n\n### Watch out\n- Counter Surge (DB): don't throw out big moves like Falcon Punch on reaction\n- Dragon Fang Shift (SideB) pins you: don't roll a lot"
+    },
+    "joker": {
+     "name": "Joker",
+     "body": "> {ty:Even} Falcon wins **54%** (373\u2013321 in 694 sets)\n> Best stage: Final Destination at {p:75%} (6\u20132 in 8 games) (small sample)\n\n### Do\n+ Kill him before Arsene comes out when you can\n+ Juggle with Upair: Joker has weak landing options without Arsene\n+ Punish Wings of Rebellion (UpB) late, after the start\n\n### Watch out\n- Joker's Bair edgeguards your straight UpB: recover high or mix it up\n- Watch Dtilt and Fair: they start his combos"
+    },
+    "king-k-rool": {
+     "name": "King K. Rool",
+     "body": "> {ty:Even} Falcon wins **54%** (258\u2013217 in 475 sets)\n> Best stage: Town and City at {p:73%} (11 games) (small sample)\n\n### Do\n+ Huge hurtbox: all your combos work on him\n+ Edgeguard his propeller (UpB) from above with Dair\n+ Grab often: grabs go through his belly armor\n\n### Watch out\n- Belly armor eats your Nair and Dash attack: grab instead\n- Crown (SideB) and Blunderbuss (NB) control the ground: jump over them carefully"
+    },
+    "sora": {
+     "name": "Sora",
+     "body": "> {ty:Even} Falcon wins **54%** (167\u2013141 in 308 sets)\n> Best stage: Small Battlefield at {p:53%} (19\u201317 in 36 games)\n\n### Do\n+ Sora is light: knee and Upsmash kill early\n+ Use run speed to get in, he is floaty and easy to juggle with Upair\n+ Edgeguard his recovery from below with Upair or Dair from above\n\n### Watch out\n- His counter (DB) catches Falcon Punch and Falcon Kick: don't throw them out blindly\n- His air dodges and floaty jumps make your combos drop: stay patient"
+    },
+    "marth": {
+     "name": "Marth",
+     "body": "> {ty:Even} Falcon wins **54%** (78\u201366 in 144 sets)\n> Best stage: Small Battlefield at {p:100%} (9 games) (small sample)\n\n### Do\n+ Upair juggles him: he is tall and falls at medium speed\n+ Run in after his sword whiffs, stay out of tipper range\n+ Edgeguard his UpB from the side\n\n### Watch out\n- Tipper Fsmash kills early: don't roll near him\n- His sword clips you when you turn around in range"
+    },
+    "kirby": {
+     "name": "Kirby",
+     "body": "> {ty:Even} Falcon wins **53%** (195\u2013171 in 366 sets)\n> Best stage: Town and City at {p:67%} (8\u20134 in 12 games) (small sample)\n\n### Do\n+ Kirby is light: Upsmash and knee kill early\n+ He is slow in the air: go in and out, then punish\n+ Edgeguard: he has many jumps but Final Cutter (UpB) is easy to hit\n\n### Watch out\n- Kirby can inhale you off the ledge or intercept Falcon Dive with jumps\n- His Dtilt and spot dodge are hard to hit: be patient"
+    },
+    "cloud": {
+     "name": "Cloud",
+     "body": "> {ty:Even} Falcon wins **52%** (334\u2013309 in 643 sets)\n> Best stage: Small Battlefield at {p:65%} (43 games)\n\n### Do\n+ Edgeguard hard: without Limit his UpB is short, Dair or Bair him\n+ Dash grab into Dthrow combos at low %\n+ Punish Climhazzard (UpB) landing with Upsmash\n\n### Watch out\n- Cloud's Bair and Fair outrange you: dash back, then punish\n- Limit Cross Slash and Limit UpB kill: don't give him free Limit charge"
+    },
+    "terry": {
+     "name": "Terry",
+     "body": "> {ty:Even} Falcon wins **52%** (309\u2013281 in 590 sets)\n> Best stage: Battlefield at {p:60%} (6\u20134 in 10 games) (small sample)\n\n### Do\n+ Hunt him off stage: his recovery is exploitable\n+ Kill him before 100%: past 100% his super moves come out\n+ Juggle him with Upair: he is heavy and falls fast\n\n### Watch out\n- At 100% he gets Power Geyser / Buster Wolf: respect his supers\n- His Burn Knuckle and Crack Shoot punish laggy moves"
+    },
+    "link": {
+     "name": "Link",
+     "body": "> {ty:Even} Falcon wins **52%** (170\u2013157 in 327 sets)\n> Best stage: Hollow Bastion at {p:70%} (7\u20133 in 10 games) (small sample)\n\n### Do\n+ Run through his projectiles: go in when the bomb or boomerang is out\n+ Edgeguard: his UpB recovery is short, hit him from the side\n+ Fight him close: his ground moves are slow\n\n### Watch out\n- Bomb explosions can break your combo and juggle you\n- Don't let him camp: keep pressure on"
+    },
+    "mewtwo": {
+     "name": "Mewtwo",
+     "body": "> {ty:Even} Falcon wins **52%** (112\u2013103 in 215 sets)\n> Best stage: Small Battlefield at {p:52%} (21 games)\n\n### Do\n+ Mewtwo is light and has a big hurtbox: combos and knees kill early\n+ Run in when he charges Shadow Ball\n+ Juggle with Upair: he is floaty\n\n### Watch out\n- Shadow Ball (NB) forces air dodges: don't jump in carelessly\n- Confusion (SideB) reflects and turns you around"
+    },
+    "chrom": {
+     "name": "Chrom",
+     "body": "> {ty:Even} Falcon wins **52%** (50\u201347 in 97 sets)\n> Best stage: Small Battlefield at {p:46%} (13 games) (small sample)\n\n### Do\n+ Edgeguard: Soaring Slash (UpB) has no recovery height, Dair it from above\n+ Upair juggles: he has a weak landing\n+ Punish dropped shields with Nair\n\n### Watch out\n- Don't land on his shield: his UpB out of shield is fast\n- His sword clips you on turnarounds"
+    },
+    "richter": {
+     "name": "Richter",
+     "body": "> {ty:Even} Falcon wins **51%** (55\u201353 in 108 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:69%} (9\u20134 in 13 games) (small sample)\n\n### Do\n+ Go off stage and hit him before he uses his jump\n+ Run past the axes and holy water, then pressure\n+ Upair juggles him\n\n### Watch out\n- His UpB out of shield punishes badly spaced aerials\n- Whip (Fsmash / Fair) outranges you: don't walk into it"
+    },
+    "daisy": {
+     "name": "Daisy",
+     "body": "> {ty:Even} Falcon wins **51%** (37\u201336 in 73 sets)\n\n### Do\n+ Edgeguard her: her UpB is slow, Dair from above\n+ Shield her turnips, then run in\n+ Upair juggles her floaty fall\n\n### Watch out\n- Her float lets her land at odd times: watch, then punish"
+    },
+    "bayonetta": {
+     "name": "Bayonetta",
+     "body": "> {ty:Even} Falcon wins **50%** (179\u2013177 in 356 sets)\n> Best stage: Town and City at {p:80%} (10 games) (small sample)\n\n### Do\n+ Get her off stage: she is light and dies early to knee and Bair\n+ Shield or spot dodge her early combo moves (SideB, UpB), then punish\n+ Get out of her combos early: tech or air dodge out\n\n### Watch out\n- Witch Time (DB) slows you if you hit it: don't use slow single hits\n- Her ladder combos kill you early: don't get hit by her UpB"
+    },
+    "ganondorf": {
+     "name": "Ganondorf",
+     "body": "> {ty:Even} Falcon wins **50%** (171\u2013168 in 339 sets)\n> Best stage: Small Battlefield at {p:74%} (42 games)\n\n### Do\n+ He is very slow: run circles around him and punish whiffs\n+ Edgeguard: his UpB recovery is weak, Dair kills\n+ Juggle with Upair: no good landing options\n\n### Watch out\n- His moves kill very early: never trade hits"
+    },
+    "byleth": {
+     "name": "Byleth",
+     "body": "> {ty:Even} Falcon wins **50%** (153\u2013153 in 306 sets)\n> Best stage: Battlefield at {p:79%} (24 games)\n\n### Do\n+ Get inside her lances and axes: her close range is weak\n+ Edgeguard: she has no good recovery, Dair off stage\n+ Juggle with Upair\n\n### Watch out\n- Her arrows and lance moves outrange you: don't dash in blindly\n- Her Fsmash and Dsmash kill early"
+    },
+    "zero-suit-samus": {
+     "name": "Zero Suit Samus",
+     "body": "> {ty:Even} Falcon wins **50%** (149\u2013148 in 297 sets)\n> Best stage: Small Battlefield at {p:36%} (14 games) (small sample)\n\n### Do\n+ Stay grounded: her aerials are fast, don't chase her in the air\n+ Punish Flip Jump (DB) landing\n+ She is light: knee kills early\n\n### Watch out\n- Her Paralyzer (NB) stuns you: don't jump into it\n- Her UpB combos kill early: SDI out"
+    },
+    "pikachu": {
+     "name": "Pikachu",
+     "body": "> {ty:Even} Falcon wins **50%** (144\u2013142 in 286 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:75%} (16 games) (small sample)\n\n### Do\n+ Be patient: he is small and hard to hit, wait for whiffs\n+ Pikachu is light: knee kills early\n+ Run through thunder jolt with your speed\n\n### Watch out\n- Pikachu combos you for a long time: SDI and DI well\n- Quick Attack recovery is hard to edgeguard"
+    },
+    "dr-mario": {
+     "name": "Dr. Mario",
+     "body": "> {ty:Even} Falcon wins **50%** (99\u201398 in 197 sets)\n> Best stage: Small Battlefield at {p:65%} (20 games)\n\n### Do\n+ Edgeguard: his recovery is very bad\n+ He is slow: run in after his pills and punish\n+ Juggle him with Upair\n\n### Watch out\n- His Fair (spike), Bair and Upsmash kill early\n- Cape (SideB) turns you around offstage"
+    },
+    "pit": {
+     "name": "Pit",
+     "body": "> {ty:Even} Falcon wins **50%** (73\u201372 in 145 sets)\n> Best stage: Small Battlefield at {p:64%} (11 games) (small sample)\n\n### Do\n+ His recovery is slow: hit him off stage\n+ Run through his arrows, Nair his shield\n+ Juggle with Upair\n\n### Watch out\n- His Guardian Orbitals (DB) reflect and block: wait them out"
+    },
+    "duck-hunt": {
+     "name": "Duck Hunt",
+     "body": "> {ty:Even} Falcon wins **50%** (67\u201366 in 133 sets)\n> Best stage: Small Battlefield at {p:78%} (9 games) (small sample)\n\n### Do\n+ Duck Hunt is light: knee kills early\n+ Run past can and clay shooting, punish the setup\n+ Edgeguard his slow UpB\n\n### Watch out\n- Projectiles stack up: don't sit back, get in"
+    },
+    "sephiroth": {
+     "name": "Sephiroth",
+     "body": "> {ty:Even} Falcon wins **49%** (147\u2013151 in 298 sets)\n> Best stage: Final Destination at {p:63%} (8 games) (small sample)\n\n### Do\n+ Get in close: Sephiroth is weak at close range\n+ Edgeguard: no wing = weak recovery\n+ Juggle with Upair\n\n### Watch out\n- His sword is long: don't dash in front of it\n- With one wing he gets stronger: kill him before it shows up"
+    },
+    "zelda": {
+     "name": "Zelda",
+     "body": "> {ty:Even} Falcon wins **49%** (147\u2013150 in 297 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:41%} (29 games)\n\n### Do\n+ Zelda is slow: run in when Din's Fire or Phantom is out\n+ Edgeguard her Farore's Wind exit\n+ Shield her Nair/Fair sweetspots, then punish\n\n### Watch out\n- Her Lightning Kick (Fair/Bair) kills early: watch spacing\n- Nayru's Love reflects and breaks your combos"
+    },
+    "young-link": {
+     "name": "Young Link",
+     "body": "> {ty:Even} Falcon wins **49%** (145\u2013149 in 294 sets)\n> Best stage: Small Battlefield at {p:58%} (19 games) (small sample)\n\n### Do\n+ Run through his projectiles and press him\n+ Edgeguard his UpB from the side\n+ Juggle with Upair\n\n### Watch out\n- He walls with arrows, bombs and boomerang: keep pressure on\n- His Nair and Bair combos are fast"
+    },
+    "shulk": {
+     "name": "Shulk",
+     "body": "> {ty:Even} Falcon wins **49%** (84\u201388 in 172 sets)\n> Best stage: Small Battlefield at {p:60%} (15 games) (small sample)\n\n### Do\n+ Kill when he is in Shield or Buster arts slow mode\n+ Get inside his sword range and keep pressure on\n+ Edgeguard: his recovery is weak\n\n### Watch out\n- Smash art makes his moves kill very early\n- His Vision (DB) counter: don't throw out big moves"
+    },
+    "wolf": {
+     "name": "Wolf",
+     "body": "> {ty:Even} Falcon wins **48%** (215\u2013233 in 448 sets)\n> Best stage: Battlefield at {p:78%} (9 games) (small sample)\n\n### Do\n+ Edgeguard him: his UpB is slow and easy to hit\n+ Juggle with Upair: he falls fast\n+ Run up and shield his laser, then punish\n\n### Watch out\n- His Bair and Fair are fast: respect them\n- Wolf Flash (SideB) offstage: watch for it"
+    },
+    "mr-game-and-watch": {
+     "name": "Mr. Game & Watch",
+     "body": "> {ty:Even} Falcon wins **48%** (202\u2013222 in 424 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:72%} (18 games) (small sample)\n\n### Do\n+ Mr. G&W is very light: knee and Upsmash kill early\n+ Bait and punish: his moves have big ending lag\n+ Go off stage: his recovery can't be hit at the start but Dair catches the end\n\n### Watch out\n- His Upair and Upsmash juggle you: land away from him\n- His Bair and Dair are disjointed: don't fight him in the air head on"
+    },
+    "hero": {
+     "name": "Hero",
+     "body": "> {ty:Even} Falcon wins **48%** (170\u2013183 in 353 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:67%} (36 games)\n\n### Do\n+ Run in when he looks at the Command Selection menu\n+ Edgeguard: his UpB is weak and slow\n+ Pressure his shield: he has slow out of shield options\n\n### Watch out\n- Spells can kill you any time (Whack, Thwack): stay off the ledge"
+    },
+    "inkling": {
+     "name": "Inkling",
+     "body": "> {ty:Even} Falcon wins **48%** (166\u2013177 in 343 sets)\n> Best stage: Town and City at {p:100%} (8 games) (small sample)\n\n### Do\n+ Edgeguard: her UpB is short and linear\n+ Grab her when she refills ink\n+ Upair juggles\n\n### Watch out\n- Ink makes you take more damage: keep pressure on\n- Splat Roller (SideB) buries you on the ground: jump over it"
+    },
+    "wii-fit-trainer": {
+     "name": "Wii Fit Trainer",
+     "body": "> {ty:Even} Falcon wins **48%** (124\u2013132 in 256 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:31%} (13 games) (small sample)\n\n### Do\n+ Get up close: she wants to throw Sun Salutation from far away\n+ Edgeguard her, the UpB is slow\n+ Juggle with Upair\n\n### Watch out\n- Sun Salutation (NB) and her headers (SideB) wall the stage: weave through them"
+    },
+    "toon-link": {
+     "name": "Toon Link",
+     "body": "> {ty:Even} Falcon wins **48%** (120\u2013129 in 249 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:73%} (15 games) (small sample)\n\n### Do\n+ He is light: knee kills early\n+ Run in after the arrow or bomb is out\n+ Edgeguard his UpB from the side\n\n### Watch out\n- Bombs break your combos\n- Projectile walls: keep pressure on him"
+    },
+    "ike": {
+     "name": "Ike",
+     "body": "> {ty:Even} Falcon wins **48%** (105\u2013116 in 221 sets)\n> Best stage: Battlefield at {p:56%} (9 games) (small sample)\n\n### Do\n+ He is slow: run in and out, punish whiffed aerials\n+ Edgeguard: Aether (UpB) goes straight up, hit him from the side\n+ Juggle with Upair\n\n### Watch out\n- His Nair and Fair outrange you: don't run into them\n- Counter (DB) catches big moves"
+    },
+    "mii-swordfighter": {
+     "name": "Mii Swordfighter",
+     "body": "> {ty:Even} Falcon wins **48%** (55\u201360 in 115 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:46%} (13 games) (small sample)\n\n### Do\n+ Find out his specials early\n+ Edgeguard: most UpB options are linear\n+ Run past Gale Strike / Chakram, then punish\n\n### Watch out\n- Sword range wins in neutral: stay patient"
+    },
+    "roy": {
+     "name": "Roy",
+     "body": "> {ty:Even} Falcon wins **47%** (257\u2013290 in 547 sets)\n> Best stage: Final Destination at {p:75%} (8 games) (small sample)\n\n### Do\n+ Edgeguard: his UpB is short and linear\n+ Upair juggles him: he falls fast\n+ Stay just outside his hilt range, then punish\n\n### Watch out\n- His hilt hits are strong at close range: don't fight him point blank\n- Counter (DB) catches big moves"
+    },
+    "ken": {
+     "name": "Ken",
+     "body": "> {ty:Even} Falcon wins **47%** (128\u2013143 in 271 sets)\n> Best stage: Small Battlefield at {p:68%} (22 games)\n\n### Do\n+ Edgeguard: his UpB is short\n+ He is heavy and falls fast: Upair juggles\n+ Don't stay in front of him: dash back, then punish\n\n### Watch out\n- His combos and Shoryuken kill early: don't give free hits\n- His command inputs hit hard out of shield"
+    },
+    "isabelle": {
+     "name": "Isabelle",
+     "body": "> {ty:Even} Falcon wins **47%** (98\u2013109 in 207 sets)\n> Best stage: Small Battlefield at {p:43%} (23 games)\n\n### Do\n+ Edgeguard her balloons (UpB)\n+ Run past Lloid and the fishing rod, then punish\n+ Juggle with Upair\n\n### Watch out\n- Fishing Rod (SideB) grabs you from far away"
+    },
+    "meta-knight": {
+     "name": "Meta Knight",
+     "body": "> {ty:Even} Falcon wins **47%** (75\u201384 in 159 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:53%} (15 games) (small sample)\n\n### Do\n+ He is light: knee kills early\n+ Shield his fast aerials, punish the landing\n+ Edgeguard: he has many jumps, but you can hit him low\n\n### Watch out\n- His Dair and Fair chains are fast: hold shield\n- He edgeguards your straight recovery well: mix up"
+    },
+    "sheik": {
+     "name": "Sheik",
+     "body": "> {ty:Even} Falcon wins **47%** (62\u201371 in 133 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:38%} (8 games) (small sample)\n\n### Do\n+ She is light: kill early with the knee\n+ Be patient: punish needles and Bouncing Fish landings\n+ Upair juggles\n\n### Watch out\n- Her Fair and Bair are fast: don't fight her in the air\n- Her edgeguards are strong: recover low and mix it up"
+    },
+    "dark-samus": {
+     "name": "Dark Samus",
+     "body": "> {ty:Even} Falcon wins **47%** (49\u201355 in 104 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:36%} (11 games) (small sample)\n\n### Do\n+ Get close: she wants to stay far away\n+ Run past Charge Shot and missiles: shield missiles, jump the Charge Shot\n+ Edgeguard: her UpB is slow and goes up only\n\n### Watch out\n- Charge Shot kills early: don't jump into it\n- Her zair keeps you out"
+    },
+    "palutena": {
+     "name": "Palutena",
+     "body": "> {ty:Even} Falcon wins **46%** (197\u2013227 in 424 sets)\n> Best stage: Small Battlefield at {p:64%} (28 games)\n\n### Do\n+ Run past her projectiles and press her\n+ Edgeguard: her UpB is teleport, read the end\n+ Juggle with Upair\n\n### Watch out\n- Her Nair, Upair and Bair have big hitboxes: don't chase above her\n- Counter and reflect (DB) catch your big moves"
+    },
+    "fox": {
+     "name": "Fox",
+     "body": "> {ty:Even} Falcon wins **46%** (180\u2013215 in 395 sets)\n> Best stage: Battlefield at {p:75%} (12 games) (small sample)\n\n### Do\n+ He is light and falls fast: Upair juggles and combos work\n+ Edgeguard his UpB from the side\n+ Shield his fast moves, then grab\n\n### Watch out\n- Fox is as fast as you: don't overcommit\n- His Upsmash and Upair kill you early"
+    },
+    "yoshi": {
+     "name": "Yoshi",
+     "body": "> {tr:Hard} Falcon wins **45%** (241\u2013290 in 531 sets)\n> Best stage: Town and City at {p:75%} (8 games) (small sample)\n\n### Do\n+ Shield and punish: his moves are slow to end\n+ Edgeguard: his recovery is only his jump\n+ Grab his shield: Yoshi has no fast shield escape\n\n### Watch out\n- Yoshi's double jump has armor: don't hit him during it\n- His Nair and Bair outrange you"
+    },
+    "samus": {
+     "name": "Samus",
+     "body": "> {tr:Hard} Falcon wins **45%** (223\u2013274 in 497 sets)\n> Best stage: Town and City at {p:75%} (12 games) (small sample)\n\n### Do\n+ Get close: she is weak up close\n+ Run past Charge Shot and missiles\n+ Edgeguard: her UpB is slow\n\n### Watch out\n- Charge Shot kills early: don't jump into it\n- Her zair keeps you out"
+    },
+    "bowser-jr": {
+     "name": "Bowser Jr.",
+     "body": "> {tr:Hard} Falcon wins **45%** (131\u2013157 in 288 sets)\n> Best stage: Battlefield at {p:56%} (9 games) (small sample)\n\n### Do\n+ Edgeguard: when his kart breaks he has a weak recovery\n+ Run past his Mechakoopas\n+ Juggle with Upair\n\n### Watch out\n- Clown Cart Dash (SideB) catches you rolling\n- His Nair and Fair are hard to punish"
+    },
+    "jigglypuff": {
+     "name": "Jigglypuff",
+     "body": "> {tr:Hard} Falcon wins **45%** (124\u2013153 in 277 sets)\n> Best stage: Battlefield at {p:63%} (8 games) (small sample)\n\n### Do\n+ She is very light: kill early\n+ Shield her Bair, then punish\n+ Don't chase her in the air: wait for her to land\n\n### Watch out\n- Rest (DB) kills from anywhere close: don't land on top of her\n- Her Bair walls you: stay grounded"
+    },
+    "robin": {
+     "name": "Robin",
+     "body": "> {tr:Hard} Falcon wins **45%** (95\u2013114 in 209 sets)\n> Best stage: Small Battlefield at {p:67%} (12 games) (small sample)\n\n### Do\n+ Get in close: Robin is slow and weak up close\n+ Edgeguard: Elwind (UpB) is linear\n+ Upair juggles\n\n### Watch out\n- Thunder spells (NB) and Arcfire (SideB) control space: don't stand still\n- His Levin Sword moves kill early"
+    },
+    "ryu": {
+     "name": "Ryu",
+     "body": "> {tr:Hard} Falcon wins **45%** (94\u2013115 in 209 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:40%} (20 games)\n\n### Do\n+ Edgeguard: his UpB is short\n+ Ryu is heavy and falls fast: Upair juggles\n+ Don't stand in front of him: dash back, then punish\n\n### Watch out\n- His combos and Shoryuken kill early\n- Focus Attack (DB) absorbs one hit"
+    },
+    "pichu": {
+     "name": "Pichu",
+     "body": "> {tr:Hard} Falcon wins **45%** (67\u201383 in 150 sets)\n> Best stage: Small Battlefield at {p:73%} (15 games) (small sample)\n\n### Do\n+ Pichu is the lightest: one knee kills\n+ Be patient: punish when his moves miss\n+ Pichu takes damage from his own moves: let him hurt himself\n\n### Watch out\n- He is small and hard to hit\n- He combos you a lot: SDI out"
+    },
+    "simon": {
+     "name": "Simon",
+     "body": "> {tr:Hard} Falcon wins **45%** (17\u201321 in 38 sets)\n\n### Do\n+ Go off stage and hit him before he uses his jump\n+ Run past the axes and holy water, then pressure\n+ Upair juggles him\n\n### Watch out\n- His UpB out of shield punishes badly spaced aerials"
+    },
+    "kazuya": {
+     "name": "Kazuya",
+     "body": "> {tr:Hard} Falcon wins **44%** (328\u2013417 in 745 sets)\n> Best stage: Final Destination at {p:56%} (9 games) (small sample)\n\n### Do\n+ Edgeguard him: his recovery is very bad\n+ Stay outside his range, punish whiffs\n+ Juggle with Upair: his air moves are slow\n\n### Watch out\n- His Electric Wind God Fist (frame 11) punishes everything\n- Rage mode makes him kill very early"
+    },
+    "ness": {
+     "name": "Ness",
+     "body": "> {tr:Hard} Falcon wins **44%** (230\u2013298 in 528 sets)\n> Best stage: Town and City at {p:60%} (15 games) (small sample)\n\n### Do\n+ Edgeguard PK Thunder: hit the ball or Ness\n+ Run in after his PK Fire\n+ Juggle with Upair\n\n### Watch out\n- His Bair kills early\n- His PK Thunder 2 recovery can hit you: edgeguard from the side, not in its path"
+    },
+    "falco": {
+     "name": "Falco",
+     "body": "> {tr:Hard} Falcon wins **44%** (220\u2013284 in 504 sets)\n> Best stage: Hollow Bastion at {p:58%} (12 games) (small sample)\n\n### Do\n+ Edgeguard: his UpB is slow and easy to hit\n+ Juggle with Upair: he falls fast\n+ Run up and shield his laser, then punish\n\n### Watch out\n- His Bair and Dair are fast\n- His Upair and Dair combos kill you"
+    },
+    "mario": {
+     "name": "Mario",
+     "body": "> {tr:Hard} Falcon wins **44%** (216\u2013273 in 489 sets)\n> Best stage: Town and City at {p:75%} (8 games) (small sample)\n\n### Do\n+ Edgeguard carefully: his UpB is fast but short\n+ Run in after his fireball\n+ Upair juggles him\n\n### Watch out\n- Cape (SideB) turns you around offstage: recover low\n- His Upair combos are strong: get out early"
+    },
+    "greninja": {
+     "name": "Greninja",
+     "body": "> {tr:Hard} Falcon wins **44%** (171\u2013218 in 389 sets)\n> Best stage: Final Destination at {p:55%} (11 games) (small sample)\n\n### Do\n+ He is light: knee kills early\n+ Edgeguard: Hydro Pump is easy to hit\n+ Juggle with Upair\n\n### Watch out\n- Shadow Sneak (SideB) and Substitute (DB) catch you: don't make reads\n- Water Shuriken walls you"
+    },
+    "banjo": {
+     "name": "Banjo & Kazooie",
+     "body": "> {tr:Hard} Falcon wins **44%** (117\u2013150 in 267 sets)\n> Best stage: Small Battlefield at {p:58%} (24 games)\n\n### Do\n+ Edgeguard: Shock Spring Jump has no hitbox\n+ Run past eggs and grenades\n+ Juggle with Upair\n\n### Watch out\n- Wonderwing (SideB) is invincible: shield it\n- His Fair and Nair wall you"
+    },
+    "ridley": {
+     "name": "Ridley",
+     "body": "> {tr:Hard} Falcon wins **44%** (117\u2013148 in 265 sets)\n> Best stage: Small Battlefield at {p:63%} (27 games)\n\n### Do\n+ He is huge: every combo hits\n+ Edgeguard: his UpB is easy to read\n+ Juggle with Upair\n\n### Watch out\n- His Fair and Bair outrange you\n- Skewer (DB) kills at high %"
+    },
+    "king-dedede": {
+     "name": "King Dedede",
+     "body": "> {tr:Hard} Falcon wins **43%** (166\u2013222 in 388 sets)\n> Best stage: Town and City at {p:67%} (9 games) (small sample)\n\n### Do\n+ Get inside his long range: he is slow up close\n+ Edgeguard: his UpB is slow\n+ Juggle with Upair\n\n### Watch out\n- Gordos (SideB) wall the stage\n- His Fair and Bair outrange you"
+    },
+    "mega-man": {
+     "name": "Mega Man",
+     "body": "> {tr:Hard} Falcon wins **43%** (94\u2013127 in 221 sets)\n> Best stage: Small Battlefield at {p:47%} (15 games) (small sample)\n\n### Do\n+ Run through pellets and get in\n+ Edgeguard: Rush Coil is a high jump with no hitbox\n+ Juggle with Upair\n\n### Watch out\n- Metal Blades and pellets wall you\n- His Upair and Upsmash kill early"
+    },
+    "ice-climbers": {
+     "name": "Ice Climbers",
+     "body": "> {tr:Hard} Falcon wins **43%** (79\u2013106 in 185 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:53%} (40 games)\n\n### Do\n+ Separate them: knock Nana away and attack Popo alone\n+ Edgeguard: their UpB fails if Nana is gone\n+ Stay off the ground near them: they have grab chains\n\n### Watch out\n- Their grab chains kill you from any %: don't get grabbed"
+    },
+    "rosalina": {
+     "name": "Rosalina",
+     "body": "> {tr:Hard} Falcon wins **43%** (52\u201369 in 121 sets)\n\n### Do\n+ Kill Luma first, then rush her down\n+ Edgeguard: Launch Star has no hitbox\n+ She is light: knee kills early\n\n### Watch out\n- Luma blocks your approach\n- Her Upair and Upsmash kill early"
+    },
+    "donkey-kong": {
+     "name": "Donkey Kong",
+     "body": "> {tr:Hard} Falcon wins **42%** (185\u2013256 in 441 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:65%} (34 games)\n\n### Do\n+ He is big: every combo hits\n+ Edgeguard: Spinning Kong is easy to hit\n+ Juggle with Upair\n\n### Watch out\n- Cargo throw kills early: don't get grabbed\n- His Bair outranges you"
+    },
+    "diddy-kong": {
+     "name": "Diddy Kong",
+     "body": "> {tr:Hard} Falcon wins **42%** (181\u2013251 in 432 sets)\n> Best stage: Small Battlefield at {p:56%} (50 games)\n\n### Do\n+ Grab or pick up his banana\n+ Edgeguard: his UpB is slow\n+ Juggle with Upair\n\n### Watch out\n- Banana trips you: watch the ground\n- His Upair juggles you"
+    },
+    "mii-brawler": {
+     "name": "Mii Brawler",
+     "body": "> {tr:Hard} Falcon wins **42%** (143\u2013194 in 337 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:52%} (25 games)\n\n### Do\n+ Find out his specials early\n+ Edgeguard his linear UpB\n+ Juggle with Upair\n\n### Watch out\n- His moves are fast: don't dash in his face\n- His kill moves are strong"
+    },
+    "pac-man": {
+     "name": "Pac-Man",
+     "body": "> {tr:Hard} Falcon wins **42%** (112\u2013157 in 269 sets)\n> Best stage: Smashville at {p:63%} (8 games) (small sample)\n\n### Do\n+ Edgeguard: when the trampoline is used he has no recovery\n+ Run in after his fruit\n+ Juggle with Upair\n\n### Watch out\n- Fruit and hydrant wall you\n- Trampoline (UpB) can block your edgeguard"
+    },
+    "olimar": {
+     "name": "Olimar",
+     "body": "> {tr:Hard} Falcon wins **42%** (34\u201347 in 81 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:52%} (21 games)\n\n### Do\n+ He is light: knee kills early\n+ Edgeguard: Winged Pikmin is slow\n+ Rush him when he has few Pikmin\n\n### Watch out\n- Pikmin moves outrange you\n- Purple Pikmin throws kill early"
+    },
+    "rob": {
+     "name": "R.O.B.",
+     "body": "> {tr:Hard} Falcon wins **41%** (290\u2013417 in 707 sets)\n> Best stage: Final Destination at {p:50%} (8 games) (small sample)\n\n### Do\n+ Edgeguard carefully: his Robo Burner is long\n+ Run past his gyro and laser\n+ Juggle with Upair\n\n### Watch out\n- His gyro (DB) and laser wall you: pick up the gyro when you can\n- His Nair and Fair outrange you"
+    },
+    "steve": {
+     "name": "Steve",
+     "body": "> {tr:Hard} Falcon wins **41%** (272\u2013386 in 658 sets)\n> Best stage: Battlefield at {p:52%} (44 games)\n\n### Do\n+ Rush him before he mines materials\n+ Edgeguard: Elytra is linear\n+ Juggle with Upair\n\n### Watch out\n- Blocks wall you: jump over them, don't run into them\n- Minecart (SideB) grabs you: jump it"
+    },
+    "sonic": {
+     "name": "Sonic",
+     "body": "> {tr:Hard} Falcon wins **41%** (175\u2013250 in 425 sets)\n> Best stage: Smashville at {p:55%} (11 games) (small sample)\n\n### Do\n+ Be patient: wait for spin to end\n+ Edgeguard: Spring is easy to read\n+ Shield and punish his spin\n\n### Watch out\n- He is faster than you: don't chase him\n- Spin dash (SideB/DB) on shield is safe for him: don't guess"
+    },
+    "wario": {
+     "name": "Wario",
+     "body": "> {tr:Hard} Falcon wins **41%** (104\u2013147 in 251 sets)\n> Best stage: Battlefield at {p:50%} (10 games) (small sample)\n\n### Do\n+ Edgeguard: Corkscrew is short\n+ Watch his Bike\n+ Juggle with Upair\n\n### Watch out\n- Full Waft (DB) kills very early: watch his timer\n- He moves well in the air: don't chase"
+    },
+    "peach": {
+     "name": "Peach",
+     "body": "> {tr:Hard} Falcon wins **41%** (87\u2013124 in 211 sets)\n> Best stage: Pok\u00e9mon Stadium 2 at {p:59%} (17 games) (small sample)\n\n### Do\n+ Edgeguard her parasol\n+ Shield her turnips, then run in\n+ Upair juggles\n\n### Watch out\n- Float lets her land at odd times"
+    },
+    "snake": {
+     "name": "Snake",
+     "body": "> {tr:Hard} Falcon wins **40%** (208\u2013306 in 514 sets)\n> Best stage: Hollow Bastion at {p:56%} (9 games) (small sample)\n\n### Do\n+ Edgeguard: Cypher is linear\n+ Run in and press him: he is slow up close\n+ Juggle with Upair\n\n### Watch out\n- Grenades break your combos\n- Uptilt and Dthrow kill early"
+    },
+    "min-min": {
+     "name": "Min Min",
+     "body": "> {tr:Hard} Falcon wins **40%** (173\u2013259 in 432 sets)\n> Best stage: Kalos Pok\u00e9mon League at {p:67%} (15 games) (small sample)\n\n### Do\n+ Get inside her arms\n+ Edgeguard: her recovery is weak\n+ Juggle with Upair\n\n### Watch out\n- Her arms outrange you: jump over them, not at them\n- Her Dragon Laser and Fsmash kill early"
+    },
+    "pokemon-trainer": {
+     "name": "Pok\u00e9mon Trainer",
+     "body": "> {tr:Hard} Falcon wins **40%** (132\u2013200 in 332 sets)\n> Best stage: Battlefield at {p:43%} (14 games) (small sample)\n\n### Do\n+ Edgeguard: each Pok\u00e9mon has a weak recovery\n+ Kill Squirtle early\n+ Charizard is big: combos hit\n\n### Watch out\n- Ivysaur's Upair and Charizard's moves kill early"
+    },
+    "lucas": {
+     "name": "Lucas",
+     "body": "> {tr:Hard} Falcon wins **40%** (105\u2013157 in 262 sets)\n> Best stage: Hollow Bastion at {p:63%} (8 games) (small sample)\n\n### Do\n+ Edgeguard PK Thunder\n+ Run past PK Fire\n+ Juggle with Upair\n\n### Watch out\n- His Zair walls you\n- His Upsmash kills early"
+    },
+    "mii-gunner": {
+     "name": "Mii Gunner",
+     "body": "> {tr:Hard} Falcon wins **38%** (36\u201360 in 96 sets)\n> Best stage: Small Battlefield at {p:67%} (9 games) (small sample)\n\n### Do\n+ Rush her down: she is slow up close\n+ Edgeguard her linear UpB\n+ Juggle with Upair\n\n### Watch out\n- Her projectiles wall you: keep moving in"
+    },
+    "luigi": {
+     "name": "Luigi",
+     "body": "> {tr:Hard} Falcon wins **37%** (221\u2013382 in 603 sets)\n> Best stage: Town and City at {p:67%} (6\u20133 in 9 games) (small sample)\n\n### Do\n+ Edgeguard: Green Missile (SideB) and his UpB are predictable\n+ Hold the ledge and make him come back onstage\n+ Dsmash covers both sides and rolls in\n+ Punish a whiffed or misfired Green Missile\n\n### Watch out\n- Don't get grabbed: Dthrow -> UpB combos kill\n- His UpB out of shield is frame 3: don't land on his shield\n- He punishes everything hard: commit carefully"
+    }
+   }
+  },
+  {
    "id": "link",
    "name": "Link",
    "pages": [
