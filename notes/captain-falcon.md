@@ -1,7 +1,7 @@
 # Captain Falcon
 
 ## Game plan
-+ Fastest runner in the game: you threaten from further away than almost anyone
++ 2nd fastest runner in the game (only Sonic is faster): you threaten from further away than almost anyone
 + Explosive combos from Nair1, Upair, Dthrow and Raptor Boost (SideB), finished with the knee
 + Strong kill moves: knee (Fair sweetspot), Bair, Upsmash, Dair spike
 + Great Edgeguard: weak knee, Bair, Dair, footstool, reverse UpB
@@ -14,7 +14,7 @@
 | | |
 |---|---|
 | Weight | 104 (middleweight) |
-| Run speed | 2.552 (fastest) |
+| Run speed | 2.552 (2nd fastest, after Sonic 3.85) |
 | Jump squat | 3 frames |
 | Short hop | 34 frames in the air (24 with fastfall) |
 | Full hop | 48 frames in the air (34 with fastfall) |
