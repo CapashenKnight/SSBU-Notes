@@ -1,5 +1,30 @@
 # Techniques
 
+## RAR
+> **Reverse Aerial Rush.** Turn around during a run and jump during the skid. You fly forward while facing backward, ready to Bair.
+
+### Inputs
+1. Run forward (past the initial dash, into the run)
+2. Press back to start the turnaround skid (at least 1 frame)
+3. Jump any time during the skid
+4. Let go of back and hold forward (or let go) to keep your momentum
+5. Bair
+
+### Timing
+| | |
+|---|---|
+| Jump window | {g:any time during the skid} |
+| Back + Jump same frame | {r:doesn't work, turn first} |
+| Run too short | {r:normal turn, no skid. Use IRAR or Attack cancel Bair} |
+| Timing off | {r:Fair, or a dash the other way} |
+
+### Tips
+* Practice in training mode at slower speed
+* Jump on a shoulder button and aerials on the right stick make it easier
+* Not possible during the initial dash: that's what IRAR and Attack cancel Bair are for
+
+Sources: [Purah's IRAR tutorial](https://www.youtube.com/watch?v=QMNPPxPRStA), [Attack Cancel Back Air Tutorial](https://www.youtube.com/watch?v=woK5FEeFbnc), [Dignitas RAR guide](https://dignitas.gg/articles/a-guide-on-reverse-aerial-rushes-in-smash-ultimate)
+
 ## IRAR
 > **Instant Reverse Aerial Rush.** Go from standing and facing them to in the air, moving toward them at full speed, facing away. You're ready to Bair.
 
