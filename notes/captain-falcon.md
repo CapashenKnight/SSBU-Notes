@@ -111,6 +111,14 @@ Land a spaced Bair low on their shield, then:
 | UpB | 14 |
 | jab | 14 |
 
+| Situation | Answer |
+|---|---|
+| they land right on your shield | footstool or Falcon Kick out of shield |
+| spaced aerial on shield, then they shield or Full hop | UpB: its huge hitbox beats both |
+| they land with an attack or spot dodge | {r:UpB misses and gets punished} |
+* UpB has more range if you start it slightly in the air: covers options from far away
+* UpB {k:kills}, and you can act out of it fast enough to keep chasing
+
 ### Landing lag
 | Move | Landing lag |
 |---|---|
@@ -234,15 +242,6 @@ Land a spaced Bair low on their shield, then:
 | away, perfect DI | Short hop / Full hop knee usually miss: use IDJ knee |
 * Light characters can SDI out of the run-off knee: delay the falling Upair a little
 * Missed the platform: Nair1, run-off Upair -> knee
-
-## Out of shield
-| Situation | Answer |
-|---|---|
-| they land right on your shield | footstool or Falcon Kick out of shield |
-| spaced aerial on shield, then they shield or Full hop | UpB: its huge hitbox beats both |
-| they land with an attack or spot dodge | {r:UpB misses and gets punished} |
-* UpB has more range if you start it slightly in the air: covers options from far away
-* UpB {k:kills}, and you can act out of it fast enough to keep chasing
 
 ## Ledge trap
 * Bair, dash away: beats every out of shield option

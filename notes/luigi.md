@@ -274,32 +274,6 @@ Named by the Luigi Discord. When they're not in tumble yet ({p:~12%} on Corrin, 
 * DI out: jump back Bair (more reliable than Cyclone, even at {p:135%})
 * On a platform, or low-ceiling stages (Smashville, Pokémon Stadium 2, Final Destination), Dthrow Cyclone kills earlier
 
-## Recovery
-> His recovery is bad. Make it back without SideB if you can.
-
-### Plan
-* Save your Double jump: recover low and Double jump late as a mix-up
-* Low: drift in, Double jump, UpB
-* Common mistake: never going high. {g:Sometimes go high}: burn the Double jump early, fireball, grab the ledge. Few characters can reach you up there
-* Double jump while charging SideB: big boost upward
-
-### Green Missile (SideB)
-* Smash the stick sideways and press special: goes further than holding sideways first
-* Common mistake: {r:SideB next to the stage}: drift in and UpB instead. SideB close is slow and predictable
-* SideB far away is fine, and a mix-up
-* Too far into the wall = you get stuck. 50/50 to tech
-* Misfire: about 1 in 10. Goes much further (and {k:kills} in neutral), but can send you under the stage
-
-### Fireballs offstage
-* One fireball while recovering is fine
-* Common mistake: {r:fireball after fireball} = they catch on and come out to kill you
-
-### Landing
-* Bad air speed = few ways to land: Cyclone, fastfall Air dodge, B-reverse fireball, Zair
-* If those stop working: go to the ledge, don't keep trying to land
-* From the ledge: normal options, Double jump aerial, Double jump Cyclone, Double jump fireball, Zair drift in
-- {r:Get hit before landing = you're probably dead}
-
 ## Ledge trap
 > Three rules: **condition** them (make them move), stay **safe**, **react** to what they pick.
 
@@ -345,6 +319,32 @@ Named by the Luigi Discord. When they're not in tumble yet ({p:~12%} on Corrin, 
 * Meet them where they will be when the special ends
 * UpBs with no hitbox (Rosalina, Pit, Duck Hunt): go out and hit them
 * Missed? Go back to ledge trap
+
+## Recovery
+> His recovery is bad. Make it back without SideB if you can.
+
+### Plan
+* Save your Double jump: recover low and Double jump late as a mix-up
+* Low: drift in, Double jump, UpB
+* Common mistake: never going high. {g:Sometimes go high}: burn the Double jump early, fireball, grab the ledge. Few characters can reach you up there
+* Double jump while charging SideB: big boost upward
+
+### Green Missile (SideB)
+* Smash the stick sideways and press special: goes further than holding sideways first
+* Common mistake: {r:SideB next to the stage}: drift in and UpB instead. SideB close is slow and predictable
+* SideB far away is fine, and a mix-up
+* Too far into the wall = you get stuck. 50/50 to tech
+* Misfire: about 1 in 10. Goes much further (and {k:kills} in neutral), but can send you under the stage
+
+### Fireballs offstage
+* One fireball while recovering is fine
+* Common mistake: {r:fireball after fireball} = they catch on and come out to kill you
+
+### Landing
+* Bad air speed = few ways to land: Cyclone, fastfall Air dodge, B-reverse fireball, Zair
+* If those stop working: go to the ledge, don't keep trying to land
+* From the ledge: normal options, Double jump aerial, Double jump Cyclone, Double jump fireball, Zair drift in
+- {r:Get hit before landing = you're probably dead}
 
 ## Terms
 | Term | Meaning |

@@ -104,25 +104,6 @@ Frames stuck on the ground if you land during the move.
 | Air dodge | 10 |
 | UpB in the air | {r:30} |
 
-## Throws
-### Dthrow combos
-| % | No DI | DI in | DI away |
-|---|---|---|---|
-| {p:0–20%} | Uptilt | Uptilt / Bair | Nair |
-| {p:20–50%} | – | Full hop Bair, short hop Upair | Full hop Nair, UpB {r:risky} |
-
-* Default: Dthrow -> rising Nair (hold Jump + attack). Doesn't work -> Uptilt or Fthrow
-
-### Other throws
-| Throw | Use |
-|---|---|
-| Fthrow | {p:50%+} -> edgeguard. DI away -> Bomb setup, arrows, or go offstage with Z-drop Nair / reverse UpB |
-| Bthrow | {p:50%+} -> edgeguard. Angle lets you throw a Boomerang after |
-| Dthrow | on platforms -> tech chase |
-| Upthrow | tech chase on platforms, {k:kills} at very high % |
-
-* They DI in and recover high -> stuff it with aerials first, then edgeguard
-
 ## Nair pressure
 ### Three Nairs
 | Nair | Use |
@@ -248,18 +229,6 @@ Frames stuck on the ground if you land during the move.
 2. Catch it
 3. Throw it as an extra ledge option
 
-## Hylian Shield
-+ Blocks almost any projectile while standing, crouching or walking
-+ {g:Better than shielding or parrying}: you can move sooner after
-* Opponents can still aim projectiles around it
-
-### Dash to walk
-1. Dash
-2. Tap tilt stick up or down and let go fast
-3. Link goes from dash straight to max-speed walk (shield up)
-
-* Double tapping forward also works. Works with every character
-
 ## Bomb basics
 | | |
 |---|---|
@@ -339,6 +308,83 @@ Anything moves the Bomb: tilts, Fair, Arrow, Boomerang.
 | {p:60%} | explosion |
 | {p:90%} | grab |
 | {p:120%} | UpB |
+
+## Throws
+### Dthrow combos
+| % | No DI | DI in | DI away |
+|---|---|---|---|
+| {p:0–20%} | Uptilt | Uptilt / Bair | Nair |
+| {p:20–50%} | – | Full hop Bair, short hop Upair | Full hop Nair, UpB {r:risky} |
+
+* Default: Dthrow -> rising Nair (hold Jump + attack). Doesn't work -> Uptilt or Fthrow
+
+### Other throws
+| Throw | Use |
+|---|---|
+| Fthrow | {p:50%+} -> edgeguard. DI away -> Bomb setup, arrows, or go offstage with Z-drop Nair / reverse UpB |
+| Bthrow | {p:50%+} -> edgeguard. Angle lets you throw a Boomerang after |
+| Dthrow | on platforms -> tech chase |
+| Upthrow | tech chase on platforms, {k:kills} at very high % |
+
+* They DI in and recover high -> stuff it with aerials first, then edgeguard
+
+## Hylian Shield
++ Blocks almost any projectile while standing, crouching or walking
++ {g:Better than shielding or parrying}: you can move sooner after
+* Opponents can still aim projectiles around it
+
+### Dash to walk
+1. Dash
+2. Tap tilt stick up or down and let go fast
+3. Link goes from dash straight to max-speed walk (shield up)
+
+* Double tapping forward also works. Works with every character
+
+## Kill confirms and loops
+| % | Route |
+|---|---|
+| {p:0%} | SideB -> short hop Z-drop Nair (IZAC) -> short hop Z-drop Dair |
+| {p:40–70%} | full hop Z-drop Nair (IZAC), fastfall, dash, short hop Z-drop, footstool -> {k:detonate} |
+| {p:60–70%+} | **Bomb loop:** short hop Z-drop, Fair / Bair (IZAC), fastfall, dash, repeat. End with {k:UpB} or {k:Z-drop Dair} |
+| {p:90%} | short hop Z-drop, land with Bair to catch it (ZAC), throw Bomb -> grab / jab |
+| Any | Bair1 -> {k:UpB} (simple) |
+| {p:Up to 80%} | Boomerang -> {k:Fair}, even with DI away |
+| {p:Under 75%} | Nair (or arrow) -> returning Boomerang -> Fair, fastfall -> {k:UpB}. Kills Mario before {p:75%} |
+| {p:Kill %} | Z-drop -> falling sour Nair catches the Bomb (ZAC) -> dash a tiny bit -> throw Bomb -> {k:detonate} |
+| {p:Fair -> UpB won't kill} | Bair -> Z-drop footstool: grab as you footstool, throw Bomb down to lock them, fastfall, {k:Fsmash} |
+| {p:Low %} | short hop Z-drop Nair (IZAC) -> Bomb resets them -> NB covers all options |
+| {p:Start} | holding Bomb: close SideB -> Z-drop Nair (ZAC, 1–2x) -> throw Bomb -> {k:detonate}. Big characters only |
+
+* Near the ledge: Fair, Ftilt or UpB {k:kill} at {p:under 100%}
+* Returning Boomerang -> Fair (not just Fair): Fair alone is easier but {k:kills later}. Can't see it? Listen for the whoosh when it turns back
+* Bomb kill: no dash = not a true combo, too much dash = your own Bomb hits you
+* (ZAC) / (IZAC) = how the aerial catches the Bomb. See [Techniques: ZAC](#techniques/8), [IZAC](#techniques/9), and Bomb basics
+
+### Bair cross-up combo (low %)
+1. Bair1
+2. Short hop Bair, fastfall
+3. Turnaround Dash
+4. Short hop Nair, fastfall ({g:true combo})
+5. grab -> Dthrow -> reverse Uptilt or full hop Nair
+
+* Floaty characters with DI away (Peach): grab won't connect
+* Full hop Nair chases on platforms or pushes them offstage. Add Nair / Fair on a missed tech
+
+### Bomb loop input
+* Buffer Jump + grab together = auto Z-drop on a short hop
+* Then tilt stick Fair / Bair right away (IZAC), fastfall, dash a few frames, repeat
+* End with UpB, or Z-drop Dair
+
+### Footstool Z-drop loop
+1. Short footstool, Z-drop as you footstool
+2. Fastfall
+3. Footstool again, double tap grab
+4. Land with Bair -> start the Z-drop Fair / Bair loop (IZAC)
+
+* Footstool out of shield {g:punishes cross-ups}, good at low % where the loop doesn't work
+* Z-drop Dair -> Z-drop Dair only if they don't DI away; Z-drop Nair or UpB finishes regardless of DI
+
+
 
 ## Ledge trap
 > **Plant the Bomb:** short hop Z-drop + double jump back, or Dthrow + dash away
@@ -455,52 +501,6 @@ Inputs are only shown on screen in the video. Tap a name to jump to it.
 * CPU Mario, behavior: Side Smash, your damage {p:55%}
 * Hold stick up when hit to fly far
 * L + R + A resets position
-
-## Kill confirms and loops
-| % | Route |
-|---|---|
-| {p:0%} | SideB -> short hop Z-drop Nair (IZAC) -> short hop Z-drop Dair |
-| {p:40–70%} | full hop Z-drop Nair (IZAC), fastfall, dash, short hop Z-drop, footstool -> {k:detonate} |
-| {p:60–70%+} | **Bomb loop:** short hop Z-drop, Fair / Bair (IZAC), fastfall, dash, repeat. End with {k:UpB} or {k:Z-drop Dair} |
-| {p:90%} | short hop Z-drop, land with Bair to catch it (ZAC), throw Bomb -> grab / jab |
-| Any | Bair1 -> {k:UpB} (simple) |
-| {p:Up to 80%} | Boomerang -> {k:Fair}, even with DI away |
-| {p:Under 75%} | Nair (or arrow) -> returning Boomerang -> Fair, fastfall -> {k:UpB}. Kills Mario before {p:75%} |
-| {p:Kill %} | Z-drop -> falling sour Nair catches the Bomb (ZAC) -> dash a tiny bit -> throw Bomb -> {k:detonate} |
-| {p:Fair -> UpB won't kill} | Bair -> Z-drop footstool: grab as you footstool, throw Bomb down to lock them, fastfall, {k:Fsmash} |
-| {p:Low %} | short hop Z-drop Nair (IZAC) -> Bomb resets them -> NB covers all options |
-| {p:Start} | holding Bomb: close SideB -> Z-drop Nair (ZAC, 1–2x) -> throw Bomb -> {k:detonate}. Big characters only |
-
-* Near the ledge: Fair, Ftilt or UpB {k:kill} at {p:under 100%}
-* Returning Boomerang -> Fair (not just Fair): Fair alone is easier but {k:kills later}. Can't see it? Listen for the whoosh when it turns back
-* Bomb kill: no dash = not a true combo, too much dash = your own Bomb hits you
-* (ZAC) / (IZAC) = how the aerial catches the Bomb. See [Techniques: ZAC](#techniques/8), [IZAC](#techniques/9), and Bomb basics
-
-### Bair cross-up combo (low %)
-1. Bair1
-2. Short hop Bair, fastfall
-3. Turnaround Dash
-4. Short hop Nair, fastfall ({g:true combo})
-5. grab -> Dthrow -> reverse Uptilt or full hop Nair
-
-* Floaty characters with DI away (Peach): grab won't connect
-* Full hop Nair chases on platforms or pushes them offstage. Add Nair / Fair on a missed tech
-
-### Bomb loop input
-* Buffer Jump + grab together = auto Z-drop on a short hop
-* Then tilt stick Fair / Bair right away (IZAC), fastfall, dash a few frames, repeat
-* End with UpB, or Z-drop Dair
-
-### Footstool Z-drop loop
-1. Short footstool, Z-drop as you footstool
-2. Fastfall
-3. Footstool again, double tap grab
-4. Land with Bair -> start the Z-drop Fair / Bair loop (IZAC)
-
-* Footstool out of shield {g:punishes cross-ups}, good at low % where the loop doesn't work
-* Z-drop Dair -> Z-drop Dair only if they don't DI away; Z-drop Nair or UpB finishes regardless of DI
-
-
 
 ## Matchup tierlist
 > Link's win rate vs each character (start.gg tournament sets, last 12 months, updated Dec 3, 2026). Overall: **47%**.
