@@ -346,25 +346,6 @@ Named by the Luigi Discord. When they're not in tumble yet ({p:~12%} on Corrin, 
 * From the ledge: normal options, Double jump aerial, Double jump Cyclone, Double jump fireball, Zair drift in
 - {r:Get hit before landing = you're probably dead}
 
-## Terms
-| Term | Meaning |
-|---|---|
-| Zair | plunger. Grab in the air |
-| Misfire | 1 in 10 Green Missile that goes much further and hits harder |
-| Cyclone | DB, Luigi Cyclone |
-| Zero to death | combo from {p:0%} to a kill off one grab |
-| PCF | Dthrow -> Dair -> Nair -> delayed Dair -> UpB at {p:7–18%} |
-| Double dash | Dthrow, dash, dash back, react to DI |
-| Sweetspot UpB | Super Jump Punch on the first frame, touching them: {k:kills}. Sourspot does 1% |
-| B-reverse | turn your special around in the air. See [Techniques](#techniques/5) |
-| RAR | turn around and jump back. See [Techniques](#techniques/1) |
-| Reposition | back off to roll distance during ledge trap |
-| 2-frame | hit them in the 2 frames after they grab the ledge |
-| Tumble | % where they can Air dodge out of hitstun |
-| DI / SDI | hold a direction to change where you fly / tap to slide out of multi-hits |
-| Parry | drop shield right as a hit lands: you can act fast |
-| Short hop aerial | press Jump + attack together: short hop and aerial in one input |
-
 ## Matchup tierlist
 > Luigi's win rate vs each character (start.gg tournament sets, last 12 months, updated Dec 5, 2026). Overall: **54%**.
 > Tap a portrait for that matchup's tips.
@@ -460,7 +441,27 @@ Named by the Luigi Discord. When they're not in tumble yet ({p:~12%} on Corrin, 
 @ Steve | {r:43%} | img/fighters/steve.webp | #luigi/vs/steve
 @ Ice Climbers | {r:42%} | img/fighters/ice-climbers.webp | #luigi/vs/ice-climbers
 
-## Sources
+## Terms and sources
+### Terms
+| Term | Meaning |
+|---|---|
+| Zair | plunger. Grab in the air |
+| Misfire | 1 in 10 Green Missile that goes much further and hits harder |
+| Cyclone | DB, Luigi Cyclone |
+| Zero to death | combo from {p:0%} to a kill off one grab |
+| PCF | Dthrow -> Dair -> Nair -> delayed Dair -> UpB at {p:7–18%} |
+| Double dash | Dthrow, dash, dash back, react to DI |
+| Sweetspot UpB | Super Jump Punch on the first frame, touching them: {k:kills}. Sourspot does 1% |
+| B-reverse | turn your special around in the air. See [Techniques](#techniques/5) |
+| RAR | turn around and jump back. See [Techniques](#techniques/1) |
+| Reposition | back off to roll distance during ledge trap |
+| 2-frame | hit them in the 2 frames after they grab the ledge |
+| Tumble | % where they can Air dodge out of hitstun |
+| DI / SDI | hold a direction to change where you fly / tap to slide out of multi-hits |
+| Parry | drop shield right as a hit lands: you can act fast |
+| Short hop aerial | press Jump + attack together: short hop and aerial in one input |
+
+### Sources
 1. [Smash Ultimate: Art of Luigi](https://www.youtube.com/watch?v=E7e7fYu2pdM)
 2. [Top 10 Mistakes that Luigi Players Make](https://www.youtube.com/watch?v=SRpCObeMTIY)
 3. [Luigi's Zero-to-Death Combo: In-Depth Tutorial](https://www.youtube.com/watch?v=lVWhQgZXO0k)
