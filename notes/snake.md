@@ -396,6 +396,26 @@ All are reads. Per-character lists are only shown in the video: tap a name to ju
 * Practice both in slow training speed first
 * B-reverse grenade is the useful one: hit on shield -> Bair follow-up depending on %
 
+## Terms
+| Term | Meaning |
+|---|---|
+| Out of shield | fastest moves after blocking an attack |
+| Landing lag | frames stuck on the ground if you land during the move |
+| Nade | grenade (NB) |
+| Cypher | the UpB drone. Breaks after {p:15.6%} total damage |
+| Cypher armor | breaks on one hit over {p:8.4%} |
+| Sticky | C4 stuck on a fighter |
+| Mortar | the Upsmash shell |
+| Z-catch | catch an item in the air with Jump + grab together |
+| Pancake | crouch / low profile: very short hurtbox |
+| Sharking | hitting through a platform from below (Uptilt) |
+| Cook | hold a grenade before throwing so it explodes sooner |
+
+### Movement
+* Crouch and crawl: low profile under many attacks, grabs and specials (Wii Fit Trainer's Sun Salutation, Mega Man's pellets)
+* Dtilt drops you into crouch faster
+* Angling the shield with the stick alone can roll you by accident: use two Shield inputs
+
 ## Matchup tierlist
 > Snake's win rate vs each character (start.gg tournament sets, last 12 months, updated Dec 3, 2026). Overall: **57%**.
 > Tap a portrait for that matchup's tips.
@@ -492,26 +512,7 @@ All are reads. Per-character lists are only shown in the video: tap a name to ju
 ### {tr:Hard} 45% or less (0)
 * No hard matchups in the data: R.O.B. is the lowest at 49%
 
-## Terms and sources
-### Terms
-| Term | Meaning |
-|---|---|
-| Nade | grenade (NB) |
-| Cypher | the UpB drone. Breaks after {p:15.6%} total damage |
-| Cypher armor | breaks on one hit over {p:8.4%} |
-| Sticky | C4 stuck on a fighter |
-| Mortar | the Upsmash shell |
-| Z-catch | catch an item in the air with Jump + grab together |
-| Pancake | crouch / low profile: very short hurtbox |
-| Sharking | hitting through a platform from below (Uptilt) |
-| Cook | hold a grenade before throwing so it explodes sooner |
-
-### Movement
-* Crouch and crawl: low profile under many attacks, grabs and specials (Wii Fit Trainer's Sun Salutation, Mega Man's pellets)
-* Dtilt drops you into crouch faster
-* Angling the shield with the stick alone can roll you by accident: use two Shield inputs
-
-### Sources
+## Sources
 1. [Smash Ultimate: Art of Snake](https://www.youtube.com/watch?v=MOSi3kG6H60)
 2. [Optimizing Snake's Down Throw](https://www.youtube.com/watch?v=5P0mqZoem9I)
 3. [Improve Your Grenade Usage And Timings](https://www.youtube.com/watch?v=Bn_BvrmXO6k)

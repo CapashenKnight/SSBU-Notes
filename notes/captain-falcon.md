@@ -3,7 +3,7 @@
 ## Game plan
 + 2nd fastest runner in the game (only Sonic is faster): you threaten from further away than almost anyone
 + Explosive combos from Nair1, Upair, Dthrow and Raptor Boost (SideB), finished with the knee
-+ Strong kill moves: knee (Fair sweetspot), Bair, Upsmash, Dair spike
++ Strong kill moves: knee, Bair, Upsmash, Dair spike
 + Great Edgeguard: weak knee, Bair, Dair, footstool, reverse UpB
 - Easy to combo: big, falls fast
 - Bad Disadvantage: linear UpB recovery, you need mix-ups to make it back
@@ -291,6 +291,8 @@ Land a spaced Bair low on their shield, then:
 ## Terms
 | Term | Meaning |
 |---|---|
+| Out of shield | fastest moves after blocking an attack |
+| Landing lag | frames stuck on the ground if you land during the move |
 | Knee | Fair sweetspot (the {k:kill} hit). Weak knee = the sourspot |
 | IDJ | instant double jump: jump, then jump again right away. See [Techniques](#techniques/7) |
 | Attack cancel | fastest way to buffer aerials. See [Techniques](#techniques/3) |
