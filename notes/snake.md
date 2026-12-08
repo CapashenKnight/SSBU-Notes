@@ -317,27 +317,6 @@ All are reads. Per-character lists are only shown in the video: tap a name to ju
 * Dthrow facing near the ledge: dash back covers {g:everything}. If they wait, you wait
 * Toe right on the ledge: nothing works there, just Fthrow
 
-## Getting off ledge
-| Option | When | Risk |
-|---|---|---|
-| Neutral getup | hard to punish the timing | {r:shortest range in the game} |
-| Getup attack | they're right there charging a smash | {r:shielded = punished} |
-| Roll | they stand near the ledge: roll -> Ftilt, or roll away to reset | – |
-| Ledge jump | Dair, or Double jump B-reverse grenade, UpB, C4 | {r:Snake in the air is weak} |
-| Drop + aerial | Dair, Nair, Fair back on stage | {r:landing lag} |
-
-* Ledge jump Dair: some aerials beat its hitbox
-
-### Advanced
-| Option | How | Use |
-|---|---|---|
-| [Ledge drop + Double jump](https://www.youtube.com/watch?v=Pqo8iwzqJoE&t=241s) | drop with tilt stick + Shield together, drift, Double jump | escape Fox / Wolf Bair camping, reach a platform |
-| [B-reverse grenade](https://www.youtube.com/watch?v=Pqo8iwzqJoE&t=314s) | back (let go), Jump, B-reverse, Shield | {g:grenade faces them}: their attack hits it |
-| [B-reverse C4 Bair](https://www.youtube.com/watch?v=Pqo8iwzqJoE&t=403s) | same, with DB, then instant Bair | surprise. {r:Bair shielded = punished} |
-
-* Practice both in slow training speed first
-* B-reverse grenade is the useful one: hit on shield -> Bair follow-up depending on %
-
 ## Ledge trap
 * Upsmash mortar at the ledge with different charge timings: covers many options
 * Beginner: just spam Upsmash spaced so the mortar lands where they hang
@@ -396,23 +375,26 @@ All are reads. Per-character lists are only shown in the video: tap a name to ju
 * C4 is also a ledge option to dodge Ledge traps
 * After losing a stock: jump offstage, toss grenades, C4 next to the ledge -> very hard to challenge
 
-## Terms
-| Term | Meaning |
-|---|---|
-| Nade | grenade (NB) |
-| Cypher | the UpB drone. Breaks after {p:15.6%} total damage |
-| Cypher armor | breaks on one hit over {p:8.4%} |
-| Sticky | C4 stuck on a fighter |
-| Mortar | the Upsmash shell |
-| Z-catch | catch an item in the air with Jump + grab together |
-| Pancake | crouch / low profile: very short hurtbox |
-| Sharking | hitting through a platform from below (Uptilt) |
-| Cook | hold a grenade before throwing so it explodes sooner |
+## Getting off ledge
+| Option | When | Risk |
+|---|---|---|
+| Neutral getup | hard to punish the timing | {r:shortest range in the game} |
+| Getup attack | they're right there charging a smash | {r:shielded = punished} |
+| Roll | they stand near the ledge: roll -> Ftilt, or roll away to reset | – |
+| Ledge jump | Dair, or Double jump B-reverse grenade, UpB, C4 | {r:Snake in the air is weak} |
+| Drop + aerial | Dair, Nair, Fair back on stage | {r:landing lag} |
 
-### Movement
-* Crouch and crawl: low profile under many attacks, grabs and specials (Wii Fit Trainer's Sun Salutation, Mega Man's pellets)
-* Dtilt drops you into crouch faster
-* Angling the shield with the stick alone can roll you by accident: use two Shield inputs
+* Ledge jump Dair: some aerials beat its hitbox
+
+### Advanced
+| Option | How | Use |
+|---|---|---|
+| [Ledge drop + Double jump](https://www.youtube.com/watch?v=Pqo8iwzqJoE&t=241s) | drop with tilt stick + Shield together, drift, Double jump | escape Fox / Wolf Bair camping, reach a platform |
+| [B-reverse grenade](https://www.youtube.com/watch?v=Pqo8iwzqJoE&t=314s) | back (let go), Jump, B-reverse, Shield | {g:grenade faces them}: their attack hits it |
+| [B-reverse C4 Bair](https://www.youtube.com/watch?v=Pqo8iwzqJoE&t=403s) | same, with DB, then instant Bair | surprise. {r:Bair shielded = punished} |
+
+* Practice both in slow training speed first
+* B-reverse grenade is the useful one: hit on shield -> Bair follow-up depending on %
 
 ## Matchup tierlist
 > Snake's win rate vs each character (start.gg tournament sets, last 12 months, updated Dec 3, 2026). Overall: **57%**.
@@ -510,7 +492,26 @@ All are reads. Per-character lists are only shown in the video: tap a name to ju
 ### {tr:Hard} 45% or less (0)
 * No hard matchups in the data: R.O.B. is the lowest at 49%
 
-## Sources
+## Terms and sources
+### Terms
+| Term | Meaning |
+|---|---|
+| Nade | grenade (NB) |
+| Cypher | the UpB drone. Breaks after {p:15.6%} total damage |
+| Cypher armor | breaks on one hit over {p:8.4%} |
+| Sticky | C4 stuck on a fighter |
+| Mortar | the Upsmash shell |
+| Z-catch | catch an item in the air with Jump + grab together |
+| Pancake | crouch / low profile: very short hurtbox |
+| Sharking | hitting through a platform from below (Uptilt) |
+| Cook | hold a grenade before throwing so it explodes sooner |
+
+### Movement
+* Crouch and crawl: low profile under many attacks, grabs and specials (Wii Fit Trainer's Sun Salutation, Mega Man's pellets)
+* Dtilt drops you into crouch faster
+* Angling the shield with the stick alone can roll you by accident: use two Shield inputs
+
+### Sources
 1. [Smash Ultimate: Art of Snake](https://www.youtube.com/watch?v=MOSi3kG6H60)
 2. [Optimizing Snake's Down Throw](https://www.youtube.com/watch?v=5P0mqZoem9I)
 3. [Improve Your Grenade Usage And Timings](https://www.youtube.com/watch?v=Bn_BvrmXO6k)
