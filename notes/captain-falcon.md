@@ -63,6 +63,8 @@ Land a spaced Bair low on their shield, then:
 > **Falcon Punch (NB):** strong but situational. Use it on shield breaks. You can turn it around during the punch for more power
 
 ## Move cheat sheet
+> **Startup** = frames until the move hits. **On shield** = frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish.
+
 | Move | Use | Startup | On shield |
 |---|---|---|---|
 | jab | fast get-off-me, run-up jab is a low-risk approach, jab3 {k:kills} late | 3 | jab1 -11, {r:jab3 -20} |
@@ -289,8 +291,6 @@ Land a spaced Bair low on their shield, then:
 ## Terms
 | Term | Meaning |
 |---|---|
-| Startup | frames until the move hits (Move cheat sheet) |
-| On shield | frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish |
 | Out of shield | fastest moves after blocking an attack |
 | Landing lag | frames stuck on the ground if you land during the move |
 | Knee | Fair sweetspot (the {k:kill} hit). Weak knee = the sourspot |

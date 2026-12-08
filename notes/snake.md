@@ -59,6 +59,8 @@ Good Snakes switch between these depending on matchup, % and position.
 > **Keep it simple:** avoid getting grabbed (spot dodge, jump, roll), plan grenades / C4 / Nikita around their strengths. You don't need to win every neutral interaction.
 
 ## Move cheat sheet
+> **Startup** = frames until the move hits. **On shield** = frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish.
+
 | Move | Use | Startup | On shield |
 |---|---|---|---|
 | jab | fastest ground move, punish spot dodge, getups | 3 | jab1 -8, {r:jab3 -32} |
@@ -397,8 +399,6 @@ All are reads. Per-character lists are only shown in the video: tap a name to ju
 ## Terms
 | Term | Meaning |
 |---|---|
-| Startup | frames until the move hits (Move cheat sheet) |
-| On shield | frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish |
 | Out of shield | fastest moves after blocking an attack |
 | Landing lag | frames stuck on the ground if you land during the move |
 | Nade | grenade (NB) |

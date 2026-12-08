@@ -46,6 +46,8 @@
 | {tr:Disadvantage} | Double jump / fastfall / airdodge to land, Bomb recovery |
 
 ## Move cheat sheet
+> **Startup** = frames until the move hits. **On shield** = frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish.
+
 | Move | Use | Startup | On shield |
 |---|---|---|---|
 | Nair | pressure, edgeguard | 7 | {g:-1 spaced} |
@@ -495,8 +497,6 @@ Inputs are only shown on screen in the video. Tap a name to jump to it.
 ## Terms
 | Term | Meaning |
 |---|---|
-| Startup | frames until the move hits (Move cheat sheet) |
-| On shield | frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish |
 | Out of shield | fastest moves after blocking an attack |
 | Landing lag | frames stuck on the ground if you land during the move |
 | Z-drop | let go of the Bomb in the air with grab: it drops straight down |

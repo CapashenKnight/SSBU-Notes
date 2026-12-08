@@ -46,6 +46,8 @@
 > Expect people to camp you. Don't approach every time: wait for your turn with fireball and Zair.
 
 ## Move cheat sheet
+> **Startup** = frames until the move hits. **On shield** = frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish.
+
 | Move | Use | Startup | On shield |
 |---|---|---|---|
 | jab | {g:fastest move}: get-off-me, sets up tech chases | 2 | -13 |
@@ -347,8 +349,6 @@ Named by the Luigi Discord. When they're not in tumble yet ({p:~12%} on Corrin, 
 ## Terms
 | Term | Meaning |
 |---|---|
-| Startup | frames until the move hits (Move cheat sheet) |
-| On shield | frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish |
 | Out of shield | fastest moves after blocking an attack |
 | Landing lag | frames stuck on the ground if you land during the move |
 | Zair | plunger. Grab in the air |
