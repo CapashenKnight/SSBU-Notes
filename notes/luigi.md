@@ -334,7 +334,7 @@ Named by the Luigi Discord. When they're not in tumble yet ({p:~12%} on Corrin, 
 * Common mistake: {r:SideB next to the stage}: drift in and UpB instead. SideB close is slow and predictable
 * SideB far away is fine, and a mix-up
 * Too far into the wall = you get stuck. 50/50 to tech
-* Misfire goes much further (and {k:kills} in neutral), but can send you under the stage
+* Misfire: about 1 in 10. Goes much further (and {k:kills} in neutral), but can send you under the stage
 
 ### Fireballs offstage
 * One fireball while recovering is fine
