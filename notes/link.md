@@ -46,8 +46,6 @@
 | {tr:Disadvantage} | Double jump / fastfall / airdodge to land, Bomb recovery |
 
 ## Move cheat sheet
-> **Startup** = frames until the move hits. **On shield** = frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish.
-
 | Move | Use | Startup | On shield |
 |---|---|---|---|
 | Nair | pressure, edgeguard | 7 | {g:-1 spaced} |
@@ -82,7 +80,6 @@
 * Fair: hitting only the first swing is generally bad
 
 ### Out of shield
-Fastest moves after blocking an attack.
 | Option | Frames |
 |---|---|
 | UpB | 7 (front hit only), {r:-56 if blocked} |
@@ -93,7 +90,6 @@ Fastest moves after blocking an attack.
 | Drop shield | 11 |
 
 ### Landing lag
-Frames stuck on the ground if you land during the move.
 | Move | Landing lag |
 |---|---|
 | Nair | {g:6} |
@@ -245,11 +241,8 @@ Frames stuck on the ground if you land during the move.
 * Z-drop on fire recoveries right away
 
 ### Catching the Bomb (ZAC / IZAC)
-> Z-drop the Bomb, then an aerial catches it again: you attack **and** keep the Bomb. How it works: [Techniques: ZAC](#techniques/8) and [Techniques: IZAC](#techniques/9).
-| Label in these notes | Means |
-|---|---|
-| (IZAC) | Z-drop + aerial while rising, right after Jump |
-| (ZAC) | Z-drop + aerial at the peak or while falling |
+> Z-drop the Bomb, then an aerial catches it again: you attack **and** keep the Bomb. (IZAC) = rising, (ZAC) = peak or falling. How it works: [Techniques: ZAC](#techniques/8) and [Techniques: IZAC](#techniques/9).
+
 * Do the aerial right after the Z-drop
 * {r:Link has a Zair}: let go of grab fully before the aerial, or you get Zair instead of the catch
 * Falling fast (fastfall) = the Bomb can't keep up. Use IZAC (rising) instead
@@ -358,7 +351,6 @@ Anything moves the Bomb: tilts, Fair, Arrow, Boomerang.
 * Near the ledge: Fair, Ftilt or UpB {k:kill} at {p:under 100%}
 * Returning Boomerang -> Fair (not just Fair): Fair alone is easier but {k:kills later}. Can't see it? Listen for the whoosh when it turns back
 * Bomb kill: no dash = not a true combo, too much dash = your own Bomb hits you
-* (ZAC) / (IZAC) = how the aerial catches the Bomb. See [Techniques: ZAC](#techniques/8), [IZAC](#techniques/9), and Bomb basics
 
 ### Bair cross-up combo (low %)
 1. Bair1
@@ -383,8 +375,6 @@ Anything moves the Bomb: tilts, Fair, Arrow, Boomerang.
 
 * Footstool out of shield {g:punishes cross-ups}, good at low % where the loop doesn't work
 * Z-drop Dair -> Z-drop Dair only if they don't DI away; Z-drop Nair or UpB finishes regardless of DI
-
-
 
 ## Ledge trap
 > **Plant the Bomb:** short hop Z-drop + double jump back, or Dthrow + dash away
@@ -501,6 +491,39 @@ Inputs are only shown on screen in the video. Tap a name to jump to it.
 * CPU Mario, behavior: Side Smash, your damage {p:55%}
 * Hold stick up when hit to fly far
 * L + R + A resets position
+
+## Terms
+| Term | Meaning |
+|---|---|
+| Startup | frames until the move hits (Move cheat sheet) |
+| On shield | frames you are behind when they block it. Closer to 0 is safer; around -8 or worse, most characters can punish |
+| Out of shield | fastest moves after blocking an attack |
+| Landing lag | frames stuck on the ground if you land during the move |
+| Z-drop | let go of the Bomb in the air with grab: it drops straight down |
+| IZAC | Z-drop + aerial while rising, right after Jump: the aerial catches the Bomb. See [Techniques](#techniques/9) |
+| ZAC | Z-drop + aerial at the peak or while falling: the aerial catches the Bomb. See [Techniques](#techniques/8) |
+| Detonate | DB with a Bomb out: blows it up |
+| Bomb recovery | blow yourself up with your own Bomb for an extra boost. See Recovery |
+| Sweet / Sour | Nair's strong early hit / weaker late hit |
+| Spaced | hit with the tip, as far from them as possible |
+| Cross-up | land on the other side of their shield |
+| Shield poke | hit a part of them the shrinking shield no longer covers |
+| Parry | drop shield right as a hit lands: you can act fast |
+| Tech | Shield as you hit the ground or a wall: recover right away. Tech in / away / in place / miss tech = where they go |
+| Tech chase | follow them after they land and react to how they get up |
+| Set knockback | launches the same distance at every % |
+| True combo | they can't escape between the hits |
+| Footstool | jump on their head: Jump while touching them in the air |
+| B-reverse | turn your special around in the air. See [Techniques](#techniques/5) |
+| Wavebounce | B-reverse that also flips your momentum. See [Techniques](#techniques/6) |
+| DI / SDI | hold a direction to change where you fly / tap to slide out of multi-hits |
+| 2-frame | hit them in the 2 frames after they grab the ledge |
+| Stall | they hang on or regrab the ledge to wait out your trap |
+| Burst option | fast move that covers a lot of distance |
+| Whiff punish | hit them after their attack misses |
+| Anti-air | hit them as they jump at you |
+| Autocancel | aerial that lands with no landing lag at that timing |
+| Buffer | press the next input early so it comes out on the first possible frame |
 
 ## Matchup tierlist
 > Link's win rate vs each character (start.gg tournament sets, last 12 months, updated Dec 3, 2026). Overall: **47%**.
