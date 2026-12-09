@@ -294,12 +294,23 @@ Land a spaced Bair low on their shield, then:
 
 ### Landing Fair
 * {r:The strong Fair is only 1 frame (frame 14).} After that it's the weak Fair. Hit them with the tip of Fair at that moment
-* **Short hop Fair:** they're just above your head. Jump, Fair right away
+* **Short hop Fair:** they're just above your head. Short hop, **wait a moment**, then Fair. {r:Fair right away usually misses or gets the weak hit}
 * **Full hop Fair:** they're higher. Hold Jump and press Fair only once you've left the ground. {r:Fair pressed during the jump start turns it into a Short hop}
 * **IDJ Fair:** Jump, IDJ, Fair as the last button. See [Techniques: IDJ](#techniques/7)
 * **Run-off platform Fair:** run off the platform edge without jumping, Fair as you drop. Full power, no Short hop damage cut
 * **Drop-down platform Fair:** stand on the platform, hold down to drop through, Fair
 * Landing lag on Fair is {r:18}: a missed Fair near them gets punished
+
+### Confirms into Fair
+| Starter | How | % (Mario weight) |
+|---|---|---|
+| Nair1 | land Nair1 low, then Full hop Fair (or Short hop, wait, Fair) | {g:almost every %} |
+| falling Upair | hit with the front of Upair (not the back) while falling, low | big characters. {r:Not on tiny ones} like Pichu |
+| Dair | Dair a grounded opponent so they bounce up, land, Fair | {p:70–80%} |
+| Raptor Boost | ground hit -> IDJ Fair. {r:Only DI in or no DI}, misses frame 2 Air dodges | {p:60%} |
+| Dair -> Raptor Boost | Dair bounces them up, Raptor Boost hits them **in the air**, IDJ Fair. Works on {g:every DI}, only SDI escapes | {p:45–50%} |
+* Hit the starter **as you fall, as close to the ground as you can**: you land sooner and have time for Fair
+* If you don't think Fair will get the strong hit, go for Bair or Upair instead
 
 ## Ledge trap
 * Bair, dash away: beats every out of shield option
@@ -464,9 +475,10 @@ Land a spaced Bair low on their shield, then:
 4. [Week of Falcon Buffs Day 1: Flat IDJ Combo Guide](https://www.youtube.com/watch?v=dZ6PB0rXSuc)
 5. [In Depth Guide for Captain Falcon's Nair 1](https://www.youtube.com/watch?v=kf2n5ImjuVQ)
 6. [Dart Feld's Captain Falcon IDJ Combo Guide](https://www.youtube.com/watch?v=K8cnTBl8OEc)
-7. [Captain Falcon matchup chart and tips (smashmatchup.com)](https://smashmatchup.com/m/captain_falcon)
-8. [Captain Falcon frame data (ultimateframedata.com)](https://ultimateframedata.com/captain_falcon)
-9. Home screen sprite: costume 2 render (red helmet, black suit) from smashbros.com
+7. [How to use Falcon knee (ProofBlock)](https://www.youtube.com/watch?v=CdoijOtSe2s)
+8. [Captain Falcon matchup chart and tips (smashmatchup.com)](https://smashmatchup.com/m/captain_falcon)
+9. [Captain Falcon frame data (ultimateframedata.com)](https://ultimateframedata.com/captain_falcon)
+10. Home screen sprite: costume 2 render (red helmet, black suit) from smashbros.com
 
 ### Color key
 {tg:safe / good} {tr:unsafe / risky} {tk:kill} {tp:percent}
