@@ -59,7 +59,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Do
 + Bowser is big: every combo and Nair string hits him
 + Upair juggles: few safe ways down for him
-+ The knee is the finisher: he is heavy, so wait for a clean sweetspot
++ Fair is the finisher: he is heavy, so wait for a clean sweetspot
 
 ### Watch out
 - His UpB out of shield is fast: don't land on his shield
@@ -111,7 +111,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Do
 + Pyra is slow: rush her down and get grabs
 + Edgeguard Pyra: her UpB is linear, Dair or Bair it
-+ Mythra is light: knee and Upsmash kill early
++ Mythra is light: Fair and Upsmash kill early
 
 ### Watch out
 - Mythra is fast and her Foresight (DB) punishes reads: don't just guess dodges
@@ -161,7 +161,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 > Best stage: Small Battlefield at {p:53%} (19–17 in 36 games)
 
 ### Do
-+ Sora is light: knee and Upsmash kill early
++ Sora is light: Fair and Upsmash kill early
 + Use run speed to get in, he is floaty and easy to juggle with Upair
 + Edgeguard his recovery from below with Upair or Dair from above
 
@@ -187,7 +187,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 > Best stage: Town and City at {p:67%} (8–4 in 12 games) (small sample)
 
 ### Do
-+ Kirby is light: Upsmash and knee kill early
++ Kirby is light: Upsmash and Fair kill early
 + He is slow in the air: go in and out, then punish
 + Edgeguard: he has many jumps but Final Cutter (UpB) is easy to hit
 
@@ -239,7 +239,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 > Best stage: Small Battlefield at {p:52%} (21 games)
 
 ### Do
-+ Mewtwo is light and has a big hurtbox: combos and knees kill early
++ Mewtwo is light and has a big hurtbox: combos and Fair kill early
 + Run in when he charges Shadow Ball
 + Juggle with Upair: he is floaty
 
@@ -289,7 +289,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 > Best stage: Town and City at {p:80%} (10 games) (small sample)
 
 ### Do
-+ Get her off stage: she is light and dies early to knee and Bair
++ Get her off stage: she is light and dies early to Fair and Bair
 + Shield or spot dodge her early combo moves (SideB, UpB), then punish
 + Get out of her combos early: tech or air dodge out
 
@@ -329,7 +329,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Do
 + Stay grounded: her aerials are fast, don't chase her in the air
 + Punish Flip Jump (DB) landing
-+ She is light: knee kills early
++ She is light: Fair kills early
 
 ### Watch out
 - Her Paralyzer (NB) stuns you: don't jump into it
@@ -341,7 +341,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 
 ### Do
 + Be patient: he is small and hard to hit, wait for whiffs
-+ Pikachu is light: knee kills early
++ Pikachu is light: Fair kills early
 + Run through thunder jolt with your speed
 
 ### Watch out
@@ -378,7 +378,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 > Best stage: Small Battlefield at {p:78%} (9 games) (small sample)
 
 ### Do
-+ Duck Hunt is light: knee kills early
++ Duck Hunt is light: Fair kills early
 + Run past can and clay shooting, punish the setup
 + Edgeguard his slow UpB
 
@@ -455,7 +455,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 > Best stage: Pokémon Stadium 2 at {p:72%} (18 games) (small sample)
 
 ### Do
-+ Mr. G&W is very light: knee and Upsmash kill early
++ Mr. G&W is very light: Fair and Upsmash kill early
 + Bait and punish: his moves have big ending lag
 + Go off stage: his recovery can't be hit at the start but Dair catches the end
 
@@ -505,7 +505,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 > Best stage: Pokémon Stadium 2 at {p:73%} (15 games) (small sample)
 
 ### Do
-+ He is light: knee kills early
++ He is light: Fair kills early
 + Run in after the arrow or bomb is out
 + Edgeguard his UpB from the side
 
@@ -581,7 +581,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 > Best stage: Pokémon Stadium 2 at {p:53%} (15 games) (small sample)
 
 ### Do
-+ He is light: knee kills early
++ He is light: Fair kills early
 + Shield his fast aerials, punish the landing
 + Edgeguard: he has many jumps, but you can hit him low
 
@@ -594,7 +594,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 > Best stage: Pokémon Stadium 2 at {p:38%} (8 games) (small sample)
 
 ### Do
-+ She is light: kill early with the knee
++ She is light: kill early with Fair
 + Be patient: punish needles and Bouncing Fish landings
 + Upair juggles
 
@@ -724,7 +724,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 > Best stage: Small Battlefield at {p:73%} (15 games) (small sample)
 
 ### Do
-+ Pichu is the lightest: one knee kills
++ Pichu is the lightest: one Fair kills
 + Be patient: punish when his moves miss
 + Pichu takes damage from his own moves: let him hurt himself
 
@@ -800,7 +800,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 > Best stage: Final Destination at {p:55%} (11 games) (small sample)
 
 ### Do
-+ He is light: knee kills early
++ He is light: Fair kills early
 + Edgeguard: Hydro Pump is easy to hit
 + Juggle with Upair
 
@@ -878,7 +878,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 ### Do
 + Kill Luma first, then rush her down
 + Edgeguard: Launch Star has no hitbox
-+ She is light: knee kills early
++ She is light: Fair kills early
 
 ### Watch out
 - Luma blocks your approach
@@ -941,7 +941,7 @@ Opened from the Matchup tierlist page. Section header: '## slug: Name'.
 > Best stage: Pokémon Stadium 2 at {p:52%} (21 games)
 
 ### Do
-+ He is light: knee kills early
++ He is light: Fair kills early
 + Edgeguard: Winged Pikmin is slow
 + Rush him when he has few Pikmin
 

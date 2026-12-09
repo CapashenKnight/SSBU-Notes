@@ -2,9 +2,9 @@
 
 ## Game plan
 + 2nd fastest runner in the game (only Sonic is faster): you threaten from further away than almost anyone
-+ Explosive combos from Nair1, Upair, Dthrow and Raptor Boost (SideB), finished with the knee
-+ Strong kill moves: knee, Bair, Upsmash, Dair spike
-+ Great Edgeguard: weak knee, Bair, Dair, footstool, reverse UpB
++ Explosive combos from Nair1, Upair, Dthrow and Raptor Boost (SideB), finished with Fair
++ Strong kill moves: Fair, Bair, Upsmash, Dair spike
++ Great Edgeguard: weak Fair, Bair, Dair, footstool, reverse UpB
 - Easy to combo: big, falls fast
 - Bad Disadvantage: linear UpB recovery, you need mix-ups to make it back
 - Few safe moves on shield: Dash attack, Raptor Boost and Falcon Kick (DB) all lose to shield
@@ -50,15 +50,15 @@ Land a spaced Bair low on their shield, then:
 | | |
 |---|---|
 | {ty:Neutral} | burst range, spaced Bair, Nair1 on shield, whiff punish with Dash attack and Raptor Boost |
-| {tg:Advantage} | Nair1 / Dthrow / Raptor Boost combos -> knee. Offstage: weak knee, Bair, Dair, footstool |
+| {tg:Advantage} | Nair1 / Dthrow / Raptor Boost combos -> Fair. Offstage: weak Fair, Bair, Dair, footstool |
 | {tr:Disadvantage} | accept some hits, recover low, mix up UpB timing and drift |
 
 ### Game plan by %
 | % | Go for |
 |---|---|
 | {p:0–30%} | Dthrow -> Nair or Upair, Nair1 -> anything, Raptor Boost -> aerials |
-| {p:30–60%} | IDJ Upair -> Upair -> knee, Nair1 -> delayed aerial -> knee |
-| {p:60%+} | knee, Bair, Upsmash, Nair1 -> knee / Dair, Bthrow at the ledge |
+| {p:30–60%} | IDJ Upair -> Upair -> Fair, Nair1 -> delayed aerial -> Fair |
+| {p:60%+} | Fair, Bair, Upsmash, Nair1 -> Fair / Dair, Bthrow at the ledge |
 
 > **Falcon Punch (NB):** strong but situational. Use it on shield breaks. You can turn it around during the punch for more power
 
@@ -76,9 +76,9 @@ Land a spaced Bair low on their shield, then:
 | Upsmash | {g:best smash}: huge hitbox, combos low %, {k:kills} with both hits | 22 | -17 / {g:-7 hit 2} |
 | Dsmash | covers both sides, rolls, tech chase, ledge | 19 / 29 | -19 / {g:-7 hit 2} |
 | Nair | {g:best move}: combo starter, Nair1 combos into everything | 7 | {g:-4} |
-| Fair (knee) | {k:main kill move}. Weak knee = Edgeguard tool | 14 | -10 / {r:-15 weak} |
+| Fair | {k:main kill move}. Weak Fair = Edgeguard tool | 14 | -10 / {r:-15 weak} |
 | Bair | spacing, {k:kills}, get-off-me, weak Bair -> Raptor Boost | 10 | {g:-5} |
-| Upair | combo and juggle tool, combos into itself and into knee | 7 | -6 |
+| Upair | combo and juggle tool, combos into itself and into Fair | 7 | -6 |
 | Dair | {k:spike}, combo starter at mid %, beats low ground options | 16 | -7 |
 | NB | Falcon Punch: shield breaks only | 53 | {r:-28} |
 | SideB | Raptor Boost: {g:armor on the punch}, combos at every % | 5 (+armor punch) | {r:-12} |
@@ -95,8 +95,8 @@ Land a spaced Bair low on their shield, then:
 * Dash attack: they must Air dodge it, so read the Air dodge
 * Upsmash: low end lag, hard to whiff punish. Use it often
 * Dsmash after losing a stock: run at them and Dsmash, it covers standing, running and rolling behind you
-* Weak knee nudges people further offstage: {k:kills} recoveries like Mario, Marth, Lucina
-* Weak knee -> Nair as an Edgeguard
+* Weak Fair nudges people further offstage: {k:kills} recoveries like Mario, Marth, Lucina
+* Weak Fair -> Nair as an Edgeguard
 * Dair sourspot sends to the side: rare, but an "oops I win"
 * Falcon Kick in the air is a landing mix-up. Offstage it is a suicide kill
 
@@ -160,16 +160,16 @@ Land a spaced Bair low on their shield, then:
 * back away -> Nair1 again or anti-air
 * jab to beat fast defensive options
 * grab or UpB if they keep shielding
-* Shield break try: Nair1, Uptilt or jab1 + jab2, then drop with the knee
+* Shield break try: Nair1, Uptilt or jab1 + jab2, then drop with Fair
 
 ### Nair1 follow-ups by %
 | % | Go for |
 |---|---|
 | {p:0%} | Nair1 combos into every aerial and smash: more Nair, Fair, Bair, Upsmash -> aerials |
-| {p:25%+} | Short hop, wait a moment, Nair1 or Upair -> IDJ aerials -> knee. **Delay your aerials** |
-| {p:50%} | {k:kill %}: Nair1 -> delayed aerial -> more aerials -> knee. Reverse Upair -> Bair |
-| {p:75%} | Nair1 -> knee, UpB or Dair: 2–3 hit {k:kill confirms} |
-| {p:100%} | Nair1 -> knee, Bair, UpB, Dair still work depending on rage and their DI |
+| {p:25%+} | Short hop, wait a moment, Nair1 or Upair -> IDJ aerials -> Fair. **Delay your aerials** |
+| {p:50%} | {k:kill %}: Nair1 -> delayed aerial -> more aerials -> Fair. Reverse Upair -> Bair |
+| {p:75%} | Nair1 -> Fair, UpB or Dair: 2–3 hit {k:kill confirms} |
+| {p:100%} | Nair1 -> Fair, Bair, UpB, Dair still work depending on rage and their DI |
 * Nair2 alone can {k:kill} offstage when a Dair read is too risky
 
 ### How to do the follow-ups
@@ -178,7 +178,7 @@ Land a spaced Bair low on their shield, then:
 3. Pick the aerial for their % (table above)
 * {p:0–25%:} they barely move. Short hop and press the aerial right away
 * {p:25%+:} Short hop, **wait a split second**, then the aerial. Too early and you hit them before they're in the right spot, so the next hit isn't true
-* Then IDJ aerials -> knee: see [IDJ Upair combo](#captain-falcon/6) and [Techniques: IDJ](#techniques/7)
+* Then IDJ aerials -> Fair: see [IDJ Upair combo](#captain-falcon/6) and [Techniques: IDJ](#techniques/7)
 * **Reverse Upair:** do the Upair facing away from them (turn around first, or use [RAR](#techniques/1)). It sends them behind you, right into Bair
 
 ## Raptor Boost
@@ -196,10 +196,10 @@ Land a spaced Bair low on their shield, then:
 |---|---|
 | away | Dash Nair, send them offstage |
 | in / no DI | Short hop, slightly delayed aerial: the 2nd hit is always true |
-| any, mid % | IDJ Nair -> land Upair, or jump + IDJ + knee ({p:specific %}, easier vs slow Air dodges) |
+| any, mid % | IDJ Nair -> land Upair, or jump + IDJ + Fair ({p:specific %}, easier vs slow Air dodges) |
 * **How (in / no DI):** don't press the aerial with the jump. Short hop, then press it a moment later
-* **IDJ knee off Raptor Boost:** Jump, IDJ and Fair all as fast as possible. Frame perfect, specific % only. Easier vs slow Air dodges (frame 4), almost impossible vs frame 2
-* Raptor Boost -> knee is not a true combo, but most characters have no option fast enough to escape it
+* **IDJ Fair off Raptor Boost:** Jump, IDJ and Fair all as fast as possible. Frame perfect, specific % only. Easier vs slow Air dodges (frame 4), almost impossible vs frame 2
+* Raptor Boost -> Fair is not a true combo, but most characters have no option fast enough to escape it
 * At very high % it still sets up juggles and kills
 
 ### In the air
@@ -236,7 +236,7 @@ Land a spaced Bair low on their shield, then:
 * Short hop Upair done right away autocancels: you land with no lag, ready for the next hit (a very early fastfall can cost you that)
 
 ## IDJ Upair combo
-> The core: **IDJ Upair -> falling Upair -> knee**. Starters: Dthrow, Raptor Boost, Nair1, Short hop Upair + fastfall. How to IDJ: see [Techniques: IDJ](#techniques/7).
+> The core: **IDJ Upair -> falling Upair -> Fair**. Starters: Dthrow, Raptor Boost, Nair1, Short hop Upair + fastfall. How to IDJ: see [Techniques: IDJ](#techniques/7).
 
 ### Step by step
 1. Starter puts them a bit above your head (Dthrow, Raptor Boost, Nair1)
@@ -244,49 +244,49 @@ Land a spaced Bair low on their shield, then:
 3. Fastfall window 1 (below)
 4. Upair again while falling. Hit it as low as you can without missing
 5. Fastfall window 2, during the hit
-6. Land, dash under them if needed, then Short hop or Full hop knee (see [Knee finishers](#captain-falcon/7))
+6. Land, dash under them if needed, then Short hop or Full hop Fair (see [Fair finishers](#captain-falcon/7))
 * Best range: about {p:30–60%}. Rage and heavy or fast-falling opponents make it work lower
 
 ### Two fastfall windows
 1. Before the 2nd Upair: fastfall, but not too low or you miss Upair's first frames (it starts sideways and swings up)
 2. After the 2nd Upair: fastfall **during the hitlag** of the 2nd Upair, not during its startup
 * Aerials stop a fastfall, so you may need both windows
-* The sooner you land after the 2nd Upair, the more time you have to start the knee
+* The sooner you land after the 2nd Upair, the more time you have to start Fair
 
 ### Height check
-* {r:Never launch them higher than your IDJ height} until the knee
-* After the first IDJ Upair, if they are at your height or higher: drop the knee, go to the backup
+* {r:Never launch them higher than your IDJ height} until Fair
+* After the first IDJ Upair, if they are at your height or higher: skip Fair, go to the backup
 * DI away mid-combo trades height for distance: good for you, you can cover the distance
-* Watch for Double jump rings: they gain height and break the knee. Send them offstage instead
+* Watch for Double jump rings: they gain height and Fair misses. Send them offstage instead
 
 ### Backup plan
 * Reverse UpB or Bair
 * Send them offstage and Edgeguard
 * At low % the two Upairs aren't true: expect them to press a button. An early 2nd fastfall keeps you safe from their mash
 
-## Knee finishers
-> If they DI well, the usual Short hop or Full hop knee misses or gets the weak knee, and you get punished. Pick the finisher for their DI.
+## Fair finishers
+> If they DI well, the usual Short hop or Full hop Fair misses or gets the weak Fair, and you get punished. Pick the finisher for their DI.
 
 | They DI | Finisher |
 |---|---|
-| none | Short hop or Full hop knee, moving forward or standing still |
-| down (low %) | wait a few % for a more vertical launch, or IDJ knee |
-| down (heavies, fast fallers) | Dthrow -> Nair1 -> SideB -> IDJ Upair -> Nair1 -> SideB -> knee |
+| none | Short hop or Full hop Fair, moving forward or standing still |
+| down (low %) | wait a few % for a more vertical launch, or IDJ Fair |
+| down (heavies, fast fallers) | Dthrow -> Nair1 -> SideB -> IDJ Upair -> Nair1 -> SideB -> Fair |
 | down, near a platform | reverse IDJ combos, or Upair x3 if IDJ lands you too early |
-| away | **run-off platform knee**: counts as a full knee, more damage and knockback |
-| up or in at the last moment | drop-down platform knee: kills a bit earlier |
-| away, perfect DI | Short hop / Full hop knee usually miss: use IDJ knee |
-* Light characters can SDI out of the run-off knee: delay the falling Upair a little
-* Missed the platform: Nair1, run-off Upair -> knee
+| away | **run-off platform Fair**: full power (no Short hop damage cut): more damage and knockback |
+| up or in at the last moment | drop-down platform Fair: kills a bit earlier |
+| away, perfect DI | Short hop / Full hop Fair usually miss: use IDJ Fair |
+* Light characters can SDI out of the run-off Fair: delay the falling Upair a little
+* Missed the platform: Nair1, run-off Upair -> Fair
 
-### Landing the knee
-* {r:The strong knee is only 1 frame (frame 14).} After that it's the weak knee. Hit them with the tip of the knee at that moment
-* **Short hop knee:** they're just above your head. Jump, Fair right away
-* **Full hop knee:** they're higher. Hold Jump and press Fair only once you've left the ground. {r:Fair pressed during the jump start turns it into a Short hop}
-* **IDJ knee:** Jump, IDJ, Fair as the last button. See [Techniques: IDJ](#techniques/7)
-* **Run-off platform knee:** run off the platform edge without jumping, Fair as you drop. Counts as a full knee
-* **Drop-down platform knee:** stand on the platform, hold down to drop through, Fair
-* Landing lag on Fair is {r:18}: a missed knee near them gets punished
+### Landing Fair
+* {r:The strong Fair is only 1 frame (frame 14).} After that it's the weak Fair. Hit them with the tip of Fair at that moment
+* **Short hop Fair:** they're just above your head. Jump, Fair right away
+* **Full hop Fair:** they're higher. Hold Jump and press Fair only once you've left the ground. {r:Fair pressed during the jump start turns it into a Short hop}
+* **IDJ Fair:** Jump, IDJ, Fair as the last button. See [Techniques: IDJ](#techniques/7)
+* **Run-off platform Fair:** run off the platform edge without jumping, Fair as you drop. Full power, no Short hop damage cut
+* **Drop-down platform Fair:** stand on the platform, hold down to drop through, Fair
+* Landing lag on Fair is {r:18}: a missed Fair near them gets punished
 
 ## Ledge trap
 * Bair, dash away: beats every out of shield option
@@ -301,15 +301,15 @@ Land a spaced Bair low on their shield, then:
 | They recover | Use |
 |---|---|
 | high | Double jump Bair, Upair, Falcon Dive |
-| middle | Bair, knee, Raptor Boost (spike) |
+| middle | Bair, Fair, Raptor Boost (spike) |
 | low | Bair or Dair: makes them Air dodge or Double jump early |
-| no hitbox (e.g. Bowser Jr.) | ledge slip knee or Dair |
+| no hitbox (e.g. Bowser Jr.) | ledge slip Fair or Dair |
 
 ### Tools
-* **Weak knee:** nudges them further out. Godlike vs average recoveries
+* **Weak Fair:** nudges them further out. Godlike vs average recoveries
 * **Footstool:** frame 1, unreactable because you fall so fast. Forces them into options you can punish
 * **Reverse UpB:** after your aerials miss, UpB back toward the stage to catch them coming in
-* **2-frame:** crouch ledge slip -> knee or Dair. On reaction you can 2-frame Palutena's teleport with the knee
+* **2-frame:** crouch ledge slip -> Fair or Dair. On reaction you can 2-frame Palutena's teleport with Fair
 * Ledge slip also works for ledge jumps. See [Techniques](#techniques)
 * Great recoveries (Jigglypuff): don't chase. Ledge trap with Dtilt, 2-frame Dair, safe Bair offstage then Double jump back
 
@@ -338,7 +338,7 @@ Land a spaced Bair low on their shield, then:
 |---|---|
 | Out of shield | fastest moves after blocking an attack |
 | Landing lag | frames stuck on the ground if you land during the move |
-| Knee | Fair sweetspot (the {k:kill} hit). Weak knee = the sourspot |
+| Strong Fair | the sweetspot, only frame 14 (the {k:kill} hit). Weak Fair = the sourspot |
 | IDJ | instant double jump: jump, then jump again right away. See [Techniques](#techniques/7) |
 | Attack cancel | fastest way to buffer aerials. See [Techniques](#techniques/3) |
 | Gentleman | jab1, jab2, jab3 without going into rapid jab |
