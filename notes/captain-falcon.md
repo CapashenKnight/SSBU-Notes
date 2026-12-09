@@ -118,6 +118,7 @@ Land a spaced Bair low on their shield, then:
 | they land with an attack or spot dodge | {r:UpB misses and gets punished} |
 * UpB has more range if you start it slightly in the air: covers options from far away
 * UpB {k:kills}, and you can act out of it fast enough to keep chasing
+* Long-range version: [Tokyo drift](#captain-falcon/5)
 
 ### Landing lag
 | Move | Landing lag |
@@ -178,7 +179,7 @@ Land a spaced Bair low on their shield, then:
 3. Pick the aerial for their % (table above)
 * {p:0–25%:} they barely move. Short hop and press the aerial right away
 * {p:25%+:} Short hop, **wait a split second**, then the aerial. Too early and you hit them before they're in the right spot, so the next hit isn't true
-* Then IDJ aerials -> Fair: see [IDJ Upair combo](#captain-falcon/6) and [Techniques: IDJ](#techniques/7)
+* Then IDJ aerials -> Fair: see [IDJ Upair combo](#captain-falcon/7) and [Techniques: IDJ](#techniques/7)
 * **Reverse Upair:** do the Upair facing away from them (turn around first, or use [RAR](#techniques/1)). It sends them behind you, right into Bair
 
 ## Raptor Boost
@@ -206,6 +207,40 @@ Land a spaced Bair low on their shield, then:
 * {k:Strong spike} with the sweetspot: can kill at {p:0%} far offstage
 * Sourspot sends diagonally up instead
 * You can act soon after a hit. {r:If it misses offstage, you fall to your death}
+
+## Tokyo drift
+> Out of shield UpB that starts from a Short hop, so you can drift forward during it. It grabs them from much further away than a normal UpB. A grab = about {k:22%} (5 + 13 base, x1.2 in 1v1) and you win neutral.
+
+### Why it works
+* Normal UpB out of shield stays on the ground: {r:short range}
+* In the air, UpB lets you drift: hold forward and Falcon slides a long way
+* {r:Special during jump squat cancels the jump} and gives the grounded UpB. That's why you need the trick below
+
+### Old way (manual)
+1. Shield, then Jump
+2. Wait out the 3 frames of jump squat
+3. UpB, then hold forward right away for max drift
+* {r:Hard:} the wait is exact, and holding forward late loses distance
+
+### Max velocity way (right stick)
+1. Shield, then Jump **and** right stick up (Upair) on the same frame. Keep the right stick held up
+2. At least 1 frame later, still in jump squat: hold forward on the control stick + Special
+3. The game keeps "up" from the right stick and swaps the attack for Special: UpB comes out
+* You always get a {g:perfect Short hop} and {g:forward drift from the first frame} = max distance
+* {r:All on the same frame} = the control stick overwrites the right stick and you get the wrong move. Leave 1 frame
+* Full hop gets too much height: you fly over grounded moves
+* Easier with Special on a shoulder button (one shoulder Jump, one shoulder Special). Right stick must be set to do attacks, not Special
+
+### When to use it
+| Situation | Do |
+|---|---|
+| poke or smash hits your shield from far (e.g. Lucina Fsmash) | {g:Tokyo drift}: they can't stay out of range |
+| spaced aerial on shield, then they shield or Full hop | normal UpB out of shield (beats both) |
+| they land right on your shield | footstool or Falcon Kick out of shield |
+| they land with an attack or spot dodge | {r:UpB misses and gets punished} |
+* Slower than normal UpB out of shield (14): jump squat adds 3, so it grabs around frame 17
+* {r:Miss = big punish}: 54 frames of end lag even on a successful grab, worse on a whiff
+* All out of shield frames: see [Move cheat sheet](#captain-falcon/2)
 
 ## Grab and throws
 > grab 6, dash grab 9, pivot grab 10 (more range). Pummel 1.3%. One of the better grab games in the game.
@@ -245,7 +280,7 @@ Land a spaced Bair low on their shield, then:
 4. Fastfall window 1 (below)
 5. Upair again while falling. Hit with the **tip of the foot** as low as you can without missing
 6. Fastfall window 2, during the hit
-7. Land, dash under them if needed, then Short hop or Full hop Fair (see [Fair finishers](#captain-falcon/7))
+7. Land, dash under them if needed, then Short hop or Full hop Fair (see [Fair finishers](#captain-falcon/8))
 * IDJ Upair too early or not under them: it hits with the wrong part, they fly too high and Fair misses or comes out weak
 * 2nd Upair: too much fastfall and they can Air dodge. Too little and the leg hits instead of the foot, so Fair isn't true
 * Dart Feld recommends tap jump for IDJ: stick up to jump, then the Jump button + Upair. Tapless way: [Techniques: IDJ](#techniques/7)
@@ -372,6 +407,8 @@ Land a spaced Bair low on their shield, then:
 | DI | holding a direction when hit to change where you fly |
 | SDI | tapping a direction during a multi-hit to slide out of it |
 | Ledge slip | crouch off the ledge to drop down fast |
+| Tokyo drift | Short hop UpB out of shield with forward drift: long-range punish |
+| Jump squat | the 3 frames before you leave the ground after Jump |
 
 ## Matchup tierlist
 > Captain Falcon's win rate vs each character (start.gg tournament sets, last 12 months, updated Dec 5, 2026). Overall: **47%**.
@@ -478,7 +515,8 @@ Land a spaced Bair low on their shield, then:
 7. [How to use Falcon knee (ProofBlock)](https://www.youtube.com/watch?v=CdoijOtSe2s)
 8. [Captain Falcon matchup chart and tips (smashmatchup.com)](https://smashmatchup.com/m/captain_falcon)
 9. [Captain Falcon frame data (ultimateframedata.com)](https://ultimateframedata.com/captain_falcon)
-10. Home screen sprite: costume 2 render (red helmet, black suit) from smashbros.com
+10. [NEW OPTIMIZATION! Tokyo Drift Up B: Maximum Velocity (Grace and Glory)](https://www.youtube.com/watch?v=ZKXXbcn5z60)
+11. Home screen sprite: costume 2 render (red helmet, black suit) from smashbros.com
 
 ### Color key
 {tg:safe / good} {tr:unsafe / risky} {tk:kill} {tp:percent}
