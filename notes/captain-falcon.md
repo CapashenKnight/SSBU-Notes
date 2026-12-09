@@ -148,6 +148,14 @@ Land a spaced Bair low on their shield, then:
 | Short hop, delay Nair, fastfall | Nair2 hits low: {g:safe on shield}. Combos into dash grab, Dash attack, Raptor Boost; tech chase at mid % |
 | Jump, land with Nair1 only | {g:safe if low on shield}. Combos into anything |
 
+### Land with Nair1 only
+1. Short hop toward them
+2. Fastfall as soon as you start falling
+3. Press Nair just above their head: Nair1 hits on frames 7–8, Nair2 starts on frame 13
+4. Touch the ground between the two kicks: no Nair2, only {g:7 frames} of Landing lag
+* {r:Too early:} Nair2 comes out in the air and you land late
+* {r:Too late:} you land before the kick comes out
+
 ### Nair1 on shield, then
 * back away -> Nair1 again or anti-air
 * jab to beat fast defensive options
@@ -163,6 +171,15 @@ Land a spaced Bair low on their shield, then:
 | {p:75%} | Nair1 -> knee, UpB or Dair: 2–3 hit {k:kill confirms} |
 | {p:100%} | Nair1 -> knee, Bair, UpB, Dair still work depending on rage and their DI |
 * Nair2 alone can {k:kill} offstage when a Dair read is too risky
+
+### How to do the follow-ups
+1. Land Nair1 (see above). You can act after 7 frames
+2. Jump again right away. Walk or dash first if they flew sideways
+3. Pick the aerial for their % (table above)
+* {p:0–25%:} they barely move. Short hop and press the aerial right away
+* {p:25%+:} Short hop, **wait a split second**, then the aerial. Too early and you hit them before they're in the right spot, so the next hit isn't true
+* Then IDJ aerials -> knee: see [IDJ Upair combo](#captain-falcon/6) and [Techniques: IDJ](#techniques/7)
+* **Reverse Upair:** do the Upair facing away from them (turn around first, or use [RAR](#techniques/1)). It sends them behind you, right into Bair
 
 ## Raptor Boost
 > SideB. Falcon runs forward; when he touches their hurtbox he stops and punches. **Armor** on frames 1–5 of the punch: any hit over {p:12%} (1v1) breaks through it.
@@ -180,6 +197,8 @@ Land a spaced Bair low on their shield, then:
 | away | Dash Nair, send them offstage |
 | in / no DI | Short hop, slightly delayed aerial: the 2nd hit is always true |
 | any, mid % | IDJ Nair -> land Upair, or jump + IDJ + knee ({p:specific %}, easier vs slow Air dodges) |
+* **How (in / no DI):** don't press the aerial with the jump. Short hop, then press it a moment later
+* **IDJ knee off Raptor Boost:** Jump, IDJ and Fair all as fast as possible. Frame perfect, specific % only. Easier vs slow Air dodges (frame 4), almost impossible vs frame 2
 * Raptor Boost -> knee is not a true combo, but most characters have no option fast enough to escape it
 * At very high % it still sets up juggles and kills
 
@@ -193,7 +212,7 @@ Land a spaced Bair low on their shield, then:
 
 | Throw | Use |
 |---|---|
-| Dthrow | {g:main combo throw}: -> Nair, Upair, Bair, Dash attack, Ftilt. Guaranteed stuff stops around {p:40–50%} |
+| Dthrow | {g:main combo throw}: -> Nair, Upair, Bair, Dash attack, Ftilt. Guaranteed stuff stops around {p:30%} |
 | Upthrow | combo throw {p:0–30%}, forces an Air dodge: Short hop Upair covers it. {k:Kills} ~{p:160–180%} |
 | Fthrow | tech chase at low % (if they DI down and away), positioning, {k:kill} at the ledge with rage |
 | Bthrow | {k:best kill throw}: kills ~{p:20–30%} earlier than the others |
@@ -208,8 +227,25 @@ Land a spaced Bair low on their shield, then:
 * Upair catches their Double jump -> threaten UpB: a 50/50 for them. Sometimes they just accept the hit
 * Against characters where Dthrow follow-ups fall off early, use Upthrow
 
+### Doing the throw combos
+1. grab, Dthrow. Watch which way they fly (their DI)
+2. Dash to get under them. Don't jump yet
+3. {p:Under 30%:} Short hop and press Nair or Upair right away
+4. {p:30%+:} wait under them and dash Upair as they come down: catches the Double jump, beats the Air dodge timing
+* Upthrow: Short hop Upair right away. It hits them, or they have to Air dodge: then punish where they land (Dash attack, Raptor Boost, grab)
+* Short hop Upair done right away autocancels: you land with no lag, ready for the next hit (a very early fastfall can cost you that)
+
 ## IDJ Upair combo
 > The core: **IDJ Upair -> falling Upair -> knee**. Starters: Dthrow, Raptor Boost, Nair1, Short hop Upair + fastfall. How to IDJ: see [Techniques: IDJ](#techniques/7).
+
+### Step by step
+1. Starter puts them a bit above your head (Dthrow, Raptor Boost, Nair1)
+2. Jump, IDJ, Upair. It hits on frame 7 and they go up a little
+3. Fastfall window 1 (below)
+4. Upair again while falling. Hit it as low as you can without missing
+5. Fastfall window 2, during the hit
+6. Land, dash under them if needed, then Short hop or Full hop knee (see [Knee finishers](#captain-falcon/7))
+* Best range: about {p:30–60%}. Rage and heavy or fast-falling opponents make it work lower
 
 ### Two fastfall windows
 1. Before the 2nd Upair: fastfall, but not too low or you miss Upair's first frames (it starts sideways and swings up)
@@ -242,6 +278,15 @@ Land a spaced Bair low on their shield, then:
 | away, perfect DI | Short hop / Full hop knee usually miss: use IDJ knee |
 * Light characters can SDI out of the run-off knee: delay the falling Upair a little
 * Missed the platform: Nair1, run-off Upair -> knee
+
+### Landing the knee
+* {r:The strong knee is only 1 frame (frame 14).} After that it's the weak knee. Hit them with the tip of the knee at that moment
+* **Short hop knee:** they're just above your head. Jump, Fair right away
+* **Full hop knee:** they're higher. Hold Jump and press Fair only once you've left the ground. {r:Fair pressed during the jump start turns it into a Short hop}
+* **IDJ knee:** Jump, IDJ, Fair as the last button. See [Techniques: IDJ](#techniques/7)
+* **Run-off platform knee:** run off the platform edge without jumping, Fair as you drop. Counts as a full knee
+* **Drop-down platform knee:** stand on the platform, hold down to drop through, Fair
+* Landing lag on Fair is {r:18}: a missed knee near them gets punished
 
 ## Ledge trap
 * Bair, dash away: beats every out of shield option
