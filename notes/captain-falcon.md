@@ -239,13 +239,26 @@ Land a spaced Bair low on their shield, then:
 > The core: **IDJ Upair -> falling Upair -> Fair**. Starters: Dthrow, Raptor Boost, Nair1, Short hop Upair + fastfall. How to IDJ: see [Techniques: IDJ](#techniques/7).
 
 ### Step by step
-1. Starter puts them a bit above your head (Dthrow, Raptor Boost, Nair1)
-2. Jump, IDJ, Upair. It hits on frame 7 and they go up a little
-3. Fastfall window 1 (below)
-4. Upair again while falling. Hit it as low as you can without missing
-5. Fastfall window 2, during the hit
-6. Land, dash under them if needed, then Short hop or Full hop Fair (see [Fair finishers](#captain-falcon/7))
-* Best range: about {p:30–60%}. Rage and heavy or fast-falling opponents make it work lower
+1. Starter: Raptor Boost, Dthrow or Nair1 (% below)
+2. Dash so you are **right under them**. You have time, don't rush
+3. Jump, IDJ, Upair. It hits on frame 7 and they go up a little
+4. Fastfall window 1 (below)
+5. Upair again while falling. Hit with the **tip of the foot** as low as you can without missing
+6. Fastfall window 2, during the hit
+7. Land, dash under them if needed, then Short hop or Full hop Fair (see [Fair finishers](#captain-falcon/7))
+* IDJ Upair too early or not under them: it hits with the wrong part, they fly too high and Fair misses or comes out weak
+* 2nd Upair: too much fastfall and they can Air dodge. Too little and the leg hits instead of the foot, so Fair isn't true
+* Dart Feld recommends tap jump for IDJ: stick up to jump, then the Jump button + Upair. Tapless way: [Techniques: IDJ](#techniques/7)
+
+### Starting % (Mario weight)
+| Starter | % | Works vs DI |
+|---|---|---|
+| Raptor Boost | {p:30%} | {g:every DI} (perfect DI away: {p:25%}) |
+| Dthrow | {p:35%} | {r:only DI in or no DI} |
+| Nair1 | {p:40%} | in, none, away (away needs more room) |
+* Lighter = lower (Pichu: Raptor Boost at {p:25%}). Heavier = higher (Bowser: about {p:50–55%})
+* Rage and fast fallers let it work lower
+* Opponent under a platform: Nair1 -> falling Upair -> IDJ Upair -> falling Upair -> Fair
 
 ### Two fastfall windows
 1. Before the 2nd Upair: fastfall, but not too low or you miss Upair's first frames (it starts sideways and swings up)
@@ -450,9 +463,10 @@ Land a spaced Bair low on their shield, then:
 3. [Dart Feld's Captain Falcon Knee Finisher Guide](https://www.youtube.com/watch?v=T9hAIHSYyAs)
 4. [Week of Falcon Buffs Day 1: Flat IDJ Combo Guide](https://www.youtube.com/watch?v=dZ6PB0rXSuc)
 5. [In Depth Guide for Captain Falcon's Nair 1](https://www.youtube.com/watch?v=kf2n5ImjuVQ)
-6. [Captain Falcon matchup chart and tips (smashmatchup.com)](https://smashmatchup.com/m/captain_falcon)
-7. [Captain Falcon frame data (ultimateframedata.com)](https://ultimateframedata.com/captain_falcon)
-8. Home screen sprite: costume 2 render (red helmet, black suit) from smashbros.com
+6. [Dart Feld's Captain Falcon IDJ Combo Guide](https://www.youtube.com/watch?v=K8cnTBl8OEc)
+7. [Captain Falcon matchup chart and tips (smashmatchup.com)](https://smashmatchup.com/m/captain_falcon)
+8. [Captain Falcon frame data (ultimateframedata.com)](https://ultimateframedata.com/captain_falcon)
+9. Home screen sprite: costume 2 render (red helmet, black suit) from smashbros.com
 
 ### Color key
 {tg:safe / good} {tr:unsafe / risky} {tk:kill} {tp:percent}
