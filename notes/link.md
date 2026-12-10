@@ -490,7 +490,7 @@ Inputs are only shown on screen in the video. Tap a name to jump to it.
 - {r:Very hard}
 
 ### Practice setup
-* CPU Mario, behavior: Side Smash, your damage {p:55%}
+* CPU Mario, behavior: Fsmash, your damage {p:55%}
 * Hold stick up when hit to fly far
 * L + R + A resets position
 
