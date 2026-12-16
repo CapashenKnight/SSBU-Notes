@@ -432,6 +432,19 @@ Anything moves the Bomb: tilts, Fair, Arrow, Boomerang.
 * {r:Don't force the Bomb every time}: they learn to recover around it, and you lose chances to go offstage yourself
 * Start options: Nair, jab, SideB -> Fair, UpB, Fthrow, then throw the Bomb right after
 
+### Bomb vs high recoveries
+**Bomb Upair** (sends the Bomb up high)
+1. Pull a Bomb
+2. Full hop
+3. Throw the Bomb downward (Dthrow)
+4. Upair right away -> the Bomb flies up high
+
+**Ronaldinho kick**
+1. Full hop
+2. Z-drop the Bomb
+3. Wait a moment
+4. Fastfall Nair -> kick the Bomb
+
 ### Bomb extras
 * Z-drop above them: hits from frame 15 with a big hitbox -> NB
 * Z-drop to cover the 2-frame -> explosion
