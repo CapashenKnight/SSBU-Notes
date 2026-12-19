@@ -31,7 +31,7 @@ gloss = [l.split(" = ", 1) for l in (root / "notes" / "glossary.txt").read_text(
 out = json.dumps({"characters": chars, "extras": extras, "glossary": gloss}, indent=1)
 (root / "notes.json").write_text(out)
 files = ["index.html", "app.js", "style.css", "notes.json"]
-h = hashlib.sha1("".join((root / p).read_text() for p in files).encode()).hexdigest()[:8]
+h = hashlib.sha1(b"".join((root / p).read_bytes() for p in files + ["manifest.json", "icon-180.png", "icon-512.png"])).hexdigest()[:8]
 sw = (root / "sw.js").read_text()
 # Precache fighter images so portraits work offline from the first launch.
 imgs = sorted(f"img/{d}/{p.name}" for d in ("fighters", "home") for p in (root / "img" / d).glob("*.webp"))
